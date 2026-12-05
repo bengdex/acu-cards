@@ -23,7 +23,25 @@
    "name": "手厥陰心包經",
    "section": "五輸・手厥陰心包經",
    "count": 10
+  },
+  {
+   "id": "deck-sp",
+   "name": "足太陰脾經",
+   "section": "五輸・足太陰脾經",
+   "count": 10
+  },
+  {
+   "id": "deck-ki",
+   "name": "足少陰腎經",
+   "section": "五輸・足少陰腎經",
+   "count": 10
+  },
+  {
+   "id": "deck-lr",
+   "name": "足厥陰肝經",
+   "section": "五輸・足厥陰肝經",
+   "count": 10
   }
  ],
- "count": 4
+ "count": 7
 }

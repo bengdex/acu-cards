@@ -20,11 +20,10 @@
   .title{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
   .title h1{font-size:20px;margin:0;letter-spacing:.08em;flex:0 1 auto}
   .title span{font-size:13px;color:var(--muted);flex:0 0 auto}
-  .deckbar{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
-  .deckbar::-webkit-scrollbar{display:none}
+  .deckbar{display:flex;gap:7px;flex-wrap:wrap;padding:10px 0 2px}
   .deck{
-    flex:0 0 auto;border:1px solid var(--line);background:#fffdf5;color:var(--ink);
-    border-radius:999px;padding:7px 13px;font-size:14px;font-family:inherit;cursor:pointer;
+    flex:0 0 auto;border:1px solid var(--line);font-size:13px;background:#fffdf5;color:var(--ink);
+    border-radius:999px;padding:6px 11px;font-family:inherit;cursor:pointer;
   }
   .deck.on{background:var(--jade);border-color:var(--jade);color:#fff}
   .stage{perspective:1200px;margin-top:6px}
