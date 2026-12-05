@@ -47,7 +47,13 @@
    "name": "手太陽小腸經",
    "section": "五輸・手太陽小腸經",
    "count": 10
+  },
+  {
+   "id": "deck-te",
+   "name": "手少陽三焦經",
+   "section": "五輸・手少陽三焦經",
+   "count": 10
   }
  ],
- "count": 8
+ "count": 9
 }
