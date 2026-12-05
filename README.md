@@ -1,6 +1,9 @@
 # acu-cards：針灸記憶卡
 
-網站尚未上線，目前只有資料層。網站網址目標：https://bengdex.github.io/acu-cards/
+網站已上線：https://bengdex.github.io/acu-cards/
+倉庫：https://github.com/bengdex/acu-cards
+
+Pages 走分支 main 的根目錄，根目錄那份 `index.html` 就是首頁。改卡後流程：改各段 `build_cards.py` 或資料、跑 `tools/build_site_data.py`、跑 `tools/check_site_data.py`、跑 `tools/build_index.py`、提交推送，Pages 一兩分鐘後自動重建。
 
 ## 第一段已完成（資料層）
 
@@ -15,13 +18,18 @@
 
 ## 第二段已完成（頁面）
 
-- `site/index.html`：單檔翻卡介面，資料內嵌，雙擊就能開，不必起伺服器。
+- `index.html`（倉庫根目錄，Pages 首頁）：單檔翻卡介面，資料內嵌，雙擊就能開，不必起伺服器。
 - `tools/index_template.html`：頁面模板；`tools/build_index.py` 把資料填進去，改卡後重跑一次即可。
 - 手機優先：牌組橫向切換、點卡片翻面、上一張下一張、翻面狀態切換時自動翻回正面、位置記在瀏覽器本機。
 - 反面上有「在 3D 站看位置」按鈕，直接帶穴碼跳到 3D 站。
 - 已用 500 像素寬截圖驗過版面，正面與背面都正常；翻頁與換牌組也測過（第三張、換到第二牌組回到第一張）。
 
+## 第三段已完成（上線）
+
+- 首頁回 200 且內容是翻卡頁，不是 README。
+- 十五個穴碼全部存在於 3D 站資料，十五條深連結全部回 200。
+- 兩份資料檔在網站上可直接讀取。
+
 ## 尚未做
 
-- 推到 GitHub Pages 並開站（第三段，需手動部署）。
 - 背面內容較長的卡（補充與注意同時很長）目前靠卡片內捲動，尚未逐張確認。
