@@ -1,0 +1,64 @@
+# -*- coding: utf-8 -*-
+"""把各段卡片合併成網站資料：卡片表 + 牌組索引 + 3D 深連結。"""
+import json, os, glob, re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+CHAT = '/home/user/Doubao/chats/38457113584228098/記憶卡'
+ACU_BASE = 'https://bengdex.github.io/acu-nexus/?lang=zh-Hant#'
+POINTS = '/home/user/Doubao/chats/38457890014743298/acu361/data/points.json'
+
+SOURCES = [
+    (os.path.join(CHAT, '第一段_手太陰肺經/cards_lu.json'), 'deck-lu'),
+    (os.path.join(CHAT, '第二段_手陽明大腸經/cards_li.json'), 'deck-li'),
+    (os.path.join(CHAT, '第三段_手少陰心經/cards_ht.json'), 'deck-ht'),
+]
+
+def load_points():
+    d = json.load(open(POINTS))
+    return {p['code']: p for p in d['points']}, d['version']
+
+def main():
+    pts, ver = load_points()
+    cards, decks = [], []
+    seen = set()
+    for path, deck_id in SOURCES:
+        raw = json.load(open(path, encoding='utf-8'))
+        section = raw[0]['section']
+        decks.append({'id': deck_id, 'name': section.split('・')[-1],
+                      'section': section, 'count': len(raw)})
+        for c in raw:
+            if c['uid'] in seen:
+                raise SystemExit('UID 重複：' + c['uid'])
+            seen.add(c['uid'])
+            if c['code'] not in pts:
+                raise SystemExit('穴碼不存在：' + c['code'])
+            cards.append({
+                'id': c['uid'],
+                'deck': deck_id,
+                'code': c['code'],
+                'name': c['name_zh'],
+                'meridian': c.get('meridian') or c['section'].split('・')[-1],
+                'angle': c['angle'],
+                'front': c['front'],
+                'back': c['back_loc'],
+                'extra': c['back_extra'],
+                'caution': c['caution'],
+                'link': ACU_BASE + c['code'],
+                'linkLabel': '在 3D 站看位置',
+                'source': c['source'],
+                'status': c['status'],
+            })
+    out = {'version': '1.0', 'pointDataVersion': ver,
+           'acuBase': 'https://bengdex.github.io/acu-nexus/',
+           'count': len(cards), 'cards': cards}
+    os.makedirs(os.path.join(ROOT, 'site/data'), exist_ok=True)
+    json.dump(out, open(os.path.join(ROOT, 'site/data/cards.json'), 'w', encoding='utf-8'),
+              ensure_ascii=False, indent=1)
+    json.dump({'decks': decks, 'count': len(decks)},
+              open(os.path.join(ROOT, 'site/data/decks.json'), 'w', encoding='utf-8'),
+              ensure_ascii=False, indent=1)
+    print(f'卡片 {len(cards)} 張，牌組 {len(decks)} 個，資料版本 {ver}')
+
+if __name__ == '__main__':
+    main()

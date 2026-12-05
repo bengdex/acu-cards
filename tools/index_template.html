@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>針灸記憶卡</title>
+<style>
+  :root{
+    --ink:#1d2a26; --muted:#6b7a74; --paper:#f6f3ea; --card:#fffef8;
+    --line:#d9d2c0; --jade:#2f7a5f; --jade-soft:#e2efe6; --clay:#a8552d;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{max-width:100%;overflow-x:hidden}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Noto Serif TC","Songti TC","PingFang TC","Microsoft JhengHei",serif;
+    padding:16px; min-height:100vh;
+  }
+  header{position:sticky;top:0;background:var(--paper);padding-bottom:10px;z-index:2}
+  .title{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .title h1{font-size:20px;margin:0;letter-spacing:.08em;flex:0 1 auto}
+  .title span{font-size:13px;color:var(--muted);flex:0 0 auto}
+  .deckbar{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+  .deckbar::-webkit-scrollbar{display:none}
+  .deck{
+    flex:0 0 auto;border:1px solid var(--line);background:#fffdf5;color:var(--ink);
+    border-radius:999px;padding:7px 13px;font-size:14px;font-family:inherit;cursor:pointer;
+  }
+  .deck.on{background:var(--jade);border-color:var(--jade);color:#fff}
+  .stage{perspective:1200px;margin-top:6px}
+  .card{
+    position:relative;width:100%;min-height:340px;transform-style:preserve-3d;
+    transition:transform .5s cubic-bezier(.4,.1,.2,1);
+  }
+  .card.flipped{transform:rotateY(180deg)}
+  .face{
+    position:absolute;inset:0;backface-visibility:hidden;border:1px solid var(--line);
+    border-radius:18px;background:var(--card);padding:20px 18px;
+    box-shadow:0 6px 18px rgba(40,50,45,.08);display:flex;flex-direction:column;
+  }
+  .back{transform:rotateY(180deg);overflow-y:auto}
+  .tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .tag{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--jade-soft);color:#286349}
+  .tag.angle{background:#f6e7dd;color:var(--clay)}
+  .q{font-size:23px;line-height:1.75;margin:0;font-weight:600}
+  .hint{margin-top:auto;font-size:13px;color:var(--muted)}
+  .sect{margin-bottom:14px}
+  .sect h3{font-size:13px;margin:0 0 5px;color:var(--muted);font-weight:500;letter-spacing:.06em}
+  .sect p{margin:0;font-size:16px;line-height:1.85}
+  .sect p.small{font-size:14px;line-height:1.8;color:#4a5750}
+  .caution{background:#fbf0e6;border-left:3px solid #d98b52;padding:9px 11px;border-radius:6px}
+  .caution p{color:#8a4a1e;font-size:14px}
+  .acu{
+    display:inline-block;margin-top:4px;text-decoration:none;background:var(--jade);color:#fff;
+    padding:9px 14px;border-radius:10px;font-size:14px;
+  }
+  .controls{display:flex;gap:10px;margin-top:16px;align-items:center}
+  .controls button{
+    flex:1;padding:13px 8px;border-radius:12px;border:1px solid var(--line);
+    background:#fffdf5;font-size:15px;font-family:inherit;color:var(--ink);cursor:pointer;min-width:0;
+  }
+  .controls button.main{background:var(--ink);color:#fff;border-color:var(--ink);flex:1.4}
+  .pos{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+  footer{margin-top:18px;font-size:12px;color:var(--muted);line-height:1.7}
+</style>
+</head>
+<body>
+<header>
+  <div class="title">
+    <h1>針灸記憶卡</h1>
+    <span id="count">—</span>
+  </div>
+  <div class="deckbar" id="deckbar"></div>
+</header>
+
+<main>
+  <div class="stage">
+    <div class="card" id="card">
+      <div class="face front">
+        <div class="tagrow" id="tags"></div>
+        <p class="q" id="front"></p>
+        <p class="hint">點卡片任一手機螢幕位置，或按下方「翻面」看答案。</p>
+      </div>
+      <div class="face back">
+        <div class="tagrow" id="tagsBack"></div>
+        <div class="sect">
+          <h3>標準定位</h3>
+          <p id="back"></p>
+        </div>
+        <div class="sect">
+          <h3>補充</h3>
+          <p class="small" id="extra"></p>
+        </div>
+        <div class="sect caution">
+          <h3>注意</h3>
+          <p id="caution"></p>
+        </div>
+        <div><a class="acu" id="acu" href="#" target="_blank" rel="noopener">在 3D 站看位置</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="prev" type="button">上一張</button>
+    <button id="flip" class="main" type="button">翻面</button>
+    <button id="next" type="button">下一張</button>
+  </div>
+  <p class="pos" id="pos"></p>
+</main>
+
+<footer>資料版本 v1.0.1，共 30 張卡。翻卡只作瀏覽，復習排程與答題記錄在之後的抽卡流程處理。</footer>
+
+<script>
+const DATA = __DATA__;
+const decks = DATA.decks, cards = DATA.cards;
+let deckIdx = Number(localStorage.getItem('acuDeck') || 0);
+let idx = Number(localStorage.getItem('acuIdx_' + deckIdx) || 0);
+if (deckIdx >= decks.length) deckIdx = 0;
+
+const $ = id => document.getElementById(id);
+const pool = () => cards.filter(c => c.deck === decks[deckIdx].id);
+
+function drawDecks(){
+  $('deckbar').innerHTML = '';
+  decks.forEach((d, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'deck' + (i === deckIdx ? ' on' : '');
+    b.innerHTML = '<span>' + d.name + '（' + d.count + '）</span>';
+    b.onclick = () => {
+      deckIdx = i; idx = Number(localStorage.getItem('acuIdx_' + i) || 0);
+      if (idx >= pool().length) idx = 0;
+      localStorage.setItem('acuDeck', i);
+      $('card').classList.remove('flipped');
+      drawDecks(); render();
+    };
+    $('deckbar').appendChild(b);
+  });
+}
+
+function render(){
+  const list = pool();
+  if (idx >= list.length) idx = 0;
+  const c = list[idx];
+  $('tags').innerHTML = '<span class="tag">' + c.meridian + '</span><span class="tag angle">' + c.angle + '</span>';
+  $('tagsBack').innerHTML = $('tags').innerHTML;
+  $('front').textContent = c.front;
+  $('back').textContent = c.back;
+  $('extra').textContent = c.extra || '—';
+  $('caution').textContent = c.caution || '—';
+  const a = $('acu');
+  a.href = c.link;
+  a.innerHTML = '<span>' + (c.linkLabel || '在 3D 站看位置') + '</span>';
+  $('pos').textContent = '第 ' + (idx + 1) + ' / ' + list.length + ' 張・' + decks[deckIdx].name;
+  $('count').textContent = '已收錄 ' + cards.length + ' 張';
+  localStorage.setItem('acuIdx_' + deckIdx, idx);
+}
+
+function flip(){ $('card').classList.toggle('flipped'); }
+function go(step){
+  const list = pool();
+  idx = (idx + step + list.length) % list.length;
+  $('card').classList.remove('flipped');
+  render();
+}
+
+$('card').onclick = flip;
+$('flip').onclick = flip;
+$('prev').onclick = () => go(-1);
+$('next').onclick = () => go(1);
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') go(1);
+  if (e.key === 'ArrowLeft') go(-1);
+  if (e.key === ' ' || e.key === 'Enter'){ e.preventDefault(); flip(); }
+});
+
+drawDecks();
+drawDecks();
+render();
+if (location.hash === '#back') $('card').classList.add('flipped');
+</script>
+</body>
+</html>

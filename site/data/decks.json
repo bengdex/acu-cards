@@ -1,0 +1,23 @@
+{
+ "decks": [
+  {
+   "id": "deck-lu",
+   "name": "手太陰肺經",
+   "section": "五輸・手太陰肺經",
+   "count": 10
+  },
+  {
+   "id": "deck-li",
+   "name": "手陽明大腸經",
+   "section": "五輸・手陽明大腸經",
+   "count": 10
+  },
+  {
+   "id": "deck-ht",
+   "name": "手少陰心經",
+   "section": "五輸・手少陰心經",
+   "count": 10
+  }
+ ],
+ "count": 3
+}
