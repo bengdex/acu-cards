@@ -53,7 +53,13 @@
    "name": "手少陽三焦經",
    "section": "五輸・手少陽三焦經",
    "count": 10
+  },
+  {
+   "id": "deck-gb",
+   "name": "足少陽膽經",
+   "section": "五輸・足少陽膽經",
+   "count": 10
   }
  ],
- "count": 9
+ "count": 10
 }
