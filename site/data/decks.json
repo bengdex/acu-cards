@@ -41,7 +41,13 @@
    "name": "足厥陰肝經",
    "section": "五輸・足厥陰肝經",
    "count": 10
+  },
+  {
+   "id": "deck-si",
+   "name": "手太陽小腸經",
+   "section": "五輸・手太陽小腸經",
+   "count": 10
   }
  ],
- "count": 7
+ "count": 8
 }
