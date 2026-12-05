@@ -13,7 +13,7 @@ def main():
     payload = json.dumps({'cards': data['cards'], 'decks': decks['decks']},
                          ensure_ascii=False, separators=(',', ':'))
     html = tpl.replace('__DATA__', payload)
-    out = os.path.join(ROOT, 'site/index.html')
+    out = os.path.join(ROOT, 'index.html')
     open(out, 'w', encoding='utf-8').write(html)
     print(f'index.html {len(html)/1024:.1f} KB，{len(data["cards"])} 張卡，{len(decks["decks"])} 個牌組')
 
