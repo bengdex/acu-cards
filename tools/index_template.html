@@ -108,7 +108,7 @@
   <p class="pos" id="pos"></p>
 </main>
 
-<footer>資料版本 v1.0.1，共 30 張卡。翻卡只作瀏覽，復習排程與答題記錄在之後的抽卡流程處理。</footer>
+<footer>資料版本 v1.0.1，共 <span id="total">—</span> 張卡。翻卡只作瀏覽，復習排程與答題記錄在之後的抽卡流程處理。</footer>
 
 <script>
 const DATA = __DATA__;
@@ -153,6 +153,7 @@ function render(){
   a.innerHTML = '<span>' + (c.linkLabel || '在 3D 站看位置') + '</span>';
   $('pos').textContent = '第 ' + (idx + 1) + ' / ' + list.length + ' 張・' + decks[deckIdx].name;
   $('count').textContent = '已收錄 ' + cards.length + ' 張';
+  $('total').textContent = cards.length;
   localStorage.setItem('acuIdx_' + deckIdx, idx);
 }
 

@@ -17,7 +17,13 @@
    "name": "手少陰心經",
    "section": "五輸・手少陰心經",
    "count": 10
+  },
+  {
+   "id": "deck-pc",
+   "name": "手厥陰心包經",
+   "section": "五輸・手厥陰心包經",
+   "count": 10
   }
  ],
- "count": 3
+ "count": 4
 }
