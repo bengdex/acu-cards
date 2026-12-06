@@ -71,7 +71,19 @@
    "name": "足太陽膀胱經",
    "section": "五輸・足太陽膀胱經",
    "count": 10
+  },
+  {
+   "id": "deck-shou",
+   "name": "十二經首穴",
+   "section": "首穴・十二經首穴",
+   "count": 24
+  },
+  {
+   "id": "deck-wei",
+   "name": "十二經尾穴",
+   "section": "尾穴・十二經尾穴",
+   "count": 24
   }
  ],
- "count": 12
+ "count": 14
 }
