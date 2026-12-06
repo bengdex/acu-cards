@@ -23,6 +23,7 @@ SOURCES = [
     (os.path.join(CHAT, '第十二段_足太陽膀胱經/cards_bl.json'), 'deck-bl'),
     (os.path.join('/home/user/Doubao/chats/38457113584228098/記憶卡/首穴/cards_shou.json'), 'deck-shou'),
     (os.path.join('/home/user/Doubao/chats/38457113584228098/記憶卡/尾穴/cards_wei.json'), 'deck-wei'),
+    (os.path.join('/home/user/Doubao/chats/38457113584228098/記憶卡/原穴/cards_yuan.json'), 'deck-yuan'),
 ]
 
 def load_points():

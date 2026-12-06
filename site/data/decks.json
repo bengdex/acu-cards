@@ -83,7 +83,13 @@
    "name": "十二經尾穴",
    "section": "尾穴・十二經尾穴",
    "count": 24
+  },
+  {
+   "id": "deck-yuan",
+   "name": "十二經原穴",
+   "section": "原穴・十二經原穴",
+   "count": 24
   }
  ],
- "count": 14
+ "count": 15
 }
