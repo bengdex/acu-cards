@@ -59,7 +59,13 @@
    "name": "足少陽膽經",
    "section": "五輸・足少陽膽經",
    "count": 10
+  },
+  {
+   "id": "deck-st",
+   "name": "足陽明胃經",
+   "section": "五輸・足陽明胃經",
+   "count": 10
   }
  ],
- "count": 10
+ "count": 11
 }

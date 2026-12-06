@@ -4,7 +4,7 @@ import json, os, glob, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-CHAT = '/home/user/Doubao/chats/38457113584228098/記憶卡'
+CHAT = '/home/user/Doubao/chats/38457113584228098/記憶卡/五輸'
 ACU_BASE = 'https://bengdex.github.io/acu-nexus/?lang=zh-Hant#'
 POINTS = '/home/user/Doubao/chats/38457890014743298/acu361/data/points.json'
 
@@ -19,6 +19,7 @@ SOURCES = [
     (os.path.join(CHAT, '第八段_手太陽小腸經/cards_si.json'), 'deck-si'),
     (os.path.join(CHAT, '第九段_手少陽三焦經/cards_te.json'), 'deck-te'),
     (os.path.join(CHAT, '第十段_足少陽膽經/cards_gb.json'), 'deck-gb'),
+    (os.path.join(CHAT, '第十一段_足陽明胃經/cards_st.json'), 'deck-st'),
 ]
 
 def load_points():
