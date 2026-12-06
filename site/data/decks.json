@@ -65,7 +65,13 @@
    "name": "足陽明胃經",
    "section": "五輸・足陽明胃經",
    "count": 10
+  },
+  {
+   "id": "deck-bl",
+   "name": "足太陽膀胱經",
+   "section": "五輸・足太陽膀胱經",
+   "count": 10
   }
  ],
- "count": 11
+ "count": 12
 }
