@@ -89,7 +89,13 @@
    "name": "十二經原穴",
    "section": "原穴・十二經原穴",
    "count": 24
+  },
+  {
+   "id": "deck-luo",
+   "name": "十五絡穴",
+   "section": "絡穴・十五絡穴",
+   "count": 30
   }
  ],
- "count": 15
+ "count": 16
 }
