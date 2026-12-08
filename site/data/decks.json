@@ -107,7 +107,13 @@
    "name": "十二募穴",
    "section": "募穴・十二募穴",
    "count": 24
+  },
+  {
+   "id": "deck-xi",
+   "name": "十六郄穴",
+   "section": "郄穴・十六郄穴",
+   "count": 32
   }
  ],
- "count": 18
+ "count": 19
 }
