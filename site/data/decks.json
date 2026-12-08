@@ -101,7 +101,13 @@
    "name": "十二背俞穴",
    "section": "俞穴・十二背俞穴",
    "count": 24
+  },
+  {
+   "id": "deck-mu",
+   "name": "十二募穴",
+   "section": "募穴・十二募穴",
+   "count": 24
   }
  ],
- "count": 17
+ "count": 18
 }
