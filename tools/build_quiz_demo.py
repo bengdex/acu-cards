@@ -209,6 +209,7 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
 .btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin-top:8px}
+.hint{font-size:13px;color:#7a8696;background:#fffdf3;border:1px dashed #e3d9b8;border-radius:9px;padding:7px 10px;margin:6px 0 10px}
 .bcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin:8px 0 10px;min-height:130px;cursor:pointer;user-select:none}
 .bcard .fl{font-size:12px;color:var(--sub);margin-bottom:8px}
 .bcard .btext{font-size:16px;line-height:1.8;white-space:pre-wrap}
@@ -245,6 +246,7 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 <div class="sec" id="browsewrap" style="display:none">
   <h2>⑤ 記卡（正面↔背面，循環）</h2>
   <div class="sub" id="browseinfo"></div>
+  <div class="hint">點一下卡片，就翻到另一面（正面 ↔ 背面）；看幾輪都可以，想停就按下面的「已學習」。</div>
   <div class="bcard" id="bcard"></div>
   <div class="brow">
     <button class="btn ghostb" id="bprev">上一張</button>
