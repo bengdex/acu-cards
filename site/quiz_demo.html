@@ -21,6 +21,13 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
 .btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin-top:8px}
+.bcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin:8px 0 10px;min-height:130px;cursor:pointer;user-select:none}
+.bcard .fl{font-size:12px;color:var(--sub);margin-bottom:8px}
+.bcard .btext{font-size:16px;line-height:1.8;white-space:pre-wrap}
+.bcard .btext.big{font-size:21px;font-weight:600;text-align:center;padding:18px 0}
+.bcard .bextra{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);color:var(--sub);font-size:13px;line-height:1.8}
+.brow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ghostb{background:#fff;color:var(--acc);border:1px solid var(--acc);border-radius:10px;padding:9px 14px;font-size:14px;cursor:pointer;text-decoration:none}
 .q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
 .qhead{font-size:12px;color:var(--sub);margin-bottom:4px}
 .stem{font-weight:600;margin-bottom:8px}
@@ -45,6 +52,18 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 
 <div class="sec" id="learn">
   <h2>④ 今日新卡</h2>
+</div>
+
+<div class="sec" id="browsewrap" style="display:none">
+  <h2>⑤ 記卡（正面↔背面，循環）</h2>
+  <div class="sub" id="browseinfo"></div>
+  <div class="bcard" id="bcard"></div>
+  <div class="brow">
+    <button class="btn ghostb" id="bprev">上一張</button>
+    <button class="btn ghostb" id="bnext">下一張</button>
+    <a class="btn ghostb" id="blink" target="_blank" rel="noopener" style="display:none"></a>
+    <button class="btn" id="blearn">已學習，開始出題</button>
+  </div>
 </div>
 
 <div class="sec" id="quizwrap" style="display:none">
@@ -486,10 +505,47 @@ function renderLearn(){
   const list=el('div','chips');
   take.forEach(c=>list.appendChild(el('span','chip', NAME[c]||c)));
   box.appendChild(list);
-  const b=el('button','btn','已學習，開始出題');
-  b.onclick=()=>{ markLearned(db, take, DATE); saveAll(); startQuiz(take); };
+  const b=el('button','btn','開始記卡（正面／背面）');
+  b.onclick=()=>{ openBrowse(take); };
   box.appendChild(b);
 }
+
+/* ── 記卡瀏覽：正面↔背面，可上一張／下一張，無限循環，直到按「已學習」── */
+let browse = { codes:[], cards:[], i:0, flipped:false };
+const CARDS_BY_CODE = {}; CARDS.forEach(c=>{ (CARDS_BY_CODE[c.code]=CARDS_BY_CODE[c.code]||[]).push(c); });
+
+function openBrowse(codes){
+  browse = { codes, cards: [], i:0, flipped:false };
+  codes.forEach(code=>{ browse.cards.push(...(CARDS_BY_CODE[code]||[])); });   // 一穴兩張（兩切角）
+  document.getElementById('learnwrap').style.display='none';
+  document.getElementById('browsewrap').style.display='block';
+  renderBrowse();
+}
+function renderBrowse(){
+  const c = browse.cards[browse.i]; if(!c) return;
+  document.getElementById('browseinfo').textContent =
+    `第 ${browse.i+1} / ${browse.cards.length} 張｜${browse.codes.length} 穴｜切角 ${c.angle}`;
+  const card = document.getElementById('bcard');
+  card.innerHTML = browse.flipped
+    ? `<div class="fl">背面</div><div class="btext">${c.back||''}</div>`
+    : `<div class="fl">正面</div><div class="btext big">${c.front||c.name}</div>`;
+  if(c.extra || c.caution){
+    const extra = browse.flipped ? `<div class="bextra">${[c.extra,c.caution?'⚠ '+c.caution:''].filter(Boolean).join('<br>')}</div>` : '';
+    card.innerHTML += extra;
+  }
+  const link = document.getElementById('blink');
+  if(c.link){ link.style.display='inline-block'; link.href=c.link; link.textContent='在 3D 站看位置'; }
+  else link.style.display='none';
+  card.dataset.flipped = browse.flipped ? '1':'0';
+}
+function goBrowse(step){ browse.i = (browse.i + step + browse.cards.length) % browse.cards.length; browse.flipped=false; renderBrowse(); }
+
+document.addEventListener('click', e=>{
+  if(e.target.closest('#bcard')){ browse.flipped = !browse.flipped; renderBrowse(); }
+  if(e.target.id==='bprev') goBrowse(-1);
+  if(e.target.id==='bnext') goBrowse(1);
+  if(e.target.id==='blearn'){ markLearned(db, browse.codes, DATE); saveAll(); startQuiz(browse.codes); }
+});
 
 let queue=[], gi=0, answered={};
 function startQuiz(codes){
@@ -497,6 +553,7 @@ function startQuiz(codes){
   queue = groups.map(g=>buildGroup(CARDS, g, db, DATE, Math.min(5,g.length)));
   gi=0; answered={};
   document.getElementById('quizwrap').style.display='block';
+  document.getElementById('browsewrap').style.display='none';
   document.getElementById('learnwrap').style.display='none';
   renderGroup();
 }
@@ -546,7 +603,7 @@ document.addEventListener('click', e=>{
   }
   if(e.target.id==='next'){
     if(gi+1<queue.length){ gi++; renderGroup(); }
-    else { document.getElementById('quizwrap').style.display='none'; document.getElementById('learnwrap').style.display='block'; renderAll(); }
+    else { document.getElementById('quizwrap').style.display='none'; document.getElementById('browsewrap').style.display='none'; document.getElementById('learnwrap').style.display='block'; renderAll(); }
   }
 });
 
