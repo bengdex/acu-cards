@@ -44,7 +44,10 @@ def main():
     for path, deck_id in SOURCES:
         raw = json.load(open(path, encoding='utf-8'))
         section = raw[0]['section']
-        decks.append({'id': deck_id, 'name': section.split('・')[-1],
+        name = section.split('・')[-1]
+        if section.startswith('五輸'):
+            name = '五輸穴・' + name      # 一條經不只五個穴，標明這是「五輸穴」這一類
+        decks.append({'id': deck_id, 'name': name,
                       'section': section, 'count': len(raw)})
         for c in raw:
             if c['uid'] in seen:

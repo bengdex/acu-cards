@@ -1,0 +1,223 @@
+# 產出單檔 quiz_demo.html：牌組勾選＋每日張數＋進度條＋已學習→即時出題＋AI 解析
+import json, re, pathlib
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+site = ROOT/'site'
+cards = json.loads((site/'data'/'cards.json').read_text(encoding='utf-8'))['cards']
+decks = json.loads((site/'data'/'decks.json').read_text(encoding='utf-8'))['decks']
+
+def mod(p):
+    s = (site/'js'/p).read_text(encoding='utf-8')
+    s = re.sub(r"^const SRS = .*$", "", s, flags=re.M)
+    s = re.sub(r"^if\(typeof module.*$", "", s, flags=re.M)
+    s = s.replace("(typeof require !== 'undefined') ? require('./srs.js') : null", "null")
+    return s
+
+UI = r"""
+const db = load(localStorage);
+if(!db.settings) db.settings = { decks:['deck-lu'], quota:15 };
+if(!db.settings.decks || !db.settings.decks.length) db.settings.decks = ['deck-lu'];
+
+const DECK_CODES = {}; DECKS.forEach(d=>DECK_CODES[d.id]=[]);
+CARDS.forEach(c=>{ if(DECK_CODES[c.deck] && DECK_CODES[c.deck].indexOf(c.code)<0) DECK_CODES[c.deck].push(c.code); });
+const NAME = {}; CARDS.forEach(c=>{ if(!NAME[c.code]) NAME[c.code]=c.name; });
+const MER = {}; CARDS.forEach(c=>{ if(!MER[c.code]) MER[c.code]=c.meridian; });
+
+function saveAll(){ save(db, localStorage); }
+function selectedCodes(){ const s=new Set(); db.settings.decks.forEach(d=>(DECK_CODES[d]||[]).forEach(c=>s.add(c))); return [...s]; }
+const DATE = today();
+
+function el(tag, cls, html){ const e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e; }
+
+function renderSettings(){
+  const q=document.getElementById('quota'); q.innerHTML='';
+  [5,10,15,20,30,50].forEach(n=>{
+    const b=el('button','pill'+(db.settings.quota===n?' on':''), n+' 張');
+    b.onclick=()=>{ db.settings.quota=n; saveAll(); renderAll(); };
+    q.appendChild(b);
+  });
+  const d=document.getElementById('decks'); d.innerHTML='';
+  DECKS.forEach(dk=>{
+    const on = db.settings.decks.indexOf(dk.id)>=0;
+    const row=el('label','deck'+(on?' on':''));
+    row.innerHTML=`<input type="checkbox" ${on?'checked':''}><span class="dn">${dk.name}</span><span class="dc">${(DECK_CODES[dk.id]||[]).length} 穴・${dk.count} 卡</span>`;
+    row.querySelector('input').onchange=()=>{
+      const i=db.settings.decks.indexOf(dk.id);
+      if(i>=0) db.settings.decks.splice(i,1); else db.settings.decks.push(dk.id);
+      if(!db.settings.decks.length) db.settings.decks.push(dk.id);
+      saveAll(); renderAll();
+    };
+    d.appendChild(row);
+  });
+}
+
+function bar(row){
+  const seg=(n,cls)=> n? `<i class="${cls}" style="width:${n/row.total*100}%"></i>`:'';
+  return `<div class="bar">${seg(row.mastered,'m')}${seg(row.pending,'p')}${seg(row.unmastered,'n')}</div>`;
+}
+
+function renderProgress(){
+  const st = deckStats(db, DECK_CODES);
+  const box=document.getElementById('progress'); box.innerHTML='';
+  db.settings.decks.forEach(id=>{
+    const dk = DECKS.find(x=>x.id===id); const row=st[id]; if(!dk||!row) return;
+    const d=el('div','prow');
+    d.innerHTML=`<div class="ph"><b>${dk.name}</b><span>${row.mastered}/${row.total} 穴已掌握・${row.pct}%</span></div>${bar(row)}`;
+    box.appendChild(d);
+  });
+  const sel = {}; db.settings.decks.forEach(id=>sel[id]=DECK_CODES[id]);
+  const all = overall(db, sel);
+  const t=el('div','prow total');
+  t.innerHTML=`<div class="ph"><b>所選牌組總計</b><span>${all.mastered}/${all.total}・${all.pct}%｜待確認 ${all.pending}｜未掌握 ${all.unmastered}</span></div>${bar(all)}`;
+  box.appendChild(t);
+}
+
+function renderLearn(){
+  const codes = selectedCodes().filter(c => get(db,c).state===STATE.NEW && !((db.daily[DATE]&&db.daily[DATE].new)||[]).includes(c));
+  const take = codes.slice(0, db.settings.quota);
+  const box=document.getElementById('learn'); box.innerHTML='';
+  if(!take.length){ box.innerHTML='<div class="sub">所選牌組的未掌握卡都學過了，或今天已排完。換牌組或加張數再試。</div>'; return; }
+  box.innerHTML=`<div class="sub">今天要學 ${take.length} 張（配額 ${db.settings.quota}）</div>`;
+  const list=el('div','chips');
+  take.forEach(c=>list.appendChild(el('span','chip', NAME[c]||c)));
+  box.appendChild(list);
+  const b=el('button','btn','已學習，開始出題');
+  b.onclick=()=>{ markLearned(db, take, DATE); saveAll(); startQuiz(take); };
+  box.appendChild(b);
+}
+
+let queue=[], gi=0, answered={};
+function startQuiz(codes){
+  const groups=[]; for(let i=0;i<codes.length;i+=5) groups.push(codes.slice(i,i+5));
+  queue = groups.map(g=>buildGroup(CARDS, g, db, DATE, Math.min(5,g.length)));
+  gi=0; answered={};
+  document.getElementById('quizwrap').style.display='block';
+  document.getElementById('learnwrap').style.display='none';
+  renderGroup();
+}
+
+function renderGroup(){
+  const list=document.getElementById('quizlist'); list.innerHTML='';
+  const g=queue[gi]||[];
+  document.getElementById('quiztitle').textContent=`第 ${gi+1} / ${queue.length} 組・${g.length} 題`;
+  g.forEach((q,i)=>{
+    const box=el('div','q');
+    box.innerHTML=`<div class="qhead">第 ${i+1} 題・${{name2loc:'名稱→定位',loc2name:'定位→名稱',meridian:'歸經',wushu:'五輸角色',quickfind:'口訣'}[q.type]}</div><div class="stem">${q.stem}</div><div class="opts"></div><div class="exp"><button>AI 解析</button><div class="body"></div></div>`;
+    const opts=box.querySelector('.opts');
+    q.options.forEach((o,j)=>{
+      const o2=el('div','opt',`<span class="k">${'ABCD'[j]}</span><span>${o}</span>`);
+      o2.onclick=()=>{ if(box.dataset.sub) return; [...opts.children].forEach(x=>x.classList.remove('sel')); o2.classList.add('sel'); q.selected=j; };
+      opts.appendChild(o2);
+    });
+    box._q=q; list.appendChild(box);
+  });
+  document.getElementById('result').textContent='';
+  document.getElementById('next').style.display='none';
+  document.getElementById('submit').style.display='inline-block';
+}
+
+document.addEventListener('click', e=>{
+  if(e.target.id==='submit'){
+    let right=0; const results=[];
+    [...document.querySelectorAll('#quizlist .q')].forEach(box=>{
+      const q=box._q; box.dataset.sub='1';
+      [...box.querySelectorAll('.opt')].forEach((o2,j)=>{ o2.classList.remove('sel'); if(j===q.answerIndex) o2.classList.add('right'); if(q.selected===j&&j!==q.answerIndex) o2.classList.add('wrong'); });
+      if(q.selected===q.answerIndex) right++;
+      else {
+        const body=box.querySelector('.exp .body');
+        body.textContent='你選了 '+(q.selected==null?'（未作答）':'ABCD'[q.selected]+'。')+String.fromCharCode(10,10)+q.explain;
+        box.querySelector('.exp').style.display='block';
+        const btn=box.querySelector('.exp button');
+        btn.onclick=()=>{ body.style.display='block'; btn.style.display='none'; };
+      }
+      results.push({code:q.code, correct:q.selected===q.answerIndex});
+    });
+    submitGroup(db, results, DATE); results.forEach(r=>{ if(!r.correct){} }); saveAll();
+    document.getElementById('result').textContent=`答對 ${right} / ${results.length}（答錯的題可按 AI 解析）`;
+    document.getElementById('submit').style.display='none';
+    document.getElementById('next').style.display='inline-block';
+    document.getElementById('next').textContent = (gi+1<queue.length) ? '下一組' : '完成，回今日頁';
+    renderProgress();
+  }
+  if(e.target.id==='next'){
+    if(gi+1<queue.length){ gi++; renderGroup(); }
+    else { document.getElementById('quizwrap').style.display='none'; document.getElementById('learnwrap').style.display='block'; renderAll(); }
+  }
+});
+
+function renderAll(){ renderSettings(); renderProgress(); renderLearn(); }
+renderAll();
+"""
+
+html = """<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>抽卡・今日學習</title>
+<style>
+:root{--ink:#1b2430;--sub:#5b6675;--line:#dde3ea;--bg:#f4f6f9;--acc:#2a6f5b;--warn:#b4472f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "Noto Sans TC",system-ui,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:20px 14px 70px}
+h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
+.sec h2{font-size:15px;margin:0 0 8px;color:var(--acc)}
+.sub{color:var(--sub);font-size:13px}
+.pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;cursor:pointer;font-size:14px}
+.pill.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.deck{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 10px;margin:0 0 6px;cursor:pointer}
+.deck.on{border-color:var(--acc);background:#f2f8f5}
+.deck input{accent-color:var(--acc)}
+.dn{flex:1;font-size:14px}.dc{color:var(--sub);font-size:12px}
+.prow{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.ph{display:flex;justify-content:space-between;gap:10px;font-size:13px}.ph b{font-size:14px}
+.bar{display:flex;height:8px;background:#eef1f5;border-radius:6px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%}.bar .m{background:var(--acc)}.bar .p{background:#d9a441}.bar .n{background:#c3ccd6}
+.total{background:#fbfcfd;border-color:#b9c4cf}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin-top:8px}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.qhead{font-size:12px;color:var(--sub);margin-bottom:4px}
+.stem{font-weight:600;margin-bottom:8px}
+.opt{display:flex;gap:9px;border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin:7px 0;cursor:pointer}
+.opt.sel{border-color:var(--acc);background:#f2f8f5}
+.opt.right{border-color:var(--acc);background:#e8f4ee}
+.opt.wrong{border-color:var(--warn);background:#fbeeea}
+.opt .k{font-weight:700;width:16px;flex:0 0 16px}
+.exp{display:none;margin-top:8px}.exp button{background:var(--warn);color:#fff;border:0;border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer}
+.exp .body{display:none;margin-top:8px;background:#fff8f3;border-left:3px solid var(--warn);padding:9px 11px;white-space:pre-wrap;font-size:13px;border-radius:8px}
+</style></head><body><div class="wrap">
+<h1>抽卡・今日學習</h1><div class="sub">勾牌組、選張數 → 學完按「已學習」→ 即時出題 → 答錯可按 AI 解析</div>
+
+<div class="sec" id="learnwrap">
+  <h2>① 每天學幾張</h2><div id="quota"></div>
+  <h2>② 要學哪些牌組</h2><div id="decks"></div>
+</div>
+
+<div class="sec">
+  <h2>③ 進度</h2><div id="progress"></div>
+</div>
+
+<div class="sec" id="learn">
+  <h2>④ 今日新卡</h2>
+</div>
+
+<div class="sec" id="quizwrap" style="display:none">
+  <h2 id="quiztitle">出題</h2><div id="quizlist"></div>
+  <button class="btn" id="submit">交卷</button>
+  <button class="btn" id="next" style="display:none">下一組</button>
+  <div class="sub" id="result"></div>
+</div>
+</div>
+<script>
+const CARDS_DATA = __CARDS__;
+const DECKS = __DECKS__;
+const CARDS = CARDS_DATA.cards;
+__SRS__
+const SRS = { questionHistory, pickType, tooSimilar, recordQuestion };
+__QUIZ__
+__UI__
+</script></body></html>"""
+
+html = html.replace('__CARDS__', json.dumps({"cards":cards}, ensure_ascii=False))
+html = html.replace('__DECKS__', json.dumps(decks, ensure_ascii=False))
+html = html.replace('__SRS__', mod('srs.js'))
+html = html.replace('__QUIZ__', mod('quiz.js'))
+html = html.replace('__UI__', UI)
+(site/'quiz_demo.html').write_text(html, encoding='utf-8')
+print('ok', len(html))
