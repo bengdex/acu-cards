@@ -470,7 +470,7 @@ function renderSettings(){
     row.querySelector('input').onchange=()=>{
       const i=db.settings.decks.indexOf(dk.id);
       if(i>=0) db.settings.decks.splice(i,1); else db.settings.decks.push(dk.id);
-      if(!db.settings.decks.length) db.settings.decks.push(dk.id);
+      // 允許全部取消；此時不出卡，只提示（不再偷偷回填上一個牌組）
       saveAll(); renderAll();
     };
     d.appendChild(row);
@@ -502,6 +502,7 @@ function renderLearn(){
   const codes = selectedCodes().filter(c => get(db,c).state===STATE.NEW && !((db.daily[DATE]&&db.daily[DATE].new)||[]).includes(c));
   const take = codes.slice(0, db.settings.quota);
   const box=document.getElementById('learn'); box.innerHTML='';
+  if(!db.settings.decks.length){ box.innerHTML='<div class="sub">還沒勾牌組。先在上面勾至少一個，才會出今日新卡。</div>'; return; }
   if(!take.length){ box.innerHTML='<div class="sub">所選牌組的未掌握卡都學過了，或今天已排完。換牌組或加張數再試。</div>'; return; }
   box.innerHTML=`<div class="sub">今天要學 ${take.length} 張（配額 ${db.settings.quota}）</div>`;
   const list=el('div','chips');
@@ -518,7 +519,9 @@ const CARDS_BY_CODE = {}; CARDS.forEach(c=>{ (CARDS_BY_CODE[c.code]=CARDS_BY_COD
 
 function openBrowse(codes){
   browse = { codes, cards: [], i:0, flipped:false };
-  codes.forEach(code=>{ browse.cards.push(...(CARDS_BY_CODE[code]||[])); });   // 一穴兩張（兩切角）
+  // ★ 只取「勾選牌組」內的卡，不要把同穴其他牌組的卡混進來
+  const allowed = CARDS.filter(c => db.settings.decks.indexOf(c.deck) >= 0);
+  codes.forEach(code=>{ allowed.filter(c=>c.code===code).forEach(c=>browse.cards.push(c)); });
   document.getElementById('learnwrap').style.display='none';
   document.getElementById('browsewrap').style.display='block';
   renderBrowse();
@@ -552,7 +555,9 @@ document.addEventListener('click', e=>{
 let queue=[], gi=0, answered={};
 function startQuiz(codes){
   const groups=[]; for(let i=0;i<codes.length;i+=5) groups.push(codes.slice(i,i+5));
-  queue = groups.map(g=>buildGroup(CARDS, g, db, DATE, Math.min(5,g.length)));
+  // 出題與干擾項也只用勾選牌組內的卡，避免選項冒出別牌組的穴
+  const allowedCards = CARDS.filter(c => db.settings.decks.indexOf(c.deck) >= 0);
+  queue = groups.map(g=>buildGroup(allowedCards, g, db, DATE, Math.min(5,g.length)));
   gi=0; answered={};
   document.getElementById('quizwrap').style.display='block';
   document.getElementById('browsewrap').style.display='none';
