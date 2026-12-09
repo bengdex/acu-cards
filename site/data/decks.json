@@ -113,7 +113,25 @@
    "name": "十六郄穴",
    "section": "郄穴・十六郄穴",
    "count": 32
+  },
+  {
+   "id": "deck-bamai",
+   "name": "八脈交會穴",
+   "section": "八脈交會・八脈交會穴",
+   "count": 16
+  },
+  {
+   "id": "deck-hui",
+   "name": "八會穴",
+   "section": "會穴・八會穴",
+   "count": 16
+  },
+  {
+   "id": "deck-xiahe",
+   "name": "六腑下合穴",
+   "section": "下合穴・六腑下合穴",
+   "count": 12
   }
  ],
- "count": 19
+ "count": 22
 }
