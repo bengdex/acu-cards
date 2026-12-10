@@ -60,6 +60,7 @@
   }
   .controls button.main{background:var(--ink);color:#fff;border-color:var(--ink);flex:1.4}
   .pos{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+.quizentry{margin-left:auto;font-size:13px;color:#fff;background:#2a6f5b;padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
   footer{margin-top:18px;font-size:12px;color:var(--muted);line-height:1.7}
 </style>
 </head>
@@ -68,6 +69,7 @@
   <div class="title">
     <h1>針灸記憶卡</h1>
     <span id="count">—</span>
+    <a class="quizentry" href="quiz.html">抽卡・今日學習 →</a>
   </div>
   <div class="deckbar" id="deckbar"></div>
 </header>
@@ -107,7 +109,7 @@
   <p class="pos" id="pos"></p>
 </main>
 
-<footer>資料版本 v1.0.1，共 <span id="total">—</span> 張卡。翻卡只作瀏覽，復習排程與答題記錄在之後的抽卡流程處理。</footer>
+<footer>資料版本 v1.0.1，共 <span id="total">—</span> 張卡。翻卡只作瀏覽，復習排程與答題記錄請到 <a href="quiz.html">抽卡・今日學習</a>。</footer>
 
 <script>
 const DATA = __DATA__;

@@ -356,19 +356,37 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 </div>
 </div>
 <script>
-const CARDS_DATA = __CARDS__;
-const DECKS = __DECKS__;
-const CARDS = CARDS_DATA.cards;
+__DATA__
 __SRS__
 const SRS = { questionHistory, pickType, tooSimilar, recordQuestion };
 __QUIZ__
+function start(){
 __UI__
+}
+__BOOT__
 </script></body></html>"""
 
-html = html.replace('__CARDS__', json.dumps({"cards":cards}, ensure_ascii=False))
-html = html.replace('__DECKS__', json.dumps(decks, ensure_ascii=False))
 html = html.replace('__SRS__', mod('srs.js'))
 html = html.replace('__QUIZ__', mod('quiz.js'))
 html = html.replace('__UI__', UI)
-(site/'quiz_demo.html').write_text(html, encoding='utf-8')
-print('ok', len(html))
+demo_html = html.replace('__DATA__', 'const CARDS = ' + json.dumps(cards, ensure_ascii=False) + '.cards;\nconst DECKS = ' + json.dumps(decks, ensure_ascii=False) + ';')
+demo_html = demo_html.replace('__BOOT__', 'start();')
+(site/'quiz_demo.html').write_text(demo_html, encoding='utf-8')
+
+live_html = html.replace('__DATA__', 'let CARDS = [], DECKS = [];')
+live_html = live_html.replace('__BOOT__', '''
+(async function boot(){
+  try{
+    const [c,d] = await Promise.all([
+      fetch('data/cards.json').then(r=>r.json()),
+      fetch('data/decks.json').then(r=>r.json())
+    ]);
+    CARDS = c.cards; DECKS = d.decks;
+    start();
+  }catch(err){
+    document.getElementById('learn').innerHTML = '<div class="sub">資料載入失敗：'+err.message+'（請確認 data/cards.json 可讀）</div>';
+  }
+})();
+''')
+(site/'quiz.html').write_text(live_html, encoding='utf-8')
+print('demo', len(demo_html), 'live', len(live_html))

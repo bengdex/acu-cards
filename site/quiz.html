@@ -1,0 +1,721 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>抽卡・今日學習</title>
+<style>
+:root{--ink:#1b2430;--sub:#5b6675;--line:#dde3ea;--bg:#f4f6f9;--acc:#2a6f5b;--warn:#b4472f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "Noto Sans TC",system-ui,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:20px 14px 70px}
+h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
+.sec h2{font-size:15px;margin:0 0 8px;color:var(--acc)}
+.sub{color:var(--sub);font-size:13px}
+.pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;margin:0 6px 6px 0;cursor:pointer;font-size:14px}
+.pill.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.deck{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 10px;margin:0 0 6px;cursor:pointer}
+.deck.on{border-color:var(--acc);background:#f2f8f5}
+.deck input{accent-color:var(--acc)}
+.dn{flex:1;font-size:14px}.dc{color:var(--sub);font-size:12px}
+.prow{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.ph{display:flex;justify-content:space-between;gap:10px;font-size:13px}.ph b{font-size:14px}
+.bar{display:flex;height:8px;background:#eef1f5;border-radius:6px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%}.bar .m{background:var(--acc)}.bar .p{background:#d9a441}.bar .n{background:#c3ccd6}
+.total{background:#fbfcfd;border-color:#b9c4cf}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
+.chip.due{border-color:#d9a441;background:#fffaf0}
+.chip i{font-style:normal;color:#a2762a;font-size:11px;margin-left:4px}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin-top:8px}
+.hint{font-size:13px;color:#7a8696;background:#fffdf3;border:1px dashed #e3d9b8;border-radius:9px;padding:7px 10px;margin:6px 0 10px}
+.bcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin:8px 0 10px;min-height:130px;cursor:pointer;user-select:none}
+.bcard .fl{font-size:12px;color:var(--sub);margin-bottom:8px}
+.bcard .btext{font-size:16px;line-height:1.8;white-space:pre-wrap}
+.bcard .btext.big{font-size:21px;font-weight:600;text-align:center;padding:18px 0}
+.bcard .bextra{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);color:var(--sub);font-size:13px;line-height:1.8}
+.brow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ghostb{background:#fff;color:var(--acc);border:1px solid var(--acc);border-radius:10px;padding:9px 14px;font-size:14px;cursor:pointer;text-decoration:none}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.qhead{font-size:12px;color:var(--sub);margin-bottom:4px}
+.stem{font-weight:600;margin-bottom:8px}
+.opt{display:flex;gap:9px;border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin:7px 0;cursor:pointer}
+.opt.sel{border-color:var(--acc);background:#f2f8f5}
+.opt.right{border-color:var(--acc);background:#e8f4ee}
+.opt.wrong{border-color:var(--warn);background:#fbeeea}
+.opt .k{font-weight:700;width:16px;flex:0 0 16px}
+.exp{display:none;margin-top:8px}.exp button{background:var(--warn);color:#fff;border:0;border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer}
+.exp .body{display:none;margin-top:8px;background:#fff8f3;border-left:3px solid var(--warn);padding:9px 11px;white-space:pre-wrap;font-size:13px;border-radius:8px}
+</style></head><body><div class="wrap">
+<h1>抽卡・今日學習</h1><div class="sub">勾牌組、選張數 → 學完按「已學習」→ 即時出題 → 答錯可按 AI 解析</div>
+
+<div class="sec" id="learnwrap">
+  <h2>① 每天學幾張</h2><div id="quota"></div>
+  <h2>② 要學哪些牌組</h2><div id="decks"></div>
+</div>
+
+<div class="sec">
+  <h2>③ 進度</h2><div id="progress"></div>
+</div>
+
+<div class="sec" id="review">
+  <h2>④ 今日到期複習</h2>
+</div>
+
+<div class="sec" id="learn">
+  <h2>⑤ 今日新卡</h2>
+</div>
+
+<div class="sec" id="browsewrap" style="display:none">
+  <h2>⑥ 記卡（正面↔背面，循環）</h2>
+  <div class="sub" id="browseinfo"></div>
+  <div class="hint">點一下卡片，就翻到另一面（正面 ↔ 背面）；看幾輪都可以，想停就按下面的「已學習」。</div>
+  <div class="bcard" id="bcard"></div>
+  <div class="brow">
+    <button class="btn ghostb" id="bprev">上一張</button>
+    <button class="btn ghostb" id="bnext">下一張</button>
+    <a class="btn ghostb" id="blink" target="_blank" rel="noopener" style="display:none"></a>
+    <button class="btn" id="blearn">已學習，開始出題</button>
+  </div>
+</div>
+
+<div class="sec">
+  <h2>⑧ 備份與匯出</h2>
+  <div class="brow">
+    <button class="btn ghostb" id="expprog">匯出進度 JSON</button>
+    <label class="btn ghostb" for="impprog">匯入進度 JSON</label>
+    <input type="file" id="impprog" accept=".json,application/json" style="display:none">
+    <button class="btn ghostb" id="expsrs" style="display:none"></button>
+    <button class="btn ghostb" id="exanki">匯出 Anki（所選牌組）</button>
+    <button class="btn ghostb" id="exankiAll">匯出 Anki（全部）</button>
+  </div>
+  <div class="sub" style="margin-top:6px">Anki 檔為「正面→背面→標籤」三欄 Tab 分隔；匯入 Anki 時選 Basic、分隔符 Tab、關閉 HTML 亦可。</div>
+</div>
+
+<div class="sec" id="quizwrap" style="display:none">
+  <h2 id="quiztitle">⑦ 出題</h2><div id="quizlist"></div>
+  <button class="btn" id="submit">交卷</button>
+  <button class="btn" id="next" style="display:none">下一組</button>
+  <div class="sub" id="result"></div>
+</div>
+</div>
+<script>
+let CARDS = [], DECKS = [];
+/* 題庫抽卡・資料層（S1）
+ * 狀態機：未掌握 →（已學習）→ 待確認 →（連續兩天全對）→ 已掌握
+ * 失效：待確認或已掌握期間任一題答錯 → 未掌握（階梯歸零）
+ * 階梯：1／3／5／7／14／28 天
+ */
+const KEY = 'acu.srs.v1';
+const LADDER = [1, 3, 5, 7, 14, 28];
+const STATE = { NEW: '未掌握', PENDING: '待確認', MASTERED: '已掌握' };
+const QUOTA_OPTIONS = [5, 10, 15, 20, 30, 50];
+const GROUP_SIZE = 5;
+
+function today(){ const d=new Date(); const p=n=>String(n).padStart(2,'0'); return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`; }
+function addDays(dateStr, n){ const d=new Date(dateStr+'T00:00:00'); d.setDate(d.getDate()+n); const p=x=>String(x).padStart(2,'0'); return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`; }
+function diffDays(a,b){ return Math.round((new Date(b+'T00:00:00')-new Date(a+'T00:00:00'))/86400000); }
+
+function blank(quota=15){
+  return { v:1, quota, cards:{}, daily:{}, updatedAt:null };
+}
+function load(store){
+  const s = store && store.getItem ? store.getItem(KEY) : null;
+  if(!s) return blank();
+  try { const d=JSON.parse(s); if(!d || d.v!==1) return blank(); d.cards=d.cards||{}; d.daily=d.daily||{}; return d; } catch(e){ return blank(); }
+}
+function save(db, store){
+  db.updatedAt = new Date().toISOString();
+  if(store && store.setItem) store.setItem(KEY, JSON.stringify(db));
+  return db;
+}
+
+/* 每日配額 */
+function setQuota(db, n){
+  if(!QUOTA_OPTIONS.includes(n)) throw new Error('配額只接受 '+QUOTA_OPTIONS.join('/'));
+  db.quota = n; return db;
+}
+function groupsFor(quota){ return Math.ceil(quota / GROUP_SIZE); }
+
+/* 取卡狀態（沒有紀錄視為未掌握） */
+function get(db, code){
+  return db.cards[code] || { state: STATE.NEW, stage:0, due:null, streak:[], lapses:0, lastWrong:null };
+}
+function cardOf(db, code){ const c=get(db,code); db.cards[code]=c; return c; }
+
+/* 使用者按「已學習」：未掌握 → 待確認，當天立刻出題 */
+function markLearned(db, codes, date=today()){
+  for(const code of codes){
+    const c = cardOf(db, code);
+    if(c.state === STATE.MASTERED) continue;      // 已掌握不重複學習
+    c.state = STATE.PENDING;
+    c.stage = 0;
+    c.due = date;                                  // 當天就要考
+    c.streak = c.streak || [];
+    c.learnedOn = date;
+  }
+  const d = db.daily[date] = db.daily[date] || { new:[], answered:0, correct:0 };
+  for(const code of codes) if(!d.new.includes(code)) d.new.push(code);
+  return db;
+}
+
+/* 交一組答卷：results = [{code, correct}] */
+function submitGroup(db, results, date=today()){
+  const touched = [];
+  for(const r of results){
+    const c = cardOf(db, r.code);
+    const wasMastered = c.state === STATE.MASTERED;
+    const wasPending = c.state === STATE.PENDING;
+
+    if(r.correct){
+      if(wasPending){
+        c.streak = (c.streak||[]).filter(x=>x!==date);
+        c.streak.push(date); c.streak.sort();
+        // 連續兩天（含今天與前一天）
+        const last = c.streak[c.streak.length-1], prev = c.streak[c.streak.length-2];
+        const consecutive = prev && diffDays(prev, last) === 1;
+        if(consecutive){
+          c.state = STATE.MASTERED; c.stage = 0; c.due = addDays(date, LADDER[0]);
+          c.streak = [];
+        } else {
+          c.state = STATE.PENDING; c.due = addDays(date, 1);
+        }
+      } else if(wasMastered){
+        c.stage = Math.min((c.stage||0)+1, LADDER.length-1);
+        c.due = addDays(date, LADDER[c.stage]);
+      } else {
+        // 未掌握卻答對（例如直接抽到新卡）：維持待確認
+        c.state = STATE.PENDING; c.streak = [date]; c.due = addDays(date,1);
+      }
+    } else {
+      c.state = STATE.NEW; c.stage = 0; c.streak = []; c.due = null;
+      c.lapses = (c.lapses||0)+1; c.lastWrong = date;
+    }
+    touched.push({ code:r.code, state:c.state, stage:c.stage, due:c.due });
+  }
+  const d = db.daily[date] = db.daily[date] || { new:[], answered:0, correct:0 };
+  d.answered += results.length;
+  d.correct += results.filter(r=>r.correct).length;
+  return { db, touched };
+}
+
+/* 今日到期複習（due 在今天或更早；已掌握優先） */
+function dueToday(db, date=today()){
+  const out = [];
+  for(const [code,c] of Object.entries(db.cards)){
+    if(!c.due) continue;
+    if(c.due <= date) out.push({ code, state:c.state, stage:c.stage, due:c.due, overdue: diffDays(c.due, date) });
+  }
+  out.sort((a,b)=> (a.state===STATE.MASTERED?-1:1)-(b.state===STATE.MASTERED?-1:1) || a.due.localeCompare(b.due));
+  return out;
+}
+
+/* 今日新卡：未掌握且今天還沒學過 */
+function newForToday(db, allCodes, date=today()){
+  const learned = new Set((db.daily[date]?.new)||[]);
+  return allCodes.filter(code => !learned.has(code) && get(db,code).state === STATE.NEW).slice(0, db.quota);
+}
+
+/* 統計 */
+function stats(db){
+  let m=0,p=0,n=0;
+  for(const c of Object.values(db.cards)){
+    if(c.state===STATE.MASTERED) m++;
+    else if(c.state===STATE.PENDING) p++;
+    else n++;
+  }
+  return { mastered:m, pending:p, unmastered:n, tracked:Object.keys(db.cards).length, quota:db.quota };
+}
+
+/* 牌組／整體統計：byDeck = { deckId: [code...] } */
+function deckStats(db, byDeck){
+  const out = {};
+  for(const [deck, codes] of Object.entries(byDeck)){
+    const row = { total:codes.length, mastered:0, pending:0, unmastered:0, pct:0 };
+    for(const code of codes){
+      const st = get(db, code).state;
+      if(st === STATE.MASTERED) row.mastered++;
+      else if(st === STATE.PENDING) row.pending++;
+      else row.unmastered++;
+    }
+    row.pct = row.total ? Math.round(row.mastered / row.total * 100) : 0;
+    out[deck] = row;
+  }
+  return out;
+}
+function overall(db, byDeck){
+  const codes = new Set();
+  for(const list of Object.values(byDeck)) for(const c of list) codes.add(c);
+  let m=0,p=0,n=0;
+  for(const code of codes){
+    const st = get(db, code).state;
+    if(st===STATE.MASTERED) m++; else if(st===STATE.PENDING) p++; else n++;
+  }
+  return { total:codes.size, mastered:m, pending:p, unmastered:n, pct: codes.size ? Math.round(m/codes.size*100) : 0 };
+}
+
+/* 匯出／匯入 */
+function exportJSON(db){ return JSON.stringify(db, null, 2); }
+function importJSON(text){
+  const d = JSON.parse(text);
+  if(!d || d.v!==1) throw new Error('格式不符：需要 v1 備份');
+  d.cards = d.cards||{}; d.daily = d.daily||{};
+  return d;
+}
+
+
+/* ── 出題歷史（防重複，28 天窗口）───────────────
+ * 每張卡記下出過的題：日期、題型、題目指紋（正解＋干擾項的組合雜湊）
+ * 下次生成前先查窗口內歷史：同題型且指紋相近 → 換題型或換干擾項
+ */
+const Q_WINDOW_DAYS = 28;
+
+function recordQuestion(db, code, q, date=today()){
+  const c = cardOf(db, code);
+  c.qh = c.qh || [];
+  c.qh.push({ d: date, type: q.type, fp: q.fp || '' });
+  // 只留窗口內的，避免無限長大
+  c.qh = c.qh.filter(x => diffDays(x.d, date) < Q_WINDOW_DAYS + 1);
+  return c.qh;
+}
+
+function questionHistory(db, code, date=today()){
+  const c = get(db, code);
+  return (c.qh || []).filter(x => diffDays(x.d, date) < Q_WINDOW_DAYS + 1);
+}
+
+/* 兩題有多像：同題型 +1 分，同一組干擾項（fp 相同）+2 分
+ * ≥2 分視為太像，必須換 */
+function tooSimilar(q, history){
+  if(!history || !history.length) return { similar:false, score:0, hit:null };
+  let best = { similar:false, score:0, hit:null };
+  for(const h of history){
+    let score = 0;
+    if(h.type === q.type) score += 1;
+    if(h.fp && q.fp && h.fp === q.fp) score += 2;
+    if(score > best.score) best = { similar: score >= 2, score, hit:h };
+  }
+  return best;
+}
+
+/* 生成端用：先挑一個窗口內沒用過的題型 */
+function pickType(types, history, rnd=Math.random){
+  const hist = history || [];
+  const used = new Set(hist.map(h=>h.type));
+  const fresh = types.filter(t=>!used.has(t));
+  if(fresh.length) return fresh[Math.floor(rnd()*fresh.length)];
+  // 全用過：挑最久沒出過的
+  const lastUse = {};
+  for(const h of hist){ if(!lastUse[h.type] || h.d > lastUse[h.type]) lastUse[h.type] = h.d; }
+  let best = types[0], bestDate = null;
+  for(const t of types){ const d = lastUse[t] || '0000-00-00'; if(!bestDate || d < bestDate){ best = t; bestDate = d; } }
+  return best;
+}
+
+
+/* 牌組進度：勾了哪些牌組，各別掌握率＋全體掌握率 */
+function deckProgress(db, cards, selectedDecks){
+  const deckInfo = {};
+  for(const c of cards){
+    if(!deckInfo[c.deck]) deckInfo[c.deck] = { id:c.deck, name:c.name, section:c.section||'', codes:new Set() };
+    deckInfo[c.deck].codes.add(c.code);
+  }
+  const list = [];
+  for(const [id, info] of Object.entries(deckInfo)){
+    let m=0,p=0,n=0;
+    for(const code of info.codes){
+      const st = get(db, code).state;
+      if(st===STATE.MASTERED) m++; else if(st===STATE.PENDING) p++; else n++;
+    }
+    const total = info.codes.size;
+    list.push({ id, name: info.name, section: info.section, total, mastered:m, pending:p, unmastered:n, pct: total? Math.round(m/total*100):0 });
+  }
+  const picked = selectedDecks && selectedDecks.length ? list.filter(d=>selectedDecks.includes(d.id)) : list;
+  const sum = (k) => picked.reduce((a,d)=>a+d[k],0);
+  const overall = { total:sum('total'), mastered:sum('mastered'), pending:sum('pending'), unmastered:sum('unmastered'),
+                    pct: sum('total') ? Math.round(sum('mastered')/sum('total')*100) : 0 };
+  return { decks: list, selected: picked, overall };
+}
+
+
+
+const SRS = { questionHistory, pickType, tooSimilar, recordQuestion };
+/* 題庫抽卡・出題引擎（S2）
+ * 即時生成四選一，不預存題庫：
+ *   1) 名稱→定位   2) 定位→名稱   3) 名稱→所屬經
+ *   4) 名稱→五輸角色   5) 口訣→名稱
+ * 定位題只對「有定位欄」的穴可用（目前 60/138，五輸批）；沒有就換型，不硬編。
+ */
+
+const TYPES = ['name2loc','loc2name','meridian','wushu','quickfind'];
+const locCache = new WeakMap();
+
+function hash(str){ let h=0; for(let i=0;i<str.length;i++){ h=(h*31+str.charCodeAt(i))%2147483647; } return 'q'+h; }
+function shuffle(arr,rnd=Math.random){ const a=arr.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(rnd()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function pick(arr,n,rnd=Math.random){ return shuffle(arr,rnd).slice(0,n); }
+function firstSentence(text,max=70){ if(!text) return ''; const t=text.split(/[。；]/).filter(Boolean)[0]||text; return t.length>max?t.slice(0,max)+'…':t; }
+
+/* 只認 angle 為「穴名→定位」的卡；沒有就是沒有 */
+function locMap(cards){
+  if(locCache.has(cards)) return locCache.get(cards);
+  const m={};
+  for(const c of cards){
+    if(!c.back || m[c.code]) continue;
+    if(!/定位/.test(c.angle||'')) continue;
+    // 「穴名→定位與所募之臟」這種：取「；」之後才是定位
+    let t = c.back;
+    if(c.angle!=='穴名→定位' && t.indexOf('；')>=0) t = t.split('；').slice(1).join('；');
+    if(!/寸|寸|凹陷|際|節段|旁開/.test(t)) continue;   // 沒有定位語彙就不收
+    m[c.code]=firstSentence(t,70);
+  }
+  locCache.set(cards,m); return m;
+}
+function parseWushu(card){ const m=/五輸[／/]五行[：:]\s*([井滎輸經合])[／/]([木火土金水])/.exec(card.extra||''); return m?{role:m[1]+'穴',element:m[2]}:null; }
+function parseQuick(card){ const m=/快速找穴[：:]\s*([^。]+。?)/.exec(card.extra||''); return m?m[1].trim():null; }
+
+function typesFor(card,cards){
+  const m=locMap(cards), out=['meridian'];
+  if(m[card.code]) out.push('name2loc','loc2name');
+  if(parseWushu(card)) out.push('wushu');
+  if(parseQuick(card)) out.push('quickfind');
+  return out;
+}
+
+function otherValues(card,cards,field,need,rnd){
+  const used=new Set([field==='loc'?(locMap(cards)[card.code]||''):(card[field]||'')]);
+  const out=[]; const m=locMap(cards);
+  const take=list=>{
+    for(const c of shuffle(list,rnd)){
+      if(out.length>=need) return true;
+      if(c.code===card.code) continue;
+      const v = field==='loc' ? m[c.code] : c[field];
+      if(!v||used.has(v)) continue;
+      used.add(v); out.push(v);
+    }
+    return out.length>=need;
+  };
+  if(!take(cards.filter(c=>c.meridian===card.meridian))) take(cards.filter(c=>c.deck===card.deck));
+  if(out.length<need) take(cards);
+  return out;
+}
+
+function makeQuestion(card,type,cards,rnd=Math.random){
+  const m=locMap(cards); let stem, answerText, distractors=[], field='name';
+  if(type==='name2loc'){ if(!m[card.code]) return null; stem=`${card.name}的標準定位是？`; answerText=m[card.code]; field='loc'; }
+  else if(type==='loc2name'){ if(!m[card.code]) return null; stem=`「${m[card.code]}」是哪一穴的定位？`; answerText=card.name; }
+  else if(type==='meridian'){ stem=`${card.name}屬於哪一條經？`; answerText=card.meridian; field='meridian'; }
+  else if(type==='wushu'){ const w=parseWushu(card); if(!w) return null; stem=`${card.name}是五輸穴中的哪一種？`; answerText=w.role+(w.element?`（${w.element}）`:''); distractors=pick(['井穴（木）','滎穴（火）','輸穴（土）','經穴（金）','合穴（水）'].filter(x=>x!==answerText),3,rnd); }
+  else if(type==='quickfind'){ const q=parseQuick(card); if(!q||q.length<10) return null; stem=`口訣「${firstSentence(q,40)}」指的是哪一穴？`; answerText=card.name; }
+  else return null;
+
+  if(!answerText) return null;
+  if(!distractors.length) distractors=otherValues(card,cards,field,3,rnd);
+  const uniq=[...new Set([answerText,...distractors])];
+  if(uniq.length<4) return null;
+  const options=shuffle(uniq.slice(0,4),rnd);
+  return finish(card,type,stem,options,answerText,cards);
+}
+
+function finish(card,type,stem,options,answerText,cards){
+  const fp=hash(type+'|'+options.slice().sort().join('|'));
+  return { code:card.code, name:card.name, type, stem, options, answerIndex:options.indexOf(answerText), answerText, fp, explain:explainFor(card,type,answerText,cards) };
+}
+
+function explainFor(card,type,answerText,cards){
+  const m = cards?locMap(cards):{};
+  const typeName={name2loc:'定位題',loc2name:'認穴題',meridian:'歸經題',wushu:'五輸題',quickfind:'口訣題'}[type]||'題目';
+  const lines=[`【${typeName}】正解：${answerText}`];
+  if(type==='name2loc'||type==='loc2name'){ lines.push(`定位：${m[card.code]||card.back||''}`); const q=parseQuick(card); if(q) lines.push(`怎麼找：${q}`); }
+  if(type==='meridian') lines.push(`歸經：${card.meridian}。先想這條經的走向與鄰近穴，再用「不屬於這條經」排除。`);
+  if(type==='wushu'){ const w=parseWushu(card); if(w) lines.push(`五輸：${w.role}${w.element?`，五行屬${w.element}`:''}。陰經以輸為原，陽經原穴另立，別把原穴和輸穴混著記。`); }
+  if(type==='quickfind'){ const q=parseQuick(card); if(q) lines.push(`口訣記法：${q}`); }
+  if(card.caution) lines.push(`注意：${card.caution}`);
+  lines.push('易錯提醒：同經穴位距離近，先抓骨標誌再比寸數，不要憑「大概位置」。');
+  return lines.join('\n');
+}
+
+function buildGroup(cards,codes,db,date,n,rnd=Math.random){
+  const byCode=new Map();
+  for(const c of cards){ if(!byCode.has(c.code)) byCode.set(c.code,[]); byCode.get(c.code).push(c); }
+  const targets=codes.map(c=>byCode.get(c)).filter(Boolean);
+  if(!targets.length) return [];
+  const out=[];
+  for(let i=0;i<targets.length*8 && out.length<n;i++){
+    const card=targets[i%targets.length][0];
+    const hist=(db&&SRS)?SRS.questionHistory(db,card.code,date):[];
+    const avail=typesFor(card,cards);
+    if(!avail.length) continue;
+    let type=SRS?SRS.pickType(avail,hist,rnd):avail[Math.floor(rnd()*avail.length)];
+    let q=makeQuestion(card,type,cards,rnd), tries=0;
+    while((!q||(SRS&&SRS.tooSimilar(q,hist).similar))&&tries<avail.length){
+      type=avail[(avail.indexOf(type)+1)%avail.length];
+      q=makeQuestion(card,type,cards,rnd); tries++;
+    }
+    if(!q) continue;
+    if(out.some(x=>x.code===q.code)) continue;   // 一組內同一穴只出一題，避免狀態衝突
+    out.push(q);
+    if(db&&SRS) SRS.recordQuestion(db,q.code,{type:q.type,fp:q.fp},date);
+  }
+  return out;
+}
+
+
+
+function start(){
+
+const db = load(localStorage);
+if(!db.settings) db.settings = { decks:['deck-lu'], quota:15 };
+if(!db.settings.decks || !db.settings.decks.length) db.settings.decks = ['deck-lu'];
+
+const DECK_CODES = {}; DECKS.forEach(d=>DECK_CODES[d.id]=[]);
+CARDS.forEach(c=>{ if(DECK_CODES[c.deck] && DECK_CODES[c.deck].indexOf(c.code)<0) DECK_CODES[c.deck].push(c.code); });
+const NAME = {}; CARDS.forEach(c=>{ if(!NAME[c.code]) NAME[c.code]=c.name; });
+const MER = {}; CARDS.forEach(c=>{ if(!MER[c.code]) MER[c.code]=c.meridian; });
+
+function saveAll(){ save(db, localStorage); }
+function selectedCodes(){ const s=new Set(); db.settings.decks.forEach(d=>(DECK_CODES[d]||[]).forEach(c=>s.add(c))); return [...s]; }
+const DATE = today();
+
+function el(tag, cls, html){ const e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e; }
+
+function renderSettings(){
+  const q=document.getElementById('quota'); q.innerHTML='';
+  [5,10,15,20,30,50].forEach(n=>{
+    const b=el('button','pill'+(db.settings.quota===n?' on':''), n+' 張');
+    b.onclick=()=>{ db.settings.quota=n; saveAll(); renderAll(); };
+    q.appendChild(b);
+  });
+  const d=document.getElementById('decks'); d.innerHTML='';
+  DECKS.forEach(dk=>{
+    const on = db.settings.decks.indexOf(dk.id)>=0;
+    const row=el('label','deck'+(on?' on':''));
+    row.innerHTML=`<input type="checkbox" ${on?'checked':''}><span class="dn">${dk.name}</span><span class="dc">${(DECK_CODES[dk.id]||[]).length} 穴・${dk.count} 卡</span>`;
+    row.querySelector('input').onchange=()=>{
+      const i=db.settings.decks.indexOf(dk.id);
+      if(i>=0) db.settings.decks.splice(i,1); else db.settings.decks.push(dk.id);
+      // 允許全部取消；此時不出卡，只提示（不再偷偷回填上一個牌組）
+      saveAll(); renderAll();
+    };
+    d.appendChild(row);
+  });
+}
+
+function bar(row){
+  const seg=(n,cls)=> n? `<i class="${cls}" style="width:${n/row.total*100}%"></i>`:'';
+  return `<div class="bar">${seg(row.mastered,'m')}${seg(row.pending,'p')}${seg(row.unmastered,'n')}</div>`;
+}
+
+function renderProgress(){
+  const st = deckStats(db, DECK_CODES);
+  const box=document.getElementById('progress'); box.innerHTML='';
+  db.settings.decks.forEach(id=>{
+    const dk = DECKS.find(x=>x.id===id); const row=st[id]; if(!dk||!row) return;
+    const d=el('div','prow');
+    d.innerHTML=`<div class="ph"><b>${dk.name}</b><span>${row.mastered}/${row.total} 穴已掌握・${row.pct}%</span></div>${bar(row)}`;
+    box.appendChild(d);
+  });
+  const sel = {}; db.settings.decks.forEach(id=>sel[id]=DECK_CODES[id]);
+  const all = overall(db, sel);
+  const t=el('div','prow total');
+  t.innerHTML=`<div class="ph"><b>所選牌組總計</b><span>${all.mastered}/${all.total}・${all.pct}%｜待確認 ${all.pending}｜未掌握 ${all.unmastered}</span></div>${bar(all)}`;
+  box.appendChild(t);
+}
+
+function dueList(){
+  const allowed = new Set(selectedCodes());
+  return dueToday(db, DATE).filter(x => allowed.has(x.code));
+}
+function renderReview(){
+  const box=document.getElementById('review'); box.innerHTML='';
+  const list=dueList();
+  const overdue = list.filter(x=>x.overdue>0).length;
+  box.innerHTML = list.length
+    ? `<div class="sub">今天到期 ${list.length} 穴${overdue?`（逾期 ${overdue}）`:''}，先複習再學新卡。</div>`
+    : '<div class="sub">今天沒有到期複習。</div>';
+  if(list.length){
+    const chips=el('div','chips');
+    list.slice(0,30).forEach(x=>{
+      const label = x.state===STATE.MASTERED ? `第${x.stage+1}階` : '確認';
+      chips.appendChild(el('span','chip due', `${NAME[x.code]||x.code}<i>${label}</i>`));
+    });
+    box.appendChild(chips);
+    const b=el('button','btn','開始複習（'+Math.min(list.length,10)+' 穴）');
+    b.onclick=()=>startQuiz(list.slice(0,10).map(x=>x.code), 'review');
+    box.appendChild(b);
+  }
+}
+
+function renderLearn(){
+  const codes = selectedCodes().filter(c => get(db,c).state===STATE.NEW && !((db.daily[DATE]&&db.daily[DATE].new)||[]).includes(c));
+  const take = codes.slice(0, db.settings.quota);
+  const box=document.getElementById('learn'); box.innerHTML='';
+  if(!db.settings.decks.length){ box.innerHTML='<div class="sub">還沒勾牌組。先在上面勾至少一個，才會出今日新卡。</div>'; return; }
+  if(!take.length){ box.innerHTML='<div class="sub">所選牌組的未掌握卡都學過了，或今天已排完。換牌組或加張數再試。</div>'; return; }
+  box.innerHTML=`<div class="sub">今天要學 ${take.length} 張（配額 ${db.settings.quota}）</div>`;
+  const list=el('div','chips');
+  take.forEach(c=>list.appendChild(el('span','chip', NAME[c]||c)));
+  box.appendChild(list);
+  const b=el('button','btn','開始記卡（正面／背面）');
+  b.onclick=()=>{ openBrowse(take); };
+  box.appendChild(b);
+}
+
+/* ── 記卡瀏覽：正面↔背面，可上一張／下一張，無限循環，直到按「已學習」── */
+let browse = { codes:[], cards:[], i:0, flipped:false };
+const CARDS_BY_CODE = {}; CARDS.forEach(c=>{ (CARDS_BY_CODE[c.code]=CARDS_BY_CODE[c.code]||[]).push(c); });
+
+function openBrowse(codes){
+  browse = { codes, cards: [], i:0, flipped:false };
+  // ★ 只取「勾選牌組」內的卡，不要把同穴其他牌組的卡混進來
+  const allowed = CARDS.filter(c => db.settings.decks.indexOf(c.deck) >= 0);
+  codes.forEach(code=>{ allowed.filter(c=>c.code===code).forEach(c=>browse.cards.push(c)); });
+  document.getElementById('learnwrap').style.display='none';
+  document.getElementById('browsewrap').style.display='block';
+  renderBrowse();
+}
+function renderBrowse(){
+  const c = browse.cards[browse.i]; if(!c) return;
+  document.getElementById('browseinfo').textContent =
+    `第 ${browse.i+1} / ${browse.cards.length} 張｜${browse.codes.length} 穴｜切角 ${c.angle}`;
+  const card = document.getElementById('bcard');
+  card.innerHTML = browse.flipped
+    ? `<div class="fl">背面</div><div class="btext">${c.back||''}</div>`
+    : `<div class="fl">正面</div><div class="btext big">${c.front||c.name}</div>`;
+  if(c.extra || c.caution){
+    const extra = browse.flipped ? `<div class="bextra">${[c.extra,c.caution?'⚠ '+c.caution:''].filter(Boolean).join('<br>')}</div>` : '';
+    card.innerHTML += extra;
+  }
+  const link = document.getElementById('blink');
+  if(c.link){ link.style.display='inline-block'; link.href=c.link; link.textContent='在 3D 站看位置'; }
+  else link.style.display='none';
+  card.dataset.flipped = browse.flipped ? '1':'0';
+}
+function goBrowse(step){ browse.i = (browse.i + step + browse.cards.length) % browse.cards.length; browse.flipped=false; renderBrowse(); }
+
+document.addEventListener('change', e=>{ if(e.target.id==='impprog' && e.target.files[0]) importProgress(e.target.files[0]); });
+
+document.addEventListener('click', e=>{
+  if(e.target.id==='expprog') exportProgress();
+  if(e.target.id==='exanki') exportAnki();
+  if(e.target.id==='exankiAll') exportAnki(true);
+  if(e.target.closest('#bcard')){ browse.flipped = !browse.flipped; renderBrowse(); }
+  if(e.target.id==='bprev') goBrowse(-1);
+  if(e.target.id==='bnext') goBrowse(1);
+  if(e.target.id==='blearn'){ markLearned(db, browse.codes, DATE); saveAll(); startQuiz(browse.codes); }
+});
+
+let queue=[], gi=0, answered={};
+let quizMode='learn';
+function startQuiz(codes, mode='learn'){ quizMode=mode;
+  const groups=[]; for(let i=0;i<codes.length;i+=5) groups.push(codes.slice(i,i+5));
+  // 出題與干擾項也只用勾選牌組內的卡，避免選項冒出別牌組的穴
+  const allowedCards = CARDS.filter(c => db.settings.decks.indexOf(c.deck) >= 0);
+  queue = groups.map(g=>buildGroup(allowedCards, g, db, DATE, Math.min(5,g.length)));
+  gi=0; answered={};
+  document.getElementById('quizwrap').style.display='block';
+  document.getElementById('browsewrap').style.display='none';
+  document.getElementById('learnwrap').style.display='none';
+  renderGroup();
+}
+
+function renderGroup(){
+  const list=document.getElementById('quizlist'); list.innerHTML='';
+  const g=queue[gi]||[];
+  document.getElementById('quiztitle').textContent=`第 ${gi+1} / ${queue.length} 組・${g.length} 題`;
+  g.forEach((q,i)=>{
+    const box=el('div','q');
+    box.innerHTML=`<div class="qhead">第 ${i+1} 題・${{name2loc:'名稱→定位',loc2name:'定位→名稱',meridian:'歸經',wushu:'五輸角色',quickfind:'口訣'}[q.type]}</div><div class="stem">${q.stem}</div><div class="opts"></div><div class="exp"><button>AI 解析</button><div class="body"></div></div>`;
+    const opts=box.querySelector('.opts');
+    q.options.forEach((o,j)=>{
+      const o2=el('div','opt',`<span class="k">${'ABCD'[j]}</span><span>${o}</span>`);
+      o2.onclick=()=>{ if(box.dataset.sub) return; [...opts.children].forEach(x=>x.classList.remove('sel')); o2.classList.add('sel'); q.selected=j; };
+      opts.appendChild(o2);
+    });
+    box._q=q; list.appendChild(box);
+  });
+  document.getElementById('result').textContent='';
+  document.getElementById('next').style.display='none';
+  document.getElementById('submit').style.display='inline-block';
+}
+
+document.addEventListener('click', e=>{
+  if(e.target.id==='submit'){
+    let right=0; const results=[];
+    [...document.querySelectorAll('#quizlist .q')].forEach(box=>{
+      const q=box._q; box.dataset.sub='1';
+      [...box.querySelectorAll('.opt')].forEach((o2,j)=>{ o2.classList.remove('sel'); if(j===q.answerIndex) o2.classList.add('right'); if(q.selected===j&&j!==q.answerIndex) o2.classList.add('wrong'); });
+      if(q.selected===q.answerIndex) right++;
+      else {
+        const body=box.querySelector('.exp .body');
+        body.textContent='你選了 '+(q.selected==null?'（未作答）':'ABCD'[q.selected]+'。')+String.fromCharCode(10,10)+q.explain;
+        box.querySelector('.exp').style.display='block';
+        const btn=box.querySelector('.exp button');
+        btn.onclick=()=>{ body.style.display='block'; btn.style.display='none'; };
+      }
+      results.push({code:q.code, correct:q.selected===q.answerIndex});
+    });
+    submitGroup(db, results, DATE); results.forEach(r=>{ if(!r.correct){} }); saveAll();
+    document.getElementById('result').textContent=`答對 ${right} / ${results.length}（答錯的題可按 AI 解析）`;
+    document.getElementById('submit').style.display='none';
+    document.getElementById('next').style.display='inline-block';
+    document.getElementById('next').textContent = (gi+1<queue.length) ? '下一組' : '完成，回今日頁';
+    renderProgress(); renderReview();
+  }
+  if(e.target.id==='next'){
+    if(gi+1<queue.length){ gi++; renderGroup(); }
+    else { document.getElementById('quizwrap').style.display='none'; document.getElementById('browsewrap').style.display='none'; document.getElementById('learnwrap').style.display='block'; renderAll(); }
+  }
+});
+
+/* ── 匯出／匯入 ── */
+function download(name, text, mime){
+  const blob = new Blob([text], {type: mime||'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+}
+function exportProgress(){
+  download('acu-srs-'+DATE+'.json', exportJSON(db), 'application/json');
+}
+function importProgress(file){
+  const fr=new FileReader();
+  fr.onload=()=>{
+    try{
+      const next=importJSON(String(fr.result));
+      Object.keys(next.cards).forEach(k=>db.cards[k]=next.cards[k]);
+      db.daily=Object.assign({}, db.daily, next.daily||{});
+      if(next.quota) db.quota=next.quota;
+      if(next.settings&&next.settings.decks&&next.settings.decks.length) db.settings=next.settings;
+      saveAll(); renderAll();
+      alert('已匯入 '+Object.keys(next.cards).length+' 穴的進度');
+    }catch(err){ alert('匯入失敗：'+err.message); }
+  };
+  fr.readAsText(file);
+}
+/* Anki：正面<TAB>背面<TAB>標籤；只匯出所選牌組，牌組名做成標籤 */
+function exportAnki(all){
+  const allowed = all ? CARDS : CARDS.filter(c=>db.settings.decks.indexOf(c.deck)>=0);
+  const deckName = {}; DECKS.forEach(d=>deckName[d.id]=d.name);
+  const clean = t => String(t||'').replace(/\t/g,' ').replace(/\r?\n/g,'<br>');
+  const rows = allowed.map(c=>{
+    const tag = 'acu::'+String(deckName[c.deck]||c.deck).replace(/[・\s]/g,'_');
+    return [clean(c.front||c.name), clean(c.back), tag].join('\t');
+  });
+  download('anki-acu-'+(all?'all':'sel')+'-'+DATE+'.txt', rows.join('\n'), 'text/tab-separated-values;charset=utf-8');
+}
+
+function renderAll(){ renderSettings(); renderProgress(); renderReview(); renderLearn(); }
+renderAll();
+
+}
+
+(async function boot(){
+  try{
+    const [c,d] = await Promise.all([
+      fetch('data/cards.json').then(r=>r.json()),
+      fetch('data/decks.json').then(r=>r.json())
+    ]);
+    CARDS = c.cards; DECKS = d.decks;
+    start();
+  }catch(err){
+    document.getElementById('learn').innerHTML = '<div class="sub">資料載入失敗：'+err.message+'（請確認 data/cards.json 可讀）</div>';
+  }
+})();
+
+</script></body></html>
