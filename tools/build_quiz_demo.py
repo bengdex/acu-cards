@@ -64,7 +64,7 @@ function renderProgress(){
     d.innerHTML=`<div class="ph"><b>${dk.name}</b><span>${row.mastered}/${row.total} 穴已掌握・${row.pct}%</span></div>${bar(row)}`;
     box.appendChild(d);
   });
-  const sel = {}; db.settings.decks.forEach(id=>sel[id]=DECK_CODES[id]);
+  const sel = {}; db.settings.decks.forEach(id=>{ if(DECK_CODES[id]) sel[id]=DECK_CODES[id]; });
   const all = overall(db, sel);
   const t=el('div','prow total');
   t.innerHTML=`<div class="ph"><b>所選牌組總計</b><span>${all.mastered}/${all.total}・${all.pct}%｜待確認 ${all.pending}｜未掌握 ${all.unmastered}</span></div>${bar(all)}`;
@@ -355,6 +355,7 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
   <div class="sub" id="result"></div>
 </div>
 </div>
+<script src="data/cards-data.js"></script>
 <script>
 __DATA__
 __SRS__
@@ -373,20 +374,12 @@ demo_html = html.replace('__DATA__', 'const CARDS = ' + json.dumps(cards, ensure
 demo_html = demo_html.replace('__BOOT__', 'start();')
 (site/'quiz_demo.html').write_text(demo_html, encoding='utf-8')
 
-live_html = html.replace('__DATA__', 'let CARDS = [], DECKS = [];')
+live_html = html.replace('__DATA__', 'const BUNDLE = window.__ACU_DATA__ || {cards:[],decks:[]};\nconst CARDS = BUNDLE.cards;\nconst DECKS = BUNDLE.decks;')
 live_html = live_html.replace('__BOOT__', '''
-(async function boot(){
-  try{
-    const [c,d] = await Promise.all([
-      fetch('data/cards.json').then(r=>r.json()),
-      fetch('data/decks.json').then(r=>r.json())
-    ]);
-    CARDS = c.cards; DECKS = d.decks;
-    start();
-  }catch(err){
-    document.getElementById('learn').innerHTML = '<div class="sub">資料載入失敗：'+err.message+'（請確認 data/cards.json 可讀）</div>';
-  }
-})();
+if(CARDS.length){ start(); } else {
+  document.getElementById('learn').innerHTML = '<div class="sub">資料未載入（請確認 data/cards-data.js 存在且先於本頁載入）</div>';
+}
 ''')
 (site/'quiz.html').write_text(live_html, encoding='utf-8')
+(site/'data'/'cards-data.js').write_text('window.__ACU_DATA__ = ' + json.dumps({'cards':cards,'decks':decks}, ensure_ascii=False) + ';', encoding='utf-8')
 print('demo', len(demo_html), 'live', len(live_html))

@@ -94,8 +94,11 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
   <div class="sub" id="result"></div>
 </div>
 </div>
+<script src="data/cards-data.js"></script>
 <script>
-let CARDS = [], DECKS = [];
+const BUNDLE = window.__ACU_DATA__ || {cards:[],decks:[]};
+const CARDS = BUNDLE.cards;
+const DECKS = BUNDLE.decks;
 /* 題庫抽卡・資料層（S1）
  * 狀態機：未掌握 →（已學習）→ 待確認 →（連續兩天全對）→ 已掌握
  * 失效：待確認或已掌握期間任一題答錯 → 未掌握（階梯歸零）
@@ -509,7 +512,7 @@ function renderProgress(){
     d.innerHTML=`<div class="ph"><b>${dk.name}</b><span>${row.mastered}/${row.total} 穴已掌握・${row.pct}%</span></div>${bar(row)}`;
     box.appendChild(d);
   });
-  const sel = {}; db.settings.decks.forEach(id=>sel[id]=DECK_CODES[id]);
+  const sel = {}; db.settings.decks.forEach(id=>{ if(DECK_CODES[id]) sel[id]=DECK_CODES[id]; });
   const all = overall(db, sel);
   const t=el('div','prow total');
   t.innerHTML=`<div class="ph"><b>所選牌組總計</b><span>${all.mastered}/${all.total}・${all.pct}%｜待確認 ${all.pending}｜未掌握 ${all.unmastered}</span></div>${bar(all)}`;
@@ -705,17 +708,8 @@ renderAll();
 
 }
 
-(async function boot(){
-  try{
-    const [c,d] = await Promise.all([
-      fetch('data/cards.json').then(r=>r.json()),
-      fetch('data/decks.json').then(r=>r.json())
-    ]);
-    CARDS = c.cards; DECKS = d.decks;
-    start();
-  }catch(err){
-    document.getElementById('learn').innerHTML = '<div class="sub">資料載入失敗：'+err.message+'（請確認 data/cards.json 可讀）</div>';
-  }
-})();
+if(CARDS.length){ start(); } else {
+  document.getElementById('learn').innerHTML = '<div class="sub">資料未載入（請確認 data/cards-data.js 存在且先於本頁載入）</div>';
+}
 
 </script></body></html>
