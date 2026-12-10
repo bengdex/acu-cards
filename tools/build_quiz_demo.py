@@ -71,6 +71,30 @@ function renderProgress(){
   box.appendChild(t);
 }
 
+function dueList(){
+  const allowed = new Set(selectedCodes());
+  return dueToday(db, DATE).filter(x => allowed.has(x.code));
+}
+function renderReview(){
+  const box=document.getElementById('review'); box.innerHTML='';
+  const list=dueList();
+  const overdue = list.filter(x=>x.overdue>0).length;
+  box.innerHTML = list.length
+    ? `<div class="sub">今天到期 ${list.length} 穴${overdue?`（逾期 ${overdue}）`:''}，先複習再學新卡。</div>`
+    : '<div class="sub">今天沒有到期複習。</div>';
+  if(list.length){
+    const chips=el('div','chips');
+    list.slice(0,30).forEach(x=>{
+      const label = x.state===STATE.MASTERED ? `第${x.stage+1}階` : '確認';
+      chips.appendChild(el('span','chip due', `${NAME[x.code]||x.code}<i>${label}</i>`));
+    });
+    box.appendChild(chips);
+    const b=el('button','btn','開始複習（'+Math.min(list.length,10)+' 穴）');
+    b.onclick=()=>startQuiz(list.slice(0,10).map(x=>x.code), 'review');
+    box.appendChild(b);
+  }
+}
+
 function renderLearn(){
   const codes = selectedCodes().filter(c => get(db,c).state===STATE.NEW && !((db.daily[DATE]&&db.daily[DATE].new)||[]).includes(c));
   const take = codes.slice(0, db.settings.quota);
@@ -126,7 +150,8 @@ document.addEventListener('click', e=>{
 });
 
 let queue=[], gi=0, answered={};
-function startQuiz(codes){
+let quizMode='learn';
+function startQuiz(codes, mode='learn'){ quizMode=mode;
   const groups=[]; for(let i=0;i<codes.length;i+=5) groups.push(codes.slice(i,i+5));
   // 出題與干擾項也只用勾選牌組內的卡，避免選項冒出別牌組的穴
   const allowedCards = CARDS.filter(c => db.settings.decks.indexOf(c.deck) >= 0);
@@ -179,7 +204,7 @@ document.addEventListener('click', e=>{
     document.getElementById('submit').style.display='none';
     document.getElementById('next').style.display='inline-block';
     document.getElementById('next').textContent = (gi+1<queue.length) ? '下一組' : '完成，回今日頁';
-    renderProgress();
+    renderProgress(); renderReview();
   }
   if(e.target.id==='next'){
     if(gi+1<queue.length){ gi++; renderGroup(); }
@@ -187,7 +212,7 @@ document.addEventListener('click', e=>{
   }
 });
 
-function renderAll(){ renderSettings(); renderProgress(); renderLearn(); }
+function renderAll(){ renderSettings(); renderProgress(); renderReview(); renderLearn(); }
 renderAll();
 """
 
@@ -213,6 +238,8 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 .total{background:#fbfcfd;border-color:#b9c4cf}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
+.chip.due{border-color:#d9a441;background:#fffaf0}
+.chip i{font-style:normal;color:#a2762a;font-size:11px;margin-left:4px}
 .btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin-top:8px}
 .hint{font-size:13px;color:#7a8696;background:#fffdf3;border:1px dashed #e3d9b8;border-radius:9px;padding:7px 10px;margin:6px 0 10px}
 .bcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin:8px 0 10px;min-height:130px;cursor:pointer;user-select:none}
@@ -244,12 +271,16 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
   <h2>③ 進度</h2><div id="progress"></div>
 </div>
 
+<div class="sec" id="review">
+  <h2>④ 今日到期複習</h2>
+</div>
+
 <div class="sec" id="learn">
-  <h2>④ 今日新卡</h2>
+  <h2>⑤ 今日新卡</h2>
 </div>
 
 <div class="sec" id="browsewrap" style="display:none">
-  <h2>⑤ 記卡（正面↔背面，循環）</h2>
+  <h2>⑥ 記卡（正面↔背面，循環）</h2>
   <div class="sub" id="browseinfo"></div>
   <div class="hint">點一下卡片，就翻到另一面（正面 ↔ 背面）；看幾輪都可以，想停就按下面的「已學習」。</div>
   <div class="bcard" id="bcard"></div>
@@ -262,7 +293,7 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 </div>
 
 <div class="sec" id="quizwrap" style="display:none">
-  <h2 id="quiztitle">出題</h2><div id="quizlist"></div>
+  <h2 id="quiztitle">⑦ 出題</h2><div id="quizlist"></div>
   <button class="btn" id="submit">交卷</button>
   <button class="btn" id="next" style="display:none">下一組</button>
   <div class="sub" id="result"></div>
