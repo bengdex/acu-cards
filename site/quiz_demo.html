@@ -74,6 +74,19 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
   </div>
 </div>
 
+<div class="sec">
+  <h2>⑧ 備份與匯出</h2>
+  <div class="brow">
+    <button class="btn ghostb" id="expprog">匯出進度 JSON</button>
+    <label class="btn ghostb" for="impprog">匯入進度 JSON</label>
+    <input type="file" id="impprog" accept=".json,application/json" style="display:none">
+    <button class="btn ghostb" id="expsrs" style="display:none"></button>
+    <button class="btn ghostb" id="exanki">匯出 Anki（所選牌組）</button>
+    <button class="btn ghostb" id="exankiAll">匯出 Anki（全部）</button>
+  </div>
+  <div class="sub" style="margin-top:6px">Anki 檔為「正面→背面→標籤」三欄 Tab 分隔；匯入 Anki 時選 Basic、分隔符 Tab、關閉 HTML 亦可。</div>
+</div>
+
 <div class="sec" id="quizwrap" style="display:none">
   <h2 id="quiztitle">⑦ 出題</h2><div id="quizlist"></div>
   <button class="btn" id="submit">交卷</button>
@@ -575,7 +588,12 @@ function renderBrowse(){
 }
 function goBrowse(step){ browse.i = (browse.i + step + browse.cards.length) % browse.cards.length; browse.flipped=false; renderBrowse(); }
 
+document.addEventListener('change', e=>{ if(e.target.id==='impprog' && e.target.files[0]) importProgress(e.target.files[0]); });
+
 document.addEventListener('click', e=>{
+  if(e.target.id==='expprog') exportProgress();
+  if(e.target.id==='exanki') exportAnki();
+  if(e.target.id==='exankiAll') exportAnki(true);
   if(e.target.closest('#bcard')){ browse.flipped = !browse.flipped; renderBrowse(); }
   if(e.target.id==='bprev') goBrowse(-1);
   if(e.target.id==='bnext') goBrowse(1);
@@ -644,6 +662,44 @@ document.addEventListener('click', e=>{
     else { document.getElementById('quizwrap').style.display='none'; document.getElementById('browsewrap').style.display='none'; document.getElementById('learnwrap').style.display='block'; renderAll(); }
   }
 });
+
+/* ── 匯出／匯入 ── */
+function download(name, text, mime){
+  const blob = new Blob([text], {type: mime||'text/plain;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+}
+function exportProgress(){
+  download('acu-srs-'+DATE+'.json', exportJSON(db), 'application/json');
+}
+function importProgress(file){
+  const fr=new FileReader();
+  fr.onload=()=>{
+    try{
+      const next=importJSON(String(fr.result));
+      Object.keys(next.cards).forEach(k=>db.cards[k]=next.cards[k]);
+      db.daily=Object.assign({}, db.daily, next.daily||{});
+      if(next.quota) db.quota=next.quota;
+      if(next.settings&&next.settings.decks&&next.settings.decks.length) db.settings=next.settings;
+      saveAll(); renderAll();
+      alert('已匯入 '+Object.keys(next.cards).length+' 穴的進度');
+    }catch(err){ alert('匯入失敗：'+err.message); }
+  };
+  fr.readAsText(file);
+}
+/* Anki：正面<TAB>背面<TAB>標籤；只匯出所選牌組，牌組名做成標籤 */
+function exportAnki(all){
+  const allowed = all ? CARDS : CARDS.filter(c=>db.settings.decks.indexOf(c.deck)>=0);
+  const deckName = {}; DECKS.forEach(d=>deckName[d.id]=d.name);
+  const clean = t => String(t||'').replace(/\t/g,' ').replace(/\r?\n/g,'<br>');
+  const rows = allowed.map(c=>{
+    const tag = 'acu::'+String(deckName[c.deck]||c.deck).replace(/[・\s]/g,'_');
+    return [clean(c.front||c.name), clean(c.back), tag].join('\t');
+  });
+  download('anki-acu-'+(all?'all':'sel')+'-'+DATE+'.txt', rows.join('\n'), 'text/tab-separated-values;charset=utf-8');
+}
 
 function renderAll(){ renderSettings(); renderProgress(); renderReview(); renderLearn(); }
 renderAll();
