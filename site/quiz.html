@@ -708,13 +708,13 @@ renderAll();
 (async function boot(){
   try{
     const [c,d] = await Promise.all([
-      fetch('site/data/cards.json').then(r=>r.json()),
-      fetch('site/data/decks.json').then(r=>r.json())
+      fetch('data/cards.json').then(r=>r.json()),
+      fetch('data/decks.json').then(r=>r.json())
     ]);
     CARDS = c.cards; DECKS = d.decks;
     start();
   }catch(err){
-    document.getElementById('learn').innerHTML = '<div class="sub">資料載入失敗：'+err.message+'（請確認 site/data/cards.json 可讀）</div>';
+    document.getElementById('learn').innerHTML = '<div class="sub">資料載入失敗：'+err.message+'（請確認 data/cards.json 可讀）</div>';
   }
 })();
 
