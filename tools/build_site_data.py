@@ -33,6 +33,51 @@ SOURCES = [
     (os.path.join('/home/user/Doubao/chats/38457113584228098/記憶卡/下合穴/cards_xiahe.json'), 'deck-xiahe'),
 ]
 
+
+LOC_RE = re.compile(r'定位[：:]\s*([^。]+)。')
+
+def with_locations(raw, deck_id):
+    """把 back_extra 裡的「定位：…。」句拆成一張獨立定位卡，讓該穴能出定位題。
+       只補「該牌組內還沒有定位卡」的穴；文字沿用原卡，不改寫。"""
+    locword = re.compile(r'寸|凹陷|際|指|骨|紋|端|緣|正中|間|上方|下緣|上緣')
+    have = {c['code'] for c in raw
+            if '定位' in c['angle'] and locword.search(c.get('back_loc') or '')}
+    locs, rest = {}, {}
+    for c in raw:
+        code = c['code']
+        m = LOC_RE.search(c.get('back_extra') or '')
+        if m and code not in locs:
+            locs[code] = m.group(1).strip()
+            rest[code] = LOC_RE.sub('', c['back_extra']).strip('。 ').strip()
+        elif code not in rest:
+            rest[code] = (c.get('back_extra') or '').strip()
+    last = {}
+    for i, c in enumerate(raw):
+        last[c['code']] = i
+    out = []
+    for i, c in enumerate(raw):
+        out.append(c)
+        code = c['code']
+        if i != last[code] or code in have or code not in locs:
+            continue
+        out.append({
+            'code': code,
+            'name_zh': c['name_zh'],
+            'meridian': c.get('meridian') or c['section'].split('・')[-1],
+            'section': c['section'],
+            'tags': c.get('tags', []),
+            'source': c['source'] + '；定位卡由本卡 back_extra 的「定位：」句拆出',
+            'legacy_id': '',
+            'status': c.get('status', '已審'),
+            'uid': f"acu-cards:{code}-{deck_id}-LOC",
+            'angle': '穴名→定位',
+            'front': f"{c['name_zh']}在哪裡？請說標準定位。",
+            'back_loc': locs[code],
+            'back_extra': rest[code],
+            'caution': c.get('caution', ''),
+        })
+    return out
+
 def load_points():
     d = json.load(open(POINTS))
     return {p['code']: p for p in d['points']}, d['version']
@@ -43,6 +88,7 @@ def main():
     seen = set()
     for path, deck_id in SOURCES:
         raw = json.load(open(path, encoding='utf-8'))
+        raw = with_locations(raw, deck_id)
         section = raw[0]['section']
         name = section.split('・')[-1]
         if section.startswith('五輸'):

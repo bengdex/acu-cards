@@ -73,13 +73,18 @@ function submitGroup(db, results, date=today()){
         const consecutive = prev && diffDays(prev, last) === 1;
         if(consecutive){
           c.state = STATE.MASTERED; c.stage = 0; c.due = addDays(date, LADDER[0]);
-          c.streak = [];
+          c.streak = []; c.lastUp = date;   // 升已掌握這天也算「今天升過」，同日不再進階
         } else {
           c.state = STATE.PENDING; c.due = addDays(date, 1);
         }
       } else if(wasMastered){
-        c.stage = Math.min((c.stage||0)+1, LADDER.length-1);
-        c.due = addDays(date, LADDER[c.stage]);
+        if(c.lastUp === date){
+          // 同一天只升一階：反覆點複習不該把階梯一路刷上去
+        } else {
+          c.stage = Math.min((c.stage||0)+1, LADDER.length-1);
+          c.due = addDays(date, LADDER[c.stage]);
+          c.lastUp = date;
+        }
       } else {
         // 未掌握卻答對（例如直接抽到新卡）：維持待確認
         c.state = STATE.PENDING; c.streak = [date]; c.due = addDays(date,1);

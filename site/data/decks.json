@@ -76,25 +76,25 @@
    "id": "deck-shou",
    "name": "十二經首穴",
    "section": "首穴・十二經首穴",
-   "count": 24
+   "count": 36
   },
   {
    "id": "deck-wei",
    "name": "十二經尾穴",
    "section": "尾穴・十二經尾穴",
-   "count": 24
+   "count": 36
   },
   {
    "id": "deck-yuan",
    "name": "十二經原穴",
    "section": "原穴・十二經原穴",
-   "count": 24
+   "count": 36
   },
   {
    "id": "deck-luo",
    "name": "十五絡穴",
    "section": "絡穴・十五絡穴",
-   "count": 30
+   "count": 45
   },
   {
    "id": "deck-shu",
@@ -112,25 +112,25 @@
    "id": "deck-xi",
    "name": "十六郄穴",
    "section": "郄穴・十六郄穴",
-   "count": 32
+   "count": 48
   },
   {
    "id": "deck-bamai",
    "name": "八脈交會穴",
    "section": "八脈交會・八脈交會穴",
-   "count": 16
+   "count": 24
   },
   {
    "id": "deck-hui",
    "name": "八會穴",
    "section": "會穴・八會穴",
-   "count": 16
+   "count": 24
   },
   {
    "id": "deck-xiahe",
    "name": "六腑下合穴",
    "section": "下合穴・六腑下合穴",
-   "count": 12
+   "count": 18
   }
  ],
  "count": 22

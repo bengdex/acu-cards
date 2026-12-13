@@ -23,7 +23,8 @@ function locMap(cards){
     // 「穴名→定位與所募之臟」這種：取「；」之後才是定位
     let t = c.back;
     if(c.angle!=='穴名→定位' && t.indexOf('；')>=0) t = t.split('；').slice(1).join('；');
-    if(!/寸|寸|凹陷|際|節段|旁開/.test(t)) continue;   // 沒有定位語彙就不收
+    // 「穴名→定位」這個標準角度直接收（如「腋窩正中」這類不含寸數的定位也算）；其餘角度要有定位語彙
+    if(!/^穴名→定位/.test(c.angle) && !/寸|凹陷|際|節段|旁開/.test(t)) continue;
     m[c.code]=firstSentence(t,70);
   }
   locCache.set(cards,m); return m;

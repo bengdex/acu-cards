@@ -2,7 +2,7 @@
  "version": "1.0",
  "pointDataVersion": "1.0.1",
  "acuBase": "https://bengdex.github.io/acu-nexus/",
- "count": 346,
+ "count": 435,
  "cards": [
   {
    "id": "acu-cards:LU11-L1",
@@ -1957,6 +1957,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LU1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "LU1",
+   "name": "中府",
+   "meridian": "手太陰肺經",
+   "angle": "穴名→定位",
+   "front": "中府在哪裡？請說標準定位。",
+   "back": "胸前壁外上方，前正中線旁開 6 寸（中醫寸），平第一肋間隙，雲門下 1 寸（中醫寸）",
+   "extra": "手三陰從胸走手，首穴在胸，故首穴在此。肺經首穴，也是肺之募穴。快速找穴：鎖骨外端下方摸到雲門，再往下量一寸，貼近胸壁取穴",
+   "caution": "只可向外斜刺或平刺，不可向內深刺，以免傷肺造成氣胸。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:ST1-S1",
    "deck": "deck-shou",
    "code": "ST1",
@@ -1986,6 +2002,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST1",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:ST1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "ST1",
+   "name": "承泣",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "承泣在哪裡？請說標準定位。",
+   "back": "面部，眼球與眶下緣之間，瞳孔直下",
+   "extra": "足三陽從頭走足，首穴在面，故首穴在此。胃經首穴，位在眼下，善治眼疾與面疾。快速找穴：正視前方，瞳孔正中往下，摸到眶骨下緣，取眼球與骨緣之間的凹處",
+   "caution": "血管豐富，出針後久按止血；緊靠眶下緣緩慢進針，不提插、不捻轉。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2021,6 +2053,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:HT1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "HT1",
+   "name": "極泉",
+   "meridian": "手少陰心經",
+   "angle": "穴名→定位",
+   "front": "極泉在哪裡？請說標準定位。",
+   "back": "腋窩正中，腋動脈搏動處",
+   "extra": "手三陰從胸走手，首穴在腋，故首穴在此。心經首穴，為心經經氣出腋之處。快速找穴：手臂略外展，摸腋窩正中搏動最明顯處",
+   "caution": "須避開腋動脈進針，此處神經血管密集，勿深刺、勿反覆提插。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:BL1-S1",
    "deck": "deck-shou",
    "code": "BL1",
@@ -2050,6 +2098,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL1",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:BL1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "BL1",
+   "name": "睛明",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "睛明在哪裡？請說標準定位。",
+   "back": "面部，目內眥內上方凹陷中",
+   "extra": "足三陽從頭走足，首穴在目內眥，故首穴在此。膀胱經首穴，治目疾要穴。快速找穴：閉眼，摸內眼角稍上方的小凹陷即是",
+   "caution": "最易出血的穴位之一；緊靠眶內側壁緩慢進針，不捻轉、不提插，出針後按壓三分鐘。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2085,6 +2149,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:PC1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "PC1",
+   "name": "天池",
+   "meridian": "手厥陰心包經",
+   "angle": "穴名→定位",
+   "front": "天池在哪裡？請說標準定位。",
+   "back": "胸部，第四肋間隙，前正中線旁開 5 寸（中醫寸）",
+   "extra": "手三陰從胸走手，首穴在胸，故首穴在此。心包經首穴，位近心肺，宜淺刺。快速找穴：乳頭向外旁開一寸，再往上數到第四肋間",
+   "caution": "胸部穴位只可斜刺或平刺，不可直刺過深，以免傷肺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:GB1-S1",
    "deck": "deck-shou",
    "code": "GB1",
@@ -2114,6 +2194,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB1",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:GB1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "GB1",
+   "name": "瞳子髎",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "瞳子髎在哪裡？請說標準定位。",
+   "back": "面部，目外眥旁，眶外側緣凹陷處",
+   "extra": "足三陽從頭走足，首穴在目外眥，故首穴在此。膽經首穴，與睛明一外一內，同為眼周要穴。快速找穴：閉眼，摸外眼角旁的骨緣凹陷",
+   "caution": "此處血管豐富，出針後按壓；只宜平刺或點刺出血，勿向眼球方向深刺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2149,6 +2245,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LI1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "LI1",
+   "name": "商陽",
+   "meridian": "手陽明大腸經",
+   "angle": "穴名→定位",
+   "front": "商陽在哪裡？請說標準定位。",
+   "back": "食指末節橈側，指甲根角側上方 0.1 寸（中醫寸）",
+   "extra": "手三陽從手走頭，首穴在指端，故首穴在此。五輸／五行：井／金。大腸經井穴。金經金穴，是本經本穴快速找穴：食指指甲根角旁，用指甲尖輕掐，最痠痛那一點",
+   "caution": "肌肉薄只宜淺刺，指尖痛感明顯。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:SP1-S1",
    "deck": "deck-shou",
    "code": "SP1",
@@ -2178,6 +2290,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP1",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:SP1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "SP1",
+   "name": "隱白",
+   "meridian": "足太陰脾經",
+   "angle": "穴名→定位",
+   "front": "隱白在哪裡？請說標準定位。",
+   "back": "足大趾末節內側，趾甲根角側後方 0.1 寸（中醫寸），赤白肉際處",
+   "extra": "足三陰從足走腹，首穴在趾端，故首穴在此。五輸／五行：井／木。脾經井穴，五行屬木。木剋土，此穴不作補母用；脾經母穴是滎穴大都快速找穴：大腳趾靠第二趾那一側的趾甲根角，往後一點點的赤白肉際，指甲尖輕掐最痠處",
+   "caution": "趾甲角旁皮膚薄，只宜淺刺或點刺出血；勿刺入甲溝。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2213,6 +2341,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:SI1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "SI1",
+   "name": "少澤",
+   "meridian": "手太陽小腸經",
+   "angle": "穴名→定位",
+   "front": "少澤在哪裡？請說標準定位。",
+   "back": "小指末節尺側，指甲根角側後方 0.1 寸（中醫寸）",
+   "extra": "手三陽從手走頭，首穴在指端，故首穴在此。五輸／五行：井／金。小腸經井穴，五行屬金。火剋金，此穴不作補母用快速找穴：小指最外側那一側的甲根角（不是靠無名指那一側），往後一小段",
+   "caution": "指甲角旁皮膚薄，只宜淺刺或點刺出血；勿刺入甲溝。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:KI1-S1",
    "deck": "deck-shou",
    "code": "KI1",
@@ -2242,6 +2386,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI1",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:KI1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "KI1",
+   "name": "湧泉",
+   "meridian": "足少陰腎經",
+   "angle": "穴名→定位",
+   "front": "湧泉在哪裡？請說標準定位。",
+   "back": "足底，屈足捲趾時足心最凹陷處，約在足底前三分之一與後三分之二交界",
+   "extra": "足三陰從足走腹，首穴在足心，故首穴在此。五輸／五行：井／木。腎經井穴，五行屬木。水生木，是腎經子穴快速找穴：腳趾用力捲起，足心出現一個最深的凹窩，那就是；放鬆後位置不變",
+   "caution": "足底皮厚，痛感強；避開足弓正中央的筋膜，取凹窩中心。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2277,6 +2437,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:TE1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "TE1",
+   "name": "關衝",
+   "meridian": "手少陽三焦經",
+   "angle": "穴名→定位",
+   "front": "關衝在哪裡？請說標準定位。",
+   "back": "無名指末節尺側，指甲根角側後方 0.1 寸（中醫寸）",
+   "extra": "手三陽從手走頭，首穴在指端，故首穴在此。五輸／五行：井／金。三焦經井穴，五行屬金。火剋金，此穴不作補母用快速找穴：無名指靠小指那一側的甲根角，往後一小段；不是靠中指那側",
+   "caution": "指甲角旁皮膚薄，只宜淺刺或點刺出血；勿刺入甲溝。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:LR1-S1",
    "deck": "deck-shou",
    "code": "LR1",
@@ -2306,6 +2482,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR1",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:LR1-deck-shou-LOC",
+   "deck": "deck-shou",
+   "code": "LR1",
+   "name": "大敦",
+   "meridian": "足厥陰肝經",
+   "angle": "穴名→定位",
+   "front": "大敦在哪裡？請說標準定位。",
+   "back": "足大趾末節外側，趾甲根角側後方 0.1 寸（中醫寸）",
+   "extra": "足三陰從足走腹，首穴在趾端，故首穴在此。五輸／五行：井／木。肝經井穴，五行屬木。木經木穴，與肝同氣快速找穴：大腳趾靠第二趾那一側的趾甲根角，往後一小段，趾背與趾腹交界",
+   "caution": "趾甲角旁皮膚薄，只宜淺刺或點刺出血；勿刺入甲溝。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2341,6 +2533,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LI20-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "LI20",
+   "name": "迎香",
+   "meridian": "手陽明大腸經",
+   "angle": "穴名→定位",
+   "front": "迎香在哪裡？請說標準定位。",
+   "back": "面部，鼻翼外緣中點旁，鼻唇溝中",
+   "extra": "手三陽從手走頭，尾穴止於鼻旁，故末穴在此。大腸經末穴，經氣止於鼻旁，是通鼻塞第一要穴。快速找穴：摸鼻翼最外側的中點，往旁邊的溝裡按，按到痠脹處",
+   "caution": "面部血管豐富，出針後按壓；只宜平刺或斜刺，不宜直刺過深。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI20",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:SP21-W1",
    "deck": "deck-wei",
    "code": "SP21",
@@ -2370,6 +2578,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:SP21-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "SP21",
+   "name": "大包",
+   "meridian": "足太陰脾經",
+   "angle": "穴名→定位",
+   "front": "大包在哪裡？請說標準定位。",
+   "back": "側胸部，第六肋間隙，腋中線上",
+   "extra": "足三陰從足走腹，尾穴止於側胸，故末穴在此。脾經末穴，也是脾之大絡，統屬全身絡脈。快速找穴：腋窩正中往下畫直線，數到第六肋間，取肋間隙",
+   "caution": "胸壁薄，只可斜刺或平刺，不可深刺，以免傷肺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2405,6 +2629,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:SI19-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "SI19",
+   "name": "聽宮",
+   "meridian": "手太陽小腸經",
+   "angle": "穴名→定位",
+   "front": "聽宮在哪裡？請說標準定位。",
+   "back": "面部，耳屏前，下頜骨髁突後緣，張口時凹陷處",
+   "extra": "手三陽從手走頭，尾穴止於耳前，故末穴在此。小腸經末穴，經氣止於耳前，治耳鳴耳聾要穴。快速找穴：張口，耳屏前方出現的凹窩即是",
+   "caution": "須張口取穴，留針時保持微張，出針後再閉口；勿深刺傷及關節。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI19",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:KI27-W1",
    "deck": "deck-wei",
    "code": "KI27",
@@ -2434,6 +2674,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI27",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:KI27-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "KI27",
+   "name": "俞府",
+   "meridian": "足少陰腎經",
+   "angle": "穴名→定位",
+   "front": "俞府在哪裡？請說標準定位。",
+   "back": "胸部，鎖骨下緣，前正中線旁開 2 寸（中醫寸）",
+   "extra": "足三陰從足走腹，尾穴止於鎖骨下，故末穴在此。腎經末穴，經氣止於鎖骨下，善治咳逆上氣。快速找穴：沿鎖骨下緣往內摸，距正中線兩寸處的凹窩",
+   "caution": "此處近肺尖，只可斜刺或平刺，不可直刺過深。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI27",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2469,6 +2725,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:TE23-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "TE23",
+   "name": "絲竹空",
+   "meridian": "手少陽三焦經",
+   "angle": "穴名→定位",
+   "front": "絲竹空在哪裡？請說標準定位。",
+   "back": "面部，眉梢外側凹陷處",
+   "extra": "手三陽從手走頭，尾穴止於眉梢，故末穴在此。三焦經末穴，經氣止於眉梢，治偏頭痛與目疾。快速找穴：摸眉毛最外端，往後一點的小凹窩",
+   "caution": "勿向內深刺，以免傷及眼球；出針後按壓止血。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE23",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:LR14-W1",
    "deck": "deck-wei",
    "code": "LR14",
@@ -2498,6 +2770,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR14",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:LR14-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "LR14",
+   "name": "期門",
+   "meridian": "足厥陰肝經",
+   "angle": "穴名→定位",
+   "front": "期門在哪裡？請說標準定位。",
+   "back": "胸部，乳頭直下，第六肋間隙，前正中線旁開 4 寸（中醫寸）",
+   "extra": "足三陰從足走腹，尾穴止於脅肋，故末穴在此。肝經末穴，也是肝之募穴，經氣止於脅肋。快速找穴：乳頭垂直往下數到第六肋間，取肋間隙",
+   "caution": "右側肋下為肝臟，只可斜刺或平刺，嚴禁深刺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR14",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2533,6 +2821,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LU11-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "LU11",
+   "name": "少商",
+   "meridian": "手太陰肺經",
+   "angle": "穴名→定位",
+   "front": "少商在哪裡？請說標準定位。",
+   "back": "拇指末節橈側，指甲根角側上方 0.1 寸（中醫寸）",
+   "extra": "手三陰從胸走手，尾穴在指端，故末穴在此。五輸／五行：井／木快速找穴：拇指指甲根角旁，用指甲尖輕掐，最痠痛那一點就是",
+   "caution": "肌肉薄，只宜淺刺；痛感明顯，先告知學習者。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU11",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:ST45-W1",
    "deck": "deck-wei",
    "code": "ST45",
@@ -2562,6 +2866,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST45",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:ST45-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "ST45",
+   "name": "厲兌",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "厲兌在哪裡？請說標準定位。",
+   "back": "足第二趾末節外側，趾甲根角側後方 0.1 寸（中醫寸）",
+   "extra": "足三陽從頭走足，尾穴在趾端，故末穴在此。五輸／五行：井／金。胃經井穴，五行屬金。土生金，此穴是胃經子穴，實熱證可瀉；胃經母穴是解谿快速找穴：第二趾靠第三趾那一側的甲根角，往後一小段即是",
+   "caution": "趾甲角旁皮膚薄，只宜淺刺或點刺出血；勿刺入甲溝。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST45",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2597,6 +2917,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:HT9-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "HT9",
+   "name": "少衝",
+   "meridian": "手少陰心經",
+   "angle": "穴名→定位",
+   "front": "少衝在哪裡？請說標準定位。",
+   "back": "小指末節橈側，指甲根角側上方 0.1 寸（中醫寸）",
+   "extra": "手三陰從胸走手，尾穴在指端，故末穴在此。五輸／五行：井／木。心經井穴。木生火，是心經母穴快速找穴：小指靠無名指那一側的甲根角，指甲尖輕掐最痠處",
+   "caution": "指尖肌肉薄，只宜淺刺；與少澤在小指相對兩側，別取錯。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT9",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:BL67-W1",
    "deck": "deck-wei",
    "code": "BL67",
@@ -2626,6 +2962,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL67",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:BL67-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "BL67",
+   "name": "至陰",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "至陰在哪裡？請說標準定位。",
+   "back": "足小趾末節外側，趾甲根角側後方 0.1 寸（中醫寸）",
+   "extra": "足三陽從頭走足，尾穴在趾端，故末穴在此。五輸／五行：井／金。膀胱經井穴，五行屬金。金生水，是膀胱經母穴，虛證可補；膀胱經子穴是束骨快速找穴：小趾外側的甲根角，往後一小段即是",
+   "caution": "趾甲角旁皮膚薄，只宜淺刺或點刺出血；孕婦多用灸法矯胎位，針刺宜慎。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL67",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2661,6 +3013,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:PC9-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "PC9",
+   "name": "中衝",
+   "meridian": "手厥陰心包經",
+   "angle": "穴名→定位",
+   "front": "中衝在哪裡？請說標準定位。",
+   "back": "中指末節尖端中央，距指甲游離緣約 0.1 寸（中醫寸）",
+   "extra": "手三陰從胸走手，尾穴在指端，故末穴在此。五輸／五行：井／木。心包經井穴。木生火，是心包經母穴快速找穴：中指指尖正中央，指尖按下去最敏感的那一點；不是指甲角",
+   "caution": "指尖神經密集，痛感強；肌肉薄，只宜淺刺或點刺出血。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC9",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:GB44-W1",
    "deck": "deck-wei",
    "code": "GB44",
@@ -2690,6 +3058,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB44",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:GB44-deck-wei-LOC",
+   "deck": "deck-wei",
+   "code": "GB44",
+   "name": "足竅陰",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "足竅陰在哪裡？請說標準定位。",
+   "back": "足第四趾末節外側，趾甲根角側後方 0.1 寸（中醫寸）",
+   "extra": "足三陽從頭走足，尾穴在趾端，故末穴在此。五輸／五行：井／金。膽經井穴，五行屬金。金剋木，此穴不作補母用快速找穴：第四趾靠小趾那一側的甲根角，往後一小段",
+   "caution": "趾甲角旁皮膚薄，只宜淺刺或點刺出血；勿刺入甲溝。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB44",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2725,6 +3109,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LI4-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "LI4",
+   "name": "合谷",
+   "meridian": "手陽明大腸經",
+   "angle": "穴名→定位",
+   "front": "合谷在哪裡？請說標準定位。",
+   "back": "手背，第一、二掌骨之間，約第二掌骨橈側中點處",
+   "extra": "大腸經原穴。陽經原穴獨立於輸穴，大腸經的輸穴是三間。四總穴「面口合谷收」，頭面口齒諸疾常用。快速找穴：把拇指與食指張開，虎口肌肉最鼓處往第二掌骨邊按，痠脹最深的一點",
+   "caution": "孕婦慎用（古有合谷配三陰交下胎之說）；體弱者手法宜輕。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI4",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:ST42-Y1",
    "deck": "deck-yuan",
    "code": "ST42",
@@ -2754,6 +3154,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST42",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:ST42-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "ST42",
+   "name": "衝陽",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "衝陽在哪裡？請說標準定位。",
+   "back": "足背最高處，第二、三蹠骨底與楔狀骨之間，足背動脈搏動處",
+   "extra": "胃經原穴。陽經原穴獨立於輸穴，胃經的輸穴是陷谷。能振奮胃氣，治胃痛腹脹與下肢痿弱。快速找穴：沿足背往上推到最高點，摸到搏動最明顯處即是",
+   "caution": "正當足背動脈，須避開搏動最強點下針；勿刺破動脈。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST42",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2789,6 +3205,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:SI4-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "SI4",
+   "name": "腕骨",
+   "meridian": "手太陽小腸經",
+   "angle": "穴名→定位",
+   "front": "腕骨在哪裡？請說標準定位。",
+   "back": "手掌尺側，第五掌骨基底與鉤骨之間，赤白肉際處",
+   "extra": "小腸經原穴。陽經原穴獨立於輸穴，小腸經的輸穴是後谿。快速找穴：小指側掌根，摸到第五掌骨底與腕骨之間的凹陷",
+   "caution": "此處皮薄近骨，直刺宜淺；避開尺側血管。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI4",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:BL64-Y1",
    "deck": "deck-yuan",
    "code": "BL64",
@@ -2818,6 +3250,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL64",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:BL64-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "BL64",
+   "name": "京骨",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "京骨在哪裡？請說標準定位。",
+   "back": "足外側，第五蹠骨粗隆下方，赤白肉際處",
+   "extra": "膀胱經原穴。陽經原穴獨立於輸穴，膀胱經的輸穴是束骨。快速找穴：小趾外側往後摸到骨凸（第五蹠骨粗隆），取它下方的赤白肉際",
+   "caution": "貼骨取穴，手法宜輕；勿與後方的束骨混。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL64",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2853,6 +3301,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:TE4-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "TE4",
+   "name": "陽池",
+   "meridian": "手少陽三焦經",
+   "angle": "穴名→定位",
+   "front": "陽池在哪裡？請說標準定位。",
+   "back": "腕背橫紋中，指伸肌腱尺側凹陷處",
+   "extra": "三焦經原穴。陽經原穴獨立於輸穴，三焦經的輸穴是中渚。能調三焦氣化，治消渴與腕痛。快速找穴：手背朝上，腕背橫紋正中偏尺側，摸到肌腱旁的小凹窩",
+   "caution": "此處有靜脈，避開明顯血管；勿刺入腕關節腔。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE4",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:GB40-Y1",
    "deck": "deck-yuan",
    "code": "GB40",
@@ -2882,6 +3346,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB40",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:GB40-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "GB40",
+   "name": "丘墟",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "丘墟在哪裡？請說標準定位。",
+   "back": "足外側，外踝前下方，趾長伸肌腱外側凹陷處",
+   "extra": "膽經原穴。陽經原穴獨立於輸穴，膽經的輸穴是足臨泣。快速找穴：摸外踝尖往前下方，跨過肌腱外側的凹陷",
+   "caution": "貼骨取穴，避開足背血管；勿向內深刺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB40",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2917,6 +3397,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LU9-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "LU9",
+   "name": "太淵",
+   "meridian": "手太陰肺經",
+   "angle": "穴名→定位",
+   "front": "太淵在哪裡？請說標準定位。",
+   "back": "腕前區，橈骨莖突與舟骨之間，拇長展肌腱尺側凹陷中，腕掌側遠端橫紋橈側",
+   "extra": "陰經以輸為原，此穴同時是輸穴與原穴，補之即補本經臟氣。快速找穴：手腕橫紋橈側先摸橈動脈搏動，脈搏處稍偏拇指側的凹陷",
+   "caution": "正落在橈動脈上，避開血管再進針，勿用力按壓。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:SP3-Y1",
    "deck": "deck-yuan",
    "code": "SP3",
@@ -2946,6 +3442,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP3",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:SP3-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "SP3",
+   "name": "太白",
+   "meridian": "足太陰脾經",
+   "angle": "穴名→定位",
+   "front": "太白在哪裡？請說標準定位。",
+   "back": "足內側，第一蹠趾關節近端下方凹陷中，赤白肉際處",
+   "extra": "陰經以輸為原，此穴同時是輸穴與原穴，補之即補本經臟氣。快速找穴：摸到第一蹠趾關節，往足跟方向越過關節，取關節後方凹陷、赤白肉際",
+   "caution": "此處足弓皮膚厚，取穴靠骨節定位，勿往足底方向偏。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP3",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -2981,6 +3493,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:HT7-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "HT7",
+   "name": "神門",
+   "meridian": "手少陰心經",
+   "angle": "穴名→定位",
+   "front": "神門在哪裡？請說標準定位。",
+   "back": "腕前區，腕掌側遠端橫紋尺側端，尺側腕屈肌腱的橈側凹陷中",
+   "extra": "陰經以輸為原，此穴同時是輸穴與原穴，補之即補本經臟氣。快速找穴：腕橫紋靠小指側，先摸到尺側腕屈肌腱，取肌腱靠拇指那一側的凹陷",
+   "caution": "肌腱與血管相鄰，取穴以凹陷為準，避開明顯搏動。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT7",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:PC7-Y1",
    "deck": "deck-yuan",
    "code": "PC7",
@@ -3010,6 +3538,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC7",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:PC7-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "PC7",
+   "name": "大陵",
+   "meridian": "手厥陰心包經",
+   "angle": "穴名→定位",
+   "front": "大陵在哪裡？請說標準定位。",
+   "back": "腕前區，腕掌側遠端橫紋中，掌長肌腱與橈側腕屈肌腱之間",
+   "extra": "陰經以輸為原，此穴同時是輸穴與原穴，補之即補本經臟氣。快速找穴：掌心朝上，腕橫紋正中央，摸到兩條筋，取兩筋中間的凹陷",
+   "caution": "腕橫紋正中下方有正中神經，取穴以凹陷為準，勿深壓。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC7",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -3045,6 +3589,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:KI3-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "KI3",
+   "name": "太谿",
+   "meridian": "足少陰腎經",
+   "angle": "穴名→定位",
+   "front": "太谿在哪裡？請說標準定位。",
+   "back": "踝後區，內踝尖與跟腱之間的凹陷中",
+   "extra": "陰經以輸為原，此穴同時是輸穴與原穴，補之即補本經臟氣。快速找穴：摸內踝尖，往後找到跟腱，取兩者正中凹陷，摸得到動脈搏動",
+   "caution": "此處有動脈，取凹陷但避開搏動最強處，勿深壓。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI3",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:LR3-Y1",
    "deck": "deck-yuan",
    "code": "LR3",
@@ -3074,6 +3634,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR3",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:LR3-deck-yuan-LOC",
+   "deck": "deck-yuan",
+   "code": "LR3",
+   "name": "太衝",
+   "meridian": "足厥陰肝經",
+   "angle": "穴名→定位",
+   "front": "太衝在哪裡？請說標準定位。",
+   "back": "足背，第一、二蹠骨之間，蹠骨底結合部前方凹陷中，可摸到動脈搏動",
+   "extra": "陰經以輸為原，此穴同時是輸穴與原穴，補之即補本經臟氣。快速找穴：由行間往足背方向推，兩骨之間摸到搏動，取搏動處的凹陷",
+   "caution": "此處有足背動脈，取凹陷但避開搏動最強點；勿深壓。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR3",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -3109,6 +3685,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LU7-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "LU7",
+   "name": "列缺",
+   "meridian": "手太陰肺經",
+   "angle": "穴名→定位",
+   "front": "列缺在哪裡？請說標準定位。",
+   "back": "前臂橈側，橈骨莖突上方，腕橫紋上 1.5 寸（中醫寸）",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治頭項強痛、咳嗽、咽喉痛；四總穴「頭項尋列缺」。快速找穴：兩手虎口交叉，食指尖所落到的橈骨邊凹窩即是。。深度：向上斜刺 0.5–0.8 寸（中醫寸）",
+   "caution": "附近有橈動脈，取穴避開搏動點；向上斜刺，勿深刺傷骨膜。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU7",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:LI6-L1",
    "deck": "deck-luo",
    "code": "LI6",
@@ -3138,6 +3730,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI6",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:LI6-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "LI6",
+   "name": "偏歷",
+   "meridian": "手陽明大腸經",
+   "angle": "穴名→定位",
+   "front": "偏歷在哪裡？請說標準定位。",
+   "back": "前臂背面橈側，陽谿上 3 寸（中醫寸）",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治水腫、手臂痠痛、耳鳴；為通利小便的絡穴。快速找穴：手腕橈側骨凸（陽谿）往上量三寸，貼骨邊取穴。。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "此處肌肉薄，直刺宜淺；避開表淺靜脈。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -3173,6 +3781,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:ST40-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "ST40",
+   "name": "豐隆",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "豐隆在哪裡？請說標準定位。",
+   "back": "小腿前外側，外踝尖上 8 寸（中醫寸），脛骨前緣外二橫指",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。化痰第一穴，主治痰多咳嗽、頭暈、癲癇、下肢痿弱。快速找穴：外踝尖與膝外側連線中點附近，脛骨前緣旁開兩指。。深度：直刺 1–1.5 寸（中醫寸）",
+   "caution": "肌肉厚，可直刺稍深；勿刺到脛骨骨膜。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST40",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:SP4-L1",
    "deck": "deck-luo",
    "code": "SP4",
@@ -3202,6 +3826,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP4",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:SP4-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "SP4",
+   "name": "公孫",
+   "meridian": "足太陰脾經",
+   "angle": "穴名→定位",
+   "front": "公孫在哪裡？請說標準定位。",
+   "back": "足內側，第一蹠骨基底部前下方，赤白肉際處",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治胃痛、腹脹、嘔吐、泄瀉；兼八脈交會通衝脈，配內關治胃心胸。快速找穴：大腳趾根部往後摸到第一蹠骨底，取它前下方的赤白肉際。。深度：直刺 0.6–1.2 寸（中醫寸）",
+   "caution": "貼骨取穴，直刺宜緩；此處皮薄，勿捻轉過度。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP4",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -3237,6 +3877,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:HT5-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "HT5",
+   "name": "通里",
+   "meridian": "手少陰心經",
+   "angle": "穴名→定位",
+   "front": "通里在哪裡？請說標準定位。",
+   "back": "前臂掌側，腕橫紋上 1 寸（中醫寸），尺側腕屈肌腱橈側",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治心悸、怔忡、暴喑（突然失聲）、舌強。快速找穴：手掌向上，腕橫紋往肘方向一寸，摸到尺側那條筋的橈側邊。。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "貼肌腱取穴，避開尺動脈；直刺宜淺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT5",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:SI7-L1",
    "deck": "deck-luo",
    "code": "SI7",
@@ -3266,6 +3922,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI7",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:SI7-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "SI7",
+   "name": "支正",
+   "meridian": "手太陽小腸經",
+   "angle": "穴名→定位",
+   "front": "支正在哪裡？請說標準定位。",
+   "back": "前臂背面尺側，腕背橫紋上 5 寸（中醫寸）",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治項強、肘臂痠痛、熱病、疣症。快速找穴：手背朝上，腕背橫紋沿尺側往上量五寸，尺骨內側邊。。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "此處近尺骨，貼骨取穴；勿刺傷骨膜。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI7",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -3301,6 +3973,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:BL58-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "BL58",
+   "name": "飛揚",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "飛揚在哪裡？請說標準定位。",
+   "back": "小腿後外側，崑崙上 7 寸（中醫寸），承山外下方",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治頭痛、腰腿痛、痔疾；膀胱經絡穴，別走腎經。快速找穴：外踝後（崑崙）直上七寸，腓腸肌外側下緣的凹陷。。深度：直刺 0.7–1 寸（中醫寸）",
+   "caution": "肌肉厚可深刺，但勿偏入腓腸肌正中造成痠脹難忍。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL58",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:KI4-L1",
    "deck": "deck-luo",
    "code": "KI4",
@@ -3330,6 +4018,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI4",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:KI4-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "KI4",
+   "name": "大鐘",
+   "meridian": "足少陰腎經",
+   "angle": "穴名→定位",
+   "front": "大鐘在哪裡？請說標準定位。",
+   "back": "足內側，太谿後下方，跟腱內側緣與跟骨之間",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治腰痛、足跟痛、小便不利、嗜睡。快速找穴：摸內踝後方的太谿，往後下方推到跟腱與跟骨之間的凹處。。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "此處皮薄近骨，直刺宜淺；避開脛後動脈。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI4",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -3365,6 +4069,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:PC6-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "PC6",
+   "name": "內關",
+   "meridian": "手厥陰心包經",
+   "angle": "穴名→定位",
+   "front": "內關在哪裡？請說標準定位。",
+   "back": "前臂掌側，腕橫紋上 2 寸（中醫寸），兩筋之間",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治心悸、胸悶、胃痛、嘔吐、暈車；兼八脈交會通陰維脈，配公孫治胃心胸。快速找穴：手掌向上，腕橫紋往上兩寸，取掌長肌腱與橈側腕屈肌腱中間。。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "兩筋之間進針，勿偏刺傷正中神經；出現麻電感即退針少許。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:TE5-L1",
    "deck": "deck-luo",
    "code": "TE5",
@@ -3394,6 +4114,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:TE5-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "TE5",
+   "name": "外關",
+   "meridian": "手少陽三焦經",
+   "angle": "穴名→定位",
+   "front": "外關在哪裡？請說標準定位。",
+   "back": "前臂背側，腕背橫紋上 2 寸（中醫寸），尺骨與橈骨之間",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治耳鳴耳聾、偏頭痛、脅肋痛、腕臂痛；兼八脈交會通陽維脈，配足臨泣治目銳眥與頸肩。快速找穴：手背朝上，腕背橫紋往上兩寸，兩骨之間的凹窩。。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "與內關一背一掌同高，取穴先確認手背朝上；勿刺傷骨間膜過深。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -3429,6 +4165,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:GB37-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "GB37",
+   "name": "光明",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "光明在哪裡？請說標準定位。",
+   "back": "小腿外側，外踝尖上 5 寸（中醫寸），腓骨前緣",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治目疾（目痛、視物不清）、乳脹；膽經絡穴，別走肝經，肝開竅於目故治眼。快速找穴：外踝尖往上五寸，貼腓骨前緣取穴。。深度：直刺 0.5–0.8 寸（中醫寸）",
+   "caution": "貼腓骨取穴，勿偏到小腿肚；此處肌肉薄，手法宜輕。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB37",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:LR5-L1",
    "deck": "deck-luo",
    "code": "LR5",
@@ -3458,6 +4210,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR5",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:LR5-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "LR5",
+   "name": "蠡溝",
+   "meridian": "足厥陰肝經",
+   "angle": "穴名→定位",
+   "front": "蠡溝在哪裡？請說標準定位。",
+   "back": "小腿內側，內踝尖上 5 寸（中醫寸），脛骨內側面",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治外陰癢、小便不利、月經不調、疝氣。快速找穴：內踝尖往上五寸，貼脛骨內側骨面取穴。。深度：平刺 0.3–0.5 寸（中醫寸）",
+   "caution": "貼骨面取穴，針尖宜沿骨面平刺，勿刺入骨膜。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR5",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -3493,6 +4261,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:CV15-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "CV15",
+   "name": "鳩尾",
+   "meridian": "任脈",
+   "angle": "穴名→定位",
+   "front": "鳩尾在哪裡？請說標準定位。",
+   "back": "上腹部，前正中線上，胸劍結合部下 1 寸（中醫寸）",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治癲癇、胸痛、心悸、呃逆；任脈絡穴，散於腹部。快速找穴：摸到胸骨下端與劍突交界，往下量一寸的正中線上。。深度：向下斜刺 0.3–0.5 寸（中醫寸）",
+   "caution": "此穴下有劍突與心包，只可向下斜刺 0.3–0.5 寸，嚴禁直刺深刺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV15",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:GV1-L1",
    "deck": "deck-luo",
    "code": "GV1",
@@ -3525,6 +4309,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:GV1-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "GV1",
+   "name": "長強",
+   "meridian": "督脈",
+   "angle": "穴名→定位",
+   "front": "長強在哪裡？請說標準定位。",
+   "back": "尾骨端下方，尾骨端與肛門連線的中點",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治痔疾、脫肛、便血、腰脊痛；督脈絡穴，別走任脈。快速找穴：跪伏或側臥屈膝，摸到尾骨尖，取它與肛門連線的中點。。深度：緊靠尾骨斜刺 0.5–1 寸（中醫寸）",
+   "caution": "緊靠尾骨前面斜刺，勿直刺過深，以免傷及直腸；痔疾出血期手法宜輕。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GV1",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:SP21-L1",
    "deck": "deck-luo",
    "code": "SP21",
@@ -3554,6 +4354,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:SP21-deck-luo-LOC",
+   "deck": "deck-luo",
+   "code": "SP21",
+   "name": "大包",
+   "meridian": "足太陰脾經",
+   "angle": "穴名→定位",
+   "front": "大包在哪裡？請說標準定位。",
+   "back": "側胸部，第六肋間隙，腋中線上",
+   "extra": "絡穴是經脈別出、溝通表裡兩經之處。主治胸脅痛、全身痠重、四肢無力；脾之大絡，統屬全身絡脈。快速找穴：腋窩正中往下畫直線，數到第六肋間，取肋間隙。。深度：斜刺或平刺 0.5–0.8 寸（中醫寸）",
+   "caution": "胸壁薄，只可斜刺或平刺，不可深刺，以免傷肺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4357,6 +5173,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LU6-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "LU6",
+   "name": "孔最",
+   "meridian": "手太陰肺經",
+   "angle": "穴名→定位",
+   "front": "孔最在哪裡？請說標準定位。",
+   "back": "前臂前區，腕掌側遠端橫紋上 7 寸（中醫寸），尺澤與太淵的連線上",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陰經郄穴多兼治血證。主治急性咳血、胸痛、咽喉腫痛、咳嗽氣逆。快速找穴：手掌向上，尺澤與太淵連成一線，從腕橫紋往上量七寸。。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "沿肺經線取穴，避開橈動脈；此處肌肉薄，手法宜輕。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:LI7-X1",
    "deck": "deck-xi",
    "code": "LI7",
@@ -4386,6 +5218,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI7",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:LI7-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "LI7",
+   "name": "溫溜",
+   "meridian": "手陽明大腸經",
+   "angle": "穴名→定位",
+   "front": "溫溜在哪裡？請說標準定位。",
+   "back": "前臂後區，腕背側遠端橫紋上 5 寸（中醫寸），陽谿與曲池的連線上",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治急性腹痛、面腫、口舌腫痛、咽喉痛。快速找穴：手背朝上，陽谿與曲池連線，由腕背橫紋往上量五寸。。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "此處有表淺靜脈，避開明顯血管；勿刺傷橈神經分支。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI7",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4421,6 +5269,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:ST34-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "ST34",
+   "name": "梁丘",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "梁丘在哪裡？請說標準定位。",
+   "back": "股前區，髕底上 2 寸（中醫寸），股外側肌與股直肌之間",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治急性胃痛、膝關節痛、乳痛；胃經急症常用。快速找穴：屈膝，膝蓋骨外上緣往上量兩寸，兩塊肌肉之間的凹溝。。深度：直刺 1–1.2 寸（中醫寸）",
+   "caution": "肌肉厚可直刺，但勿刺入關節腔；膝部腫脹時手法宜輕。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST34",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:SP8-X1",
    "deck": "deck-xi",
    "code": "SP8",
@@ -4450,6 +5314,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP8",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:SP8-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "SP8",
+   "name": "地機",
+   "meridian": "足太陰脾經",
+   "angle": "穴名→定位",
+   "front": "地機在哪裡？請說標準定位。",
+   "back": "小腿內側，陰陵泉下 3 寸（中醫寸），脛骨內側緣後下方",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陰經郄穴多兼治血證。主治月經不調、痛經、崩漏、腹脹；陰經郄穴多治血證。快速找穴：先取陰陵泉（膝內下骨凸下方），再往下量三寸，貼脛骨內側後緣。。深度：直刺 1–1.5 寸（中醫寸）",
+   "caution": "貼脛骨後緣取穴，勿刺到骨膜；月經期手法宜輕。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP8",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4485,6 +5365,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:HT6-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "HT6",
+   "name": "陰郄",
+   "meridian": "手少陰心經",
+   "angle": "穴名→定位",
+   "front": "陰郄在哪裡？請說標準定位。",
+   "back": "前臂前區，腕掌側遠端橫紋上 0.5 寸（中醫寸），尺側腕屈肌腱橈側",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陰經郄穴多兼治血證。主治盜汗、心悸、吐血、鼻出血；心經郄穴善治汗證與血證。快速找穴：手掌向上，腕橫紋往上半寸，摸尺側那條筋的橈側邊。。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "貼肌腱取穴，避開尺動脈；此處皮薄，宜淺刺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:SI6-X1",
    "deck": "deck-xi",
    "code": "SI6",
@@ -4514,6 +5410,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI6",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:SI6-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "SI6",
+   "name": "養老",
+   "meridian": "手太陽小腸經",
+   "angle": "穴名→定位",
+   "front": "養老在哪裡？請說標準定位。",
+   "back": "前臂後區，尺骨頭橈側的凹陷中，掌心向胸時取",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治目視不明、肩背肘臂痛、急性腰痛。快速找穴：手掌心轉向胸口，尺骨頭旁出現的骨縫即是。。深度：直刺 0.5–0.8 寸（中醫寸）",
+   "caution": "須轉掌取穴，進針後勿強行轉動手腕；貼骨取穴宜緩。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4549,6 +5461,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:BL63-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "BL63",
+   "name": "金門",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "金門在哪裡？請說標準定位。",
+   "back": "足外側，外踝前緣直下，骰骨下緣處",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治急性腰扭傷、癲癇、外踝痛；膀胱經急症常用。快速找穴：摸外踝前下方的骨塊（骰骨），取它下緣的凹陷，在申脈前下方。。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "貼骨取穴，皮薄宜淺；勿與前方的申脈混。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL63",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:KI5-X1",
    "deck": "deck-xi",
    "code": "KI5",
@@ -4578,6 +5506,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI5",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:KI5-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "KI5",
+   "name": "水泉",
+   "meridian": "足少陰腎經",
+   "angle": "穴名→定位",
+   "front": "水泉在哪裡？請說標準定位。",
+   "back": "足內側，太谿直下 1 寸（中醫寸），跟骨內側凹陷處",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陰經郄穴多兼治血證。主治月經不調、痛經、小便不利、足跟痛。快速找穴：先取太谿，往下量一寸，摸跟骨內側的凹處。。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "跟骨旁皮薄，直刺宜淺；避開脛後動脈。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI5",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4613,6 +5557,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:PC4-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "PC4",
+   "name": "郄門",
+   "meridian": "手厥陰心包經",
+   "angle": "穴名→定位",
+   "front": "郄門在哪裡？請說標準定位。",
+   "back": "前臂前區，腕掌側遠端橫紋上 5 寸（中醫寸），兩筋之間",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陰經郄穴多兼治血證。主治急性心痛、心悸、胸痛、嘔血；心包經急症第一穴。快速找穴：手掌向上，腕橫紋往上五寸，取掌長肌腱與橈側腕屈肌腱中間。。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "兩筋之間進針，出現麻電感即退針少許；勿刺傷正中神經。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC4",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:TE7-X1",
    "deck": "deck-xi",
    "code": "TE7",
@@ -4642,6 +5602,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE7",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:TE7-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "TE7",
+   "name": "會宗",
+   "meridian": "手少陽三焦經",
+   "angle": "穴名→定位",
+   "front": "會宗在哪裡？請說標準定位。",
+   "back": "前臂後區，腕背側遠端橫紋上 3 寸（中醫寸），尺骨橈側緣",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治耳聾、耳鳴、上肢痠痛、癲癇。快速找穴：手背朝上，腕背橫紋往上三寸，貼尺骨橈側邊取穴。。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "貼尺骨取穴，針尖沿骨緣，勿刺入骨間膜過深。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE7",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4677,6 +5653,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:GB36-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "GB36",
+   "name": "外丘",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "外丘在哪裡？請說標準定位。",
+   "back": "小腿外側，外踝尖上 7 寸（中醫寸），腓骨前緣",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治頸項強痛、胸脅痛、下肢外側痛、癲犬咬傷（古法）。快速找穴：外踝尖往上七寸，取腓骨前緣；同高的腓骨後緣是陽交。。深度：直刺 0.5–0.8 寸（中醫寸）",
+   "caution": "外丘在腓骨前、陽交在腓骨後，同高不同位，先摸骨再取。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB36",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:LR6-X1",
    "deck": "deck-xi",
    "code": "LR6",
@@ -4706,6 +5698,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR6",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:LR6-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "LR6",
+   "name": "中都",
+   "meridian": "足厥陰肝經",
+   "angle": "穴名→定位",
+   "front": "中都在哪裡？請說標準定位。",
+   "back": "小腿內側，內踝尖上 7 寸（中醫寸），脛骨內側面",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陰經郄穴多兼治血證。主治月經不調、崩漏、脅痛、小腹痛；肝經郄穴善治血證。快速找穴：內踝尖往上七寸，貼脛骨內側骨面取穴。。深度：平刺 0.5–0.8 寸（中醫寸）",
+   "caution": "貼骨面平刺，勿刺入骨膜；孕婦慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4741,6 +5749,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:KI9-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "KI9",
+   "name": "築賓",
+   "meridian": "足少陰腎經",
+   "angle": "穴名→定位",
+   "front": "築賓在哪裡？請說標準定位。",
+   "back": "小腿內側，內踝尖上 5 寸（中醫寸），腓腸肌內側緣",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治癲狂、嘔吐涎沫、小腿內側痠痛；陰維脈郄穴，治陰維病。快速找穴：內踝尖往上五寸，摸小腿肚內側邊緣的凹處。。深度：直刺 1–1.5 寸（中醫寸）",
+   "caution": "肌肉厚可深刺，但避開脛後血管；勿刺入腓腸肌正中造成劇痛。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI9",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:GB35-X1",
    "deck": "deck-xi",
    "code": "GB35",
@@ -4770,6 +5794,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB35",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:GB35-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "GB35",
+   "name": "陽交",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "陽交在哪裡？請說標準定位。",
+   "back": "小腿外側，外踝尖上 7 寸（中醫寸），腓骨後緣",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治胸脅痛、面腫、下肢外側痛、癲狂；陽維脈郄穴。快速找穴：外踝尖往上七寸，取腓骨後緣；同高的腓骨前緣是外丘。。深度：直刺 0.5–0.8 寸（中醫寸）",
+   "caution": "腓骨後緣取穴，勿偏入小腿肚；與外丘同高，先摸骨再定前後。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB35",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4805,6 +5845,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:KI8-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "KI8",
+   "name": "交信",
+   "meridian": "足少陰腎經",
+   "angle": "穴名→定位",
+   "front": "交信在哪裡？請說標準定位。",
+   "back": "小腿內側，內踝尖上 2 寸（中醫寸），脛骨內側緣後方",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治月經不調、赤白帶下、小便不利；陰蹻脈郄穴。快速找穴：內踝尖往上兩寸，貼脛骨內側後緣；前方同高的復溜在跟腱前。。深度：直刺 0.8–1 寸（中醫寸）",
+   "caution": "與復溜前後相鄰，先摸脛骨後緣與跟腱再取；避開血管。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI8",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:BL59-X1",
    "deck": "deck-xi",
    "code": "BL59",
@@ -4834,6 +5890,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL59",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:BL59-deck-xi-LOC",
+   "deck": "deck-xi",
+   "code": "BL59",
+   "name": "跗陽",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "跗陽在哪裡？請說標準定位。",
+   "back": "小腿後外側，崑崙直上 3 寸（中醫寸），腓骨後緣",
+   "extra": "郄穴是經氣深聚之處，善治本經急症與痛症；陽經郄穴多治急性痛證。主治頭痛、腰腿痛、外踝腫痛；陽蹻脈郄穴。快速找穴：外踝後（崑崙）往上量三寸，取腓骨後緣的凹處。。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "貼腓骨後緣取穴，避開小隱靜脈；勿刺傷腓神經。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL59",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4869,6 +5941,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:SP4-deck-bamai-LOC",
+   "deck": "deck-bamai",
+   "code": "SP4",
+   "name": "公孫",
+   "meridian": "足太陰脾經",
+   "angle": "穴名→定位",
+   "front": "公孫在哪裡？請說標準定位。",
+   "back": "公孫（足太陰脾經絡穴，別走足陽明胃經）",
+   "extra": "八脈交會穴是十二經與奇經八脈相通的八個穴，主治所通奇經的病候。公孫主治胃、心、胸，臨床常與內關上下配穴同用。快速找穴：大腳趾根部往後摸到第一蹠骨底，取它前下方的赤白肉際。。深度：直刺 0.6–1.2 寸（中醫寸）。深度：直刺 0.6–1.2 寸（中醫寸）",
+   "caution": "貼骨取穴，直刺宜緩；此處皮薄，勿捻轉過度。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP4",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:PC6-Q1",
    "deck": "deck-bamai",
    "code": "PC6",
@@ -4898,6 +5986,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC6",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:PC6-deck-bamai-LOC",
+   "deck": "deck-bamai",
+   "code": "PC6",
+   "name": "內關",
+   "meridian": "手厥陰心包經",
+   "angle": "穴名→定位",
+   "front": "內關在哪裡？請說標準定位。",
+   "back": "內關（手厥陰心包經絡穴，別走手少陽三焦經）",
+   "extra": "八脈交會穴是十二經與奇經八脈相通的八個穴，主治所通奇經的病候。內關主治胃、心、胸，臨床常與公孫上下配穴同用。快速找穴：手掌向上，腕橫紋往上兩寸，取掌長肌腱與橈側腕屈肌腱中間。。深度：直刺 0.5–1 寸（中醫寸）。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "兩筋之間進針，勿偏刺傷正中神經；出現麻電感即退針少許。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4933,6 +6037,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:SI3-deck-bamai-LOC",
+   "deck": "deck-bamai",
+   "code": "SI3",
+   "name": "後谿",
+   "meridian": "手太陽小腸經",
+   "angle": "穴名→定位",
+   "front": "後谿在哪裡？請說標準定位。",
+   "back": "手掌尺側，第五掌指關節近端，赤白肉際處，握拳時掌橫紋頭",
+   "extra": "八脈交會穴是十二經與奇經八脈相通的八個穴，主治所通奇經的病候。後谿主治目內眥、頸項、肩背，臨床常與申脈上下配穴同用。快速找穴：輕握拳，小指掌指關節後方出現一條橫紋，取紋頭赤白肉際。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "握拳取穴、放手進針；取穴靠紋頭，勿取到掌骨正後方。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI3",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:BL62-Q1",
    "deck": "deck-bamai",
    "code": "BL62",
@@ -4962,6 +6082,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL62",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:BL62-deck-bamai-LOC",
+   "deck": "deck-bamai",
+   "code": "BL62",
+   "name": "申脈",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "申脈在哪裡？請說標準定位。",
+   "back": "足外側，外踝尖直下，外踝下緣凹陷處",
+   "extra": "八脈交會穴是十二經與奇經八脈相通的八個穴，主治所通奇經的病候。申脈主治目內眥、頸項、肩背、下肢外側，臨床常與後谿上下配穴同用。快速找穴：摸外踝最凸的尖，正下方便是凹陷，皮薄處按之痠脹。。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "此處皮薄近骨，直刺宜淺；避開外踝周圍血管，勿刺入關節腔。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL62",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -4997,6 +6133,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:GB41-deck-bamai-LOC",
+   "deck": "deck-bamai",
+   "code": "GB41",
+   "name": "足臨泣",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "足臨泣在哪裡？請說標準定位。",
+   "back": "足背，第四、五蹠骨底結合部前方凹陷中，可摸到動脈搏動",
+   "extra": "八脈交會穴是十二經與奇經八脈相通的八個穴，主治所通奇經的病候。足臨泣主治目銳眥、耳後、頰、頸、肩，臨床常與外關上下配穴同用。快速找穴：由俠谿往足背推，摸到第四、五蹠骨相接處，取它前方的凹陷。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "此處有足背動脈分支，取凹陷、避開搏動最強點；勿與俠谿混。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB41",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:TE5-Q1",
    "deck": "deck-bamai",
    "code": "TE5",
@@ -5026,6 +6178,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:TE5-deck-bamai-LOC",
+   "deck": "deck-bamai",
+   "code": "TE5",
+   "name": "外關",
+   "meridian": "手少陽三焦經",
+   "angle": "穴名→定位",
+   "front": "外關在哪裡？請說標準定位。",
+   "back": "外關（手少陽三焦經絡穴，別走手厥陰心包經）",
+   "extra": "八脈交會穴是十二經與奇經八脈相通的八個穴，主治所通奇經的病候。外關主治目銳眥、耳後、頰、頸、肩，臨床常與足臨泣上下配穴同用。快速找穴：手背朝上，腕背橫紋往上兩寸，兩骨之間的凹窩。。深度：直刺 0.5–1 寸（中醫寸）。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "與內關一背一掌同高，取穴先確認手背朝上；勿刺傷骨間膜過深。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -5061,6 +6229,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LU7-deck-bamai-LOC",
+   "deck": "deck-bamai",
+   "code": "LU7",
+   "name": "列缺",
+   "meridian": "手太陰肺經",
+   "angle": "穴名→定位",
+   "front": "列缺在哪裡？請說標準定位。",
+   "back": "列缺（手太陰肺經絡穴，別走手陽明大腸經）",
+   "extra": "八脈交會穴是十二經與奇經八脈相通的八個穴，主治所通奇經的病候。列缺主治肺系、咽喉、胸膈，臨床常與照海上下配穴同用。快速找穴：兩手虎口交叉，食指尖所落到的橈骨邊凹窩即是。。深度：向上斜刺 0.5–0.8 寸（中醫寸）。深度：向上斜刺 0.5–0.8 寸（中醫寸）",
+   "caution": "附近有橈動脈，取穴避開搏動點；向上斜刺，勿深刺傷骨膜。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU7",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:KI6-Q1",
    "deck": "deck-bamai",
    "code": "KI6",
@@ -5090,6 +6274,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI6",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:KI6-deck-bamai-LOC",
+   "deck": "deck-bamai",
+   "code": "KI6",
+   "name": "照海",
+   "meridian": "足少陰腎經",
+   "angle": "穴名→定位",
+   "front": "照海在哪裡？請說標準定位。",
+   "back": "足內側，內踝尖直下，內踝下緣凹陷處",
+   "extra": "八脈交會穴是十二經與奇經八脈相通的八個穴，主治所通奇經的病候。照海主治肺系、咽喉、胸膈、失眠，臨床常與列缺上下配穴同用。快速找穴：摸內踝最凸的尖，正下方的凹窩，按之痠脹。。深度：直刺 0.3–0.5 寸（中醫寸）",
+   "caution": "皮薄近骨，直刺宜淺；避開脛後動脈，勿刺入關節腔。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -5125,6 +6325,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:LR13-deck-hui-LOC",
+   "deck": "deck-hui",
+   "code": "LR13",
+   "name": "章門",
+   "meridian": "足厥陰肝經",
+   "angle": "穴名→定位",
+   "front": "章門在哪裡？請說標準定位。",
+   "back": "章門（脾之募穴，屬足厥陰肝經）",
+   "extra": "八會穴是臟、腑、氣、血、筋、脈、骨、髓八者精氣所會之處。快速找穴：摸到最下一根浮肋的尖端，取它下方的凹陷。。深度：斜刺或直刺 0.5–0.8 寸（中醫寸）",
+   "caution": "右側肋下近肝、左側近脾，不可深刺；勿向內上方斜刺過深。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR13",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:CV12-H1",
    "deck": "deck-hui",
    "code": "CV12",
@@ -5154,6 +6370,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV12",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:CV12-deck-hui-LOC",
+   "deck": "deck-hui",
+   "code": "CV12",
+   "name": "中脘",
+   "meridian": "任脈",
+   "angle": "穴名→定位",
+   "front": "中脘在哪裡？請說標準定位。",
+   "back": "中脘（胃之募穴，屬任脈）",
+   "extra": "八會穴是臟、腑、氣、血、筋、脈、骨、髓八者精氣所會之處。快速找穴：肚臍與胸劍結合部連線的中點即是。。深度：直刺 1–1.5 寸（中醫寸）",
+   "caution": "上腹部深刺須注意方向，勿傷及腹腔臟器；飽食後不宜深刺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV12",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -5189,6 +6421,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:CV17-deck-hui-LOC",
+   "deck": "deck-hui",
+   "code": "CV17",
+   "name": "膻中",
+   "meridian": "任脈",
+   "angle": "穴名→定位",
+   "front": "膻中在哪裡？請說標準定位。",
+   "back": "膻中（心包之募穴，屬任脈）",
+   "extra": "八會穴是臟、腑、氣、血、筋、脈、骨、髓八者精氣所會之處。快速找穴：兩乳頭連線與前正中線的交點。。深度：平刺 0.3–0.5 寸（中醫寸）",
+   "caution": "胸骨表面只可平刺，不可直刺深刺；此穴亦為氣會。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV17",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:BL17-H1",
    "deck": "deck-hui",
    "code": "BL17",
@@ -5218,6 +6466,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL17",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:BL17-deck-hui-LOC",
+   "deck": "deck-hui",
+   "code": "BL17",
+   "name": "膈俞",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "膈俞在哪裡？請說標準定位。",
+   "back": "背部，第七胸椎棘突下，後正中線旁開 1.5 寸（中醫寸）",
+   "extra": "八會穴是臟、腑、氣、血、筋、脈、骨、髓八者精氣所會之處。主治吐血、便血、瘀血、貧血、皮膚病；治風先治血，血行風自滅。快速找穴：兩肩胛骨下角連線平第七胸椎，取棘突下旁開一·五寸。。深度：斜刺 0.5–0.8 寸（中醫寸）",
+   "caution": "胸段背部俞穴須向脊柱方向斜刺，不可直刺過深，以免傷肺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL17",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -5253,6 +6517,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:GB34-deck-hui-LOC",
+   "deck": "deck-hui",
+   "code": "GB34",
+   "name": "陽陵泉",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "陽陵泉在哪裡？請說標準定位。",
+   "back": "小腿外側，腓骨頭前下方的凹陷中",
+   "extra": "八會穴是臟、腑、氣、血、筋、脈、骨、髓八者精氣所會之處。快速找穴：沿小腿外側往上推，碰到膝下外側骨凸（腓骨頭）就停，取它前下方的凹窩",
+   "caution": "與脾經陰陵泉一外一內，別取到膝內側；取穴靠骨凸前下緣。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:LU9-H1",
    "deck": "deck-hui",
    "code": "LU9",
@@ -5282,6 +6562,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:LU9-deck-hui-LOC",
+   "deck": "deck-hui",
+   "code": "LU9",
+   "name": "太淵",
+   "meridian": "手太陰肺經",
+   "angle": "穴名→定位",
+   "front": "太淵在哪裡？請說標準定位。",
+   "back": "腕前區，橈骨莖突與舟骨之間，拇長展肌腱尺側凹陷中，腕掌側遠端橫紋橈側",
+   "extra": "八會穴是臟、腑、氣、血、筋、脈、骨、髓八者精氣所會之處。快速找穴：手腕橫紋橈側先摸橈動脈搏動，脈搏處稍偏拇指側的凹陷",
+   "caution": "正落在橈動脈上，避開血管再進針，勿用力按壓。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -5317,6 +6613,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:BL11-deck-hui-LOC",
+   "deck": "deck-hui",
+   "code": "BL11",
+   "name": "大杼",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "大杼在哪裡？請說標準定位。",
+   "back": "背部，第一胸椎棘突下，後正中線旁開 1.5 寸（中醫寸）",
+   "extra": "八會穴是臟、腑、氣、血、筋、脈、骨、髓八者精氣所會之處。主治骨病、頸項強、肩背痛；骨會大杼，凡骨之病皆可取。快速找穴：低頭摸頸後最突的骨（第七頸椎），往下一節即第一胸椎，取旁開一·五寸。。深度：斜刺 0.5–0.8 寸（中醫寸）",
+   "caution": "此處近肺尖，只可向脊柱斜刺，嚴禁深刺以免氣胸。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL11",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:GB39-H1",
    "deck": "deck-hui",
    "code": "GB39",
@@ -5346,6 +6658,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB39",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:GB39-deck-hui-LOC",
+   "deck": "deck-hui",
+   "code": "GB39",
+   "name": "懸鐘",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "懸鐘在哪裡？請說標準定位。",
+   "back": "小腿外側，外踝尖上 3 寸（中醫寸），腓骨前緣",
+   "extra": "八會穴是臟、腑、氣、血、筋、脈、骨、髓八者精氣所會之處。主治髓海不足、頸項強、下肢痿弱、踝關節痛；八會之髓會。快速找穴：外踝尖往上量三寸，貼腓骨前緣取穴；又名絕骨。。深度：直刺 0.5–0.8 寸（中醫寸）",
+   "caution": "貼腓骨取穴，勿偏入小腿肚；此處肌肉薄，手法宜輕。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB39",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -5381,6 +6709,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:ST36-deck-xiahe-LOC",
+   "deck": "deck-xiahe",
+   "code": "ST36",
+   "name": "足三里",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "足三里在哪裡？請說標準定位。",
+   "back": "小腿前外側，犢鼻下 3 寸（中醫寸），脛骨前緣外側一橫指",
+   "extra": "下合穴是六腑之氣下合於下肢的三陽經穴位，專治六腑病，「合治內腑」即指此。快速找穴：膝下外側凹陷（犢鼻）往下量三寸，貼脛骨外緣旁開一橫指",
+   "caution": "貼骨取穴，勿偏入肌肉鼓起的部位；深刺時注意方向，勿向內斜刺過深。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST36",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:ST37-U1",
    "deck": "deck-xiahe",
    "code": "ST37",
@@ -5410,6 +6754,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST37",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:ST37-deck-xiahe-LOC",
+   "deck": "deck-xiahe",
+   "code": "ST37",
+   "name": "上巨虛",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "上巨虛在哪裡？請說標準定位。",
+   "back": "小腿前外側，犢鼻下 6 寸（中醫寸），脛骨前緣外一橫指",
+   "extra": "下合穴是六腑之氣下合於下肢的三陽經穴位，專治六腑病，「合治內腑」即指此。主治腸鳴、腹痛、泄瀉、便秘、闌尾炎；大腸之下合穴，腸病首選。快速找穴：先取足三里（犢鼻下三寸），再往下量三寸，貼脛骨外緣旁開一橫指。。深度：直刺 1–1.5 寸（中醫寸）",
+   "caution": "肌肉厚可直刺，勿刺到脛骨骨膜；近脛骨前緣血管宜避開。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST37",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -5445,6 +6805,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:ST39-deck-xiahe-LOC",
+   "deck": "deck-xiahe",
+   "code": "ST39",
+   "name": "下巨虛",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "下巨虛在哪裡？請說標準定位。",
+   "back": "小腿前外側，犢鼻下 9 寸（中醫寸），脛骨前緣外一橫指",
+   "extra": "下合穴是六腑之氣下合於下肢的三陽經穴位，專治六腑病，「合治內腑」即指此。主治小腹疼痛、泄瀉、下肢痿弱、乳痛；小腸之下合穴。快速找穴：在上巨虛（犢鼻下六寸）再往下三寸，同樣貼脛骨外緣旁開一橫指。。深度：直刺 1–1.5 寸（中醫寸）",
+   "caution": "肌肉厚可直刺；勿偏入脛骨前肌腹造成痠脹過強。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST39",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:BL40-U1",
    "deck": "deck-xiahe",
    "code": "BL40",
@@ -5474,6 +6850,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL40",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:BL40-deck-xiahe-LOC",
+   "deck": "deck-xiahe",
+   "code": "BL40",
+   "name": "委中",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "委中在哪裡？請說標準定位。",
+   "back": "膝後，膕橫紋中點，兩筋（股二頭肌腱與半腱肌腱）之間",
+   "extra": "下合穴是六腑之氣下合於下肢的三陽經穴位，專治六腑病，「合治內腑」即指此。快速找穴：屈膝，膝窩橫紋正中間取穴",
+   "caution": "此處有膕動脈、靜脈與神經，直刺勿過深；點刺出血只用於實證，須避開搏動點。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL40",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   },
   {
@@ -5509,6 +6901,22 @@
    "status": "已審"
   },
   {
+   "id": "acu-cards:GB34-deck-xiahe-LOC",
+   "deck": "deck-xiahe",
+   "code": "GB34",
+   "name": "陽陵泉",
+   "meridian": "足少陽膽經",
+   "angle": "穴名→定位",
+   "front": "陽陵泉在哪裡？請說標準定位。",
+   "back": "小腿外側，腓骨頭前下方的凹陷中",
+   "extra": "下合穴是六腑之氣下合於下肢的三陽經穴位，專治六腑病，「合治內腑」即指此。快速找穴：沿小腿外側往上推，碰到膝下外側骨凸（腓骨頭）就停，取它前下方的凹窩",
+   "caution": "與脾經陰陵泉一外一內，別取到膝內側；取穴靠骨凸前下緣。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
+   "status": "已審"
+  },
+  {
    "id": "acu-cards:BL39-U1",
    "deck": "deck-xiahe",
    "code": "BL39",
@@ -5538,6 +6946,22 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL39",
    "linkLabel": "在 3D 站看位置",
    "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
+   "status": "已審"
+  },
+  {
+   "id": "acu-cards:BL39-deck-xiahe-LOC",
+   "deck": "deck-xiahe",
+   "code": "BL39",
+   "name": "委陽",
+   "meridian": "足太陽膀胱經",
+   "angle": "穴名→定位",
+   "front": "委陽在哪裡？請說標準定位。",
+   "back": "膝後，膕橫紋外側端，股二頭肌腱外側",
+   "extra": "下合穴是六腑之氣下合於下肢的三陽經穴位，專治六腑病，「合治內腑」即指此。主治小便不利、腹脹、腰背痛、下肢痿弱；三焦之下合穴，通調水道。快速找穴：屈膝，摸膝窩橫紋外側端，取股二頭肌腱外緣的凹陷。。深度：直刺 0.5–1 寸（中醫寸）",
+   "caution": "此處有膕動、靜脈與腓總神經，直刺宜淺，勿向內深刺。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL39",
+   "linkLabel": "在 3D 站看位置",
+   "source": "標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
    "status": "已審"
   }
  ]
