@@ -110,7 +110,8 @@ function dueToday(db, date=today()){
 /* 今日新卡：未掌握且今天還沒學過 */
 function newForToday(db, allCodes, date=today()){
   const learned = new Set((db.daily[date]?.new)||[]);
-  return allCodes.filter(code => !learned.has(code) && get(db,code).state === STATE.NEW).slice(0, db.quota);
+  const left = Math.max(0, db.quota - learned.size);      // 今日配額已記的先扣掉
+  return allCodes.filter(code => !learned.has(code) && get(db,code).state === STATE.NEW).slice(0, left);
 }
 
 /* 統計 */
@@ -211,10 +212,10 @@ function pickType(types, history, rnd=Math.random){
 
 
 /* 牌組進度：勾了哪些牌組，各別掌握率＋全體掌握率 */
-function deckProgress(db, cards, selectedDecks){
+function deckProgress(db, cards, selectedDecks, deckNames){
   const deckInfo = {};
   for(const c of cards){
-    if(!deckInfo[c.deck]) deckInfo[c.deck] = { id:c.deck, name:c.name, section:c.section||'', codes:new Set() };
+    if(!deckInfo[c.deck]) deckInfo[c.deck] = { id:c.deck, name:(deckNames&&deckNames[c.deck])||c.deck, section:c.section||'', codes:new Set() };
     deckInfo[c.deck].codes.add(c.code);
   }
   const list = [];
