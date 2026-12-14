@@ -379,7 +379,8 @@ function parseWushu(card){ const m=/五輸[／/]五行[：:]\s*([井滎輸經合
 function parseQuick(card){ const m=/快速找穴[：:]\s*([^。]+。?)/.exec(card.extra||''); return m?m[1].trim():null; }
 
 function typesFor(card,cards){
-  const m=locMap(cards), out=['meridian'];
+  const m=locMap(cards), out=[];
+  if(!card.tung) out.push('meridian');   // 董氏奇穴不屬十四經，不出歸經題
   if(m[card.code]) out.push('name2loc','loc2name');
   if(parseWushu(card)) out.push('wushu');
   if(parseQuick(card)) out.push('quickfind');

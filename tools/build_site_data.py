@@ -33,6 +33,11 @@ SOURCES = [
     (os.path.join('/home/user/Doubao/chats/38457113584228098/記憶卡/下合穴/cards_xiahe.json'), 'deck-xiahe'),
 ]
 
+# 董氏奇穴：沒有十四經穴碼、也沒有 3D 資料，單獨處理（跳過穴碼檢查、不給 3D 連結）
+TUNG_SOURCES = [
+    ('/home/user/Doubao/chats/38457113584228098/記憶卡/董氏奇穴/源資料/cards_dong11.json', 'deck-dong-11'),
+]
+
 
 LOC_RE = re.compile(r'定位[：:]\s*([^。]+)。')
 
@@ -116,6 +121,32 @@ def main():
                 'linkLabel': '在 3D 站看位置',
                 'source': c['source'],
                 'status': c['status'],
+            })
+    for path, deck_id in TUNG_SOURCES:
+        raw = json.load(open(path, encoding='utf-8'))
+        section = raw[0]['section']
+        decks.append({'id': deck_id, 'name': section.split('・')[-1],
+                      'section': section, 'count': len(raw)})
+        for c in raw:
+            if c['uid'] in seen:
+                raise SystemExit('UID 重複：' + c['uid'])
+            seen.add(c['uid'])
+            cards.append({
+                'id': c['uid'],
+                'deck': deck_id,
+                'code': c['code'],
+                'name': c['name_zh'],
+                'meridian': c['meridian'],
+                'angle': c['angle'],
+                'front': c['front'],
+                'back': c['back_loc'],
+                'extra': c['back_extra'],
+                'caution': c['caution'],
+                'link': '',
+                'linkLabel': '',
+                'source': c['source'],
+                'status': c['status'],
+                'tung': True,
             })
     out = {'version': '1.0', 'pointDataVersion': ver,
            'acuBase': 'https://bengdex.github.io/acu-nexus/',
