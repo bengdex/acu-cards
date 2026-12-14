@@ -125,7 +125,7 @@ def main():
     for path, deck_id in TUNG_SOURCES:
         raw = json.load(open(path, encoding='utf-8'))
         section = raw[0]['section']
-        decks.append({'id': deck_id, 'name': section.split('・')[-1],
+        decks.append({'id': deck_id, 'name': section,   # 保留「董氏奇穴・」前綴，別跟十四經牌組混
                       'section': section, 'count': len(raw)})
         for c in raw:
             if c['uid'] in seen:
