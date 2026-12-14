@@ -36,6 +36,7 @@ SOURCES = [
 # 董氏奇穴：沒有十四經穴碼、也沒有 3D 資料，單獨處理（跳過穴碼檢查、不給 3D 連結）
 TUNG_SOURCES = [
     ('/home/user/Doubao/chats/38457113584228098/記憶卡/董氏奇穴/源資料/cards_dong11.json', 'deck-dong-11'),
+    ('/home/user/Doubao/chats/38457113584228098/記憶卡/董氏奇穴/源資料/cards_dong22.json', 'deck-dong-22'),
 ]
 
 
