@@ -41,8 +41,11 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 .opt .k{font-weight:700;width:16px;flex:0 0 16px}
 .exp{display:none;margin-top:8px}.exp button{background:var(--warn);color:#fff;border:0;border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer}
 .exp .body{display:none;margin-top:8px;background:#fff8f3;border-left:3px solid var(--warn);padding:9px 11px;white-space:pre-wrap;font-size:13px;border-radius:8px}
+.langsw{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;vertical-align:middle;margin-left:8px}
+.langsw button{border:0;background:#fffdf5;padding:5px 10px;font-family:inherit;font-size:13px;color:var(--sub);cursor:pointer}
+.langsw button.on{background:var(--acc);color:#fff}
 </style></head><body><div class="wrap">
-<h1>抽卡・今日學習</h1><div class="sub">勾牌組、選張數 → 學完按「已學習」→ 即時出題 → 答錯可按 AI 解析</div>
+<h1>抽卡・今日學習<span class="langsw" id="langsw"><button type="button" data-lang="hant">繁</button><button type="button" data-lang="hans">簡</button></span></h1><div class="sub">勾牌組、選張數 → 學完按「已學習」→ 即時出題 → 答錯可按 AI 解析</div>
 
 <div class="sec" id="learnwrap">
   <h2>① 每天學幾張</h2><div id="quota"></div>
@@ -96,9 +99,40 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 </div>
 <script src="data/cards-data.js"></script>
 <script>
-const BUNDLE = window.__ACU_DATA__ || {cards:[],decks:[]};
-const CARDS = BUNDLE.cards;
-const DECKS = BUNDLE.decks;
+
+const __B = window.__ACU_DATA__ || {};
+const __LANG = (localStorage.getItem('acuLang') === 'hans') ? 'hans' : 'hant';
+const BUNDLE = __B[__LANG] || __B.hant || __B || {cards:[],decks:[]};
+const CARDS = BUNDLE.cards || [];
+const DECKS = BUNDLE.decks || [];
+
+/* 繁→簡字表（建置期算好，只含會變的字） */
+const HM = window.__ACU_HANSMAP__ || {};
+function hansify(root){
+  if (__LANG !== 'hans' || !root) return;
+  const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+  let n;
+  while ((n = walk.nextNode())){
+    const t = n.nodeValue;
+    if (!t || !/[\u4e00-\u9fff]/.test(t)) continue;
+    let o = '';
+    for (const ch of t) o += (HM[ch] || ch);
+    if (o !== t) n.nodeValue = o;
+  }
+}
+hansify(document.body);
+if (__LANG === 'hans'){
+  new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(nd => {
+    if (nd.nodeType === 1) hansify(nd);
+  }))).observe(document.body, {childList:true, subtree:true});
+  document.body.querySelectorAll('.langsw button').forEach(b =>
+    b.classList.toggle('on', b.dataset.lang === 'hans'));
+}
+document.querySelectorAll('.langsw button').forEach(b => {
+  b.onclick = () => { localStorage.setItem('acuLang', b.dataset.lang); location.reload(); };
+});
+if (__LANG === 'hans') document.documentElement.lang = 'zh-Hans';
+
 /* 題庫抽卡・資料層（S1）
  * 狀態機：未掌握 →（已學習）→ 待確認 →（連續兩天全對）→ 已掌握
  * 失效：待確認或已掌握期間任一題答錯 → 未掌握（階梯歸零）

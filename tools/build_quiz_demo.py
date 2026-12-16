@@ -302,8 +302,11 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 .opt .k{font-weight:700;width:16px;flex:0 0 16px}
 .exp{display:none;margin-top:8px}.exp button{background:var(--warn);color:#fff;border:0;border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer}
 .exp .body{display:none;margin-top:8px;background:#fff8f3;border-left:3px solid var(--warn);padding:9px 11px;white-space:pre-wrap;font-size:13px;border-radius:8px}
+.langsw{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;vertical-align:middle;margin-left:8px}
+.langsw button{border:0;background:#fffdf5;padding:5px 10px;font-family:inherit;font-size:13px;color:var(--sub);cursor:pointer}
+.langsw button.on{background:var(--acc);color:#fff}
 </style></head><body><div class="wrap">
-<h1>抽卡・今日學習</h1><div class="sub">勾牌組、選張數 → 學完按「已學習」→ 即時出題 → 答錯可按 AI 解析</div>
+<h1>抽卡・今日學習<span class="langsw" id="langsw"><button type="button" data-lang="hant">繁</button><button type="button" data-lang="hans">簡</button></span></h1><div class="sub">勾牌組、選張數 → 學完按「已學習」→ 即時出題 → 答錯可按 AI 解析</div>
 
 <div class="sec" id="learnwrap">
   <h2>① 每天學幾張</h2><div id="quota"></div>
@@ -374,12 +377,80 @@ demo_html = html.replace('__DATA__', 'const CARDS = ' + json.dumps(cards, ensure
 demo_html = demo_html.replace('__BOOT__', 'start();')
 (site/'quiz_demo.html').write_text(demo_html, encoding='utf-8')
 
-live_html = html.replace('__DATA__', 'const BUNDLE = window.__ACU_DATA__ || {cards:[],decks:[]};\nconst CARDS = BUNDLE.cards;\nconst DECKS = BUNDLE.decks;')
+live_html = html.replace('__DATA__', '''
+const __B = window.__ACU_DATA__ || {};
+const __LANG = (localStorage.getItem('acuLang') === 'hans') ? 'hans' : 'hant';
+const BUNDLE = __B[__LANG] || __B.hant || __B || {cards:[],decks:[]};
+const CARDS = BUNDLE.cards || [];
+const DECKS = BUNDLE.decks || [];
+
+/* 繁→簡字表（建置期算好，只含會變的字） */
+const HM = window.__ACU_HANSMAP__ || {};
+function hansify(root){
+  if (__LANG !== 'hans' || !root) return;
+  const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+  let n;
+  while ((n = walk.nextNode())){
+    const t = n.nodeValue;
+    if (!t || !/[\\u4e00-\\u9fff]/.test(t)) continue;
+    let o = '';
+    for (const ch of t) o += (HM[ch] || ch);
+    if (o !== t) n.nodeValue = o;
+  }
+}
+hansify(document.body);
+if (__LANG === 'hans'){
+  new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(nd => {
+    if (nd.nodeType === 1) hansify(nd);
+  }))).observe(document.body, {childList:true, subtree:true});
+  document.body.querySelectorAll('.langsw button').forEach(b =>
+    b.classList.toggle('on', b.dataset.lang === 'hans'));
+}
+document.querySelectorAll('.langsw button').forEach(b => {
+  b.onclick = () => { localStorage.setItem('acuLang', b.dataset.lang); location.reload(); };
+});
+if (__LANG === 'hans') document.documentElement.lang = 'zh-Hans';
+''')
 live_html = live_html.replace('__BOOT__', '''
 if(CARDS.length){ start(); } else {
   document.getElementById('learn').innerHTML = '<div class="sub">資料未載入（請確認 data/cards-data.js 存在且先於本頁載入）</div>';
 }
 ''')
 (site/'quiz.html').write_text(live_html, encoding='utf-8')
-(site/'data'/'cards-data.js').write_text('window.__ACU_DATA__ = ' + json.dumps({'cards':cards,'decks':decks}, ensure_ascii=False) + ';', encoding='utf-8')
+# ── 繁簡雙語資料與字表 ──
+import copy as _copy
+def _to_hans(o, conv):
+    o = _copy.deepcopy(o)
+    for k in ('name','meridian','angle','front','back','extra','caution','source','linkLabel','section','status'):
+        if isinstance(o.get(k), str): o[k] = conv(o[k])
+    for k in ('groups','alias'):
+        if isinstance(o.get(k), list): o[k] = [conv(v) for v in o[k]]
+    for k in ('mainPts','assocPts'):
+        if isinstance(o.get(k), str): o[k] = conv(o[k])
+    return o
+
+try:
+    import opencc
+    _c = opencc.OpenCC('t2s')
+    conv = _c.convert
+except Exception:
+    from zhconv import convert as _zc
+    conv = lambda t: _zc(t, 'zh-cn')
+
+hans_cards = [_to_hans(c, conv) for c in cards]
+hans_decks = [_to_hans(d, conv) for d in decks]
+
+# 頁面會出現的所有漢字 → 簡體對照（逐字，只留會變的）
+_txt = html.replace('__SRS__','').replace('__QUIZ__','').replace('__UI__','')
+_chars = sorted({ch for ch in _txt if '\u4e00' <= ch <= '\u9fff'})
+_hansmap = {}
+for _ch in _chars:
+    _r = conv(_ch)
+    if _r and _r != _ch and len(_r) == 1: _hansmap[_ch] = _r
+
+(site/'data'/'cards-data.js').write_text(
+    'window.__ACU_DATA__ = ' + json.dumps({'hant':{'cards':cards,'decks':decks},
+                                           'hans':{'cards':hans_cards,'decks':hans_decks}}, ensure_ascii=False) +
+    ';\nwindow.__ACU_HANSMAP__ = ' + json.dumps(_hansmap, ensure_ascii=False) + ';', encoding='utf-8')
+print('字表', len(_hansmap), '字')
 print('demo', len(demo_html), 'live', len(live_html))
