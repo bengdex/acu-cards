@@ -48,6 +48,7 @@ EXTRA_SOURCES = [
     ('/home/user/Doubao/chats/38457113584228098/記憶卡/經外奇穴/源資料/cards_ex.json', 'deck-ex', '經外奇穴・常用'),
     ('/home/user/Doubao/chats/38457113584228098/記憶卡/針方/源資料/cards_plan.json', 'deck-plan', '常見針方・教材方'),
     ('/home/user/Doubao/chats/38457113584228098/記憶卡/針方/源資料/cards_nhx.json', 'deck-plan-nhx', '常見針方・倪海廈方'),
+    ('/home/user/Doubao/chats/38457113584228098/記憶卡/林正泰針方/源資料/cards_lin_demo.json', 'deck-plan-lin-demo', '董氏常見針方・範例'),
 ]
 
 
