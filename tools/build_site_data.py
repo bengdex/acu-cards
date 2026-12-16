@@ -158,6 +158,8 @@ def main():
                 'source': c['source'],
                 'status': c['status'],
                 'tung': True,
+                'groups': c.get('groups', []),
+                'alias': c.get('alias', []),
             })
     for path, deck_id, deck_name in EXTRA_SOURCES:
         raw = json.load(open(path, encoding='utf-8'))

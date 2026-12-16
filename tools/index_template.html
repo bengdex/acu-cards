@@ -61,6 +61,16 @@
   .controls button.main{background:var(--ink);color:#fff;border-color:var(--ink);flex:1.4}
   .pos{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
 .quizentry{margin-left:auto;font-size:13px;color:#fff;background:#2a6f5b;padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .searchbar{margin-top:9px;position:relative}
+  .searchbar input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;
+    font-family:inherit;font-size:15px;background:#fffdf5;color:var(--ink)}
+  .hits{display:none;position:absolute;left:0;right:0;top:46px;background:#fffef8;border:1px solid var(--line);
+    border-radius:12px;box-shadow:0 10px 24px rgba(40,50,45,.14);max-height:56vh;overflow-y:auto;z-index:9}
+  .hits.on{display:block}
+  .hit{padding:10px 13px;border-bottom:1px solid #efe8d8;cursor:pointer;font-size:15px}
+  .hit:last-child{border-bottom:0}
+  .hit small{color:var(--muted);margin-left:7px;font-size:12px}
+  .hit.grp{background:#eef5f0}
   footer{margin-top:18px;font-size:12px;color:var(--muted);line-height:1.7}
 </style>
 </head>
@@ -70,6 +80,10 @@
     <h1>針灸記憶卡</h1>
     <span id="count">—</span>
     <a class="quizentry" href="site/quiz.html">抽卡・今日學習 →</a>
+  </div>
+  <div class="searchbar">
+    <input id="q" type="search" placeholder="搜穴名或穴組：靈骨、靈大魁、手六白" autocomplete="off">
+    <div class="hits" id="hits"></div>
   </div>
   <div class="deckbar" id="deckbar"></div>
 </header>
@@ -119,10 +133,32 @@ let idx = Number(localStorage.getItem('acuIdx_' + deckIdx) || 0);
 if (deckIdx >= decks.length) deckIdx = 0;
 
 const $ = id => document.getElementById(id);
-const pool = () => cards.filter(c => c.deck === decks[deckIdx].id);
+const SIMP = {灵:'靈',门:'門',肾:'腎',胆:'膽',头:'頭',会:'會',阴:'陰',阳:'陽',经:'經',络:'絡',
+  气:'氣',针:'針',风:'風',湿:'濕',热:'熱',虚:'虛',实:'實',补:'補',泻:'瀉',医:'醫',学:'學',
+  听:'聽',长:'長',强:'強',龙:'龍',马:'馬',鸡:'雞',鱼:'魚',龟:'龜',鸟:'鳥',万:'萬',与:'與',
+  为:'為',这:'這',个:'個',们:'們',时:'時',间:'間',体:'體',内:'內',边:'邊',关:'關',开:'開',
+  极:'極',脏:'臟',脉:'脈',脏:'臟',妇:'婦',产:'產',儿:'兒',瘫:'癱',痹:'痺',颤:'顫',战:'戰',
+  双:'雙',侧:'側',节:'節',腕:'腕',顺:'順',复:'復',还:'還',归:'歸',灵:'靈',压:'壓',围:'圍'};
+const norm = s => (s || '').replace(/[灵门肾胆头会阴阳经络气针风湿热虚实补泻医学听长强龙马鸡鱼龟鸟万与为这个们时间体内边关开极脏脉妇产儿瘫痹颤战双侧节顺复还归压围]/g, ch => SIMP[ch] || ch);
+let grp = null;                                   // 目前檢視的穴組，null 表示看牌組
+const pool = () => grp ? cards.filter(c => (c.groups || []).includes(grp))
+                       : cards.filter(c => c.deck === decks[deckIdx].id);
 
 function drawDecks(){
   $('deckbar').innerHTML = '';
+  if (grp){
+    const n = pool().length;
+    const back = document.createElement('button');
+    back.type = 'button'; back.className = 'deck on';
+    back.innerHTML = '<span>穴組：' + grp + '（' + n + '）</span>';
+    back.onclick = () => { grp = null; $('q').value = ''; $('card').classList.remove('flipped'); drawDecks(); render(); };
+    $('deckbar').appendChild(back);
+    const hint = document.createElement('span');
+    hint.style.cssText = 'font-size:12px;color:#6b7a74;align-self:center;padding:0 4px';
+    hint.textContent = '點上方標籤回牌組';
+    $('deckbar').appendChild(hint);
+    return;
+  }
   decks.forEach((d, i) => {
     const b = document.createElement('button');
     b.type = 'button';
@@ -152,7 +188,7 @@ function render(){
   const a = $('acu');
   a.href = c.link;
   a.innerHTML = '<span>' + (c.linkLabel || '在 3D 站看位置') + '</span>';
-  $('pos').textContent = '第 ' + (idx + 1) + ' / ' + list.length + ' 張・' + decks[deckIdx].name;
+  $('pos').textContent = '第 ' + (idx + 1) + ' / ' + list.length + ' 張・' + (grp ? '穴組 ' + grp : decks[deckIdx].name);
   $('count').textContent = '已收錄 ' + cards.length + ' 張';
   $('total').textContent = cards.length;
   localStorage.setItem('acuIdx_' + deckIdx, idx);
@@ -165,6 +201,66 @@ function go(step){
   $('card').classList.remove('flipped');
   render();
 }
+
+/* ── 搜尋：輸入任一穴名或穴組，跳到對應整組 ── */
+const hits = $('hits'), qEl = $('q');
+function hitsOff(){ hits.classList.remove('on'); hits.innerHTML = ''; }
+
+function openGroup(g, at){
+  grp = g; idx = 0;
+  if (at) idx = Math.max(0, pool().findIndex(c => c.id === at));
+  qEl.value = g; hitsOff();
+  $('card').classList.remove('flipped');
+  drawDecks(); render();
+}
+
+function jumpCard(c){
+  if (!c) return;
+  const g = (c.groups || [])[0];
+  if (g){ openGroup(g, c.id); return; }
+  grp = null;
+  const di = decks.findIndex(d => d.id === c.deck);
+  if (di >= 0){ deckIdx = di; localStorage.setItem('acuDeck', di); }
+  idx = Math.max(0, pool().findIndex(x => x.id === c.id));
+  qEl.value = ''; hitsOff();
+  $('card').classList.remove('flipped');
+  drawDecks(); render();
+}
+
+function search(){
+  const k = norm(qEl.value.trim());
+  if (!k){ hitsOff(); return; }
+  const gs = [];
+  const addG = g => { if (g && !gs.includes(g)) gs.push(g); };
+  cards.forEach(c => (c.groups || []).forEach(g => { if (norm(g).includes(k)) addG(g); }));
+  const seen = new Set(), names = [];
+  cards.forEach(c => {
+    if (seen.has(c.name)) return;
+    const hay = norm([c.name, ...(c.alias || [])].join('|'));
+    if (hay.includes(k)){ seen.add(c.name); names.push(c); (c.groups || []).forEach(addG); }
+  });
+  names.sort((a, b) => a.name.length - b.name.length);
+  let html = '';
+  gs.slice(0, 4).forEach(g => {
+    const n = cards.filter(c => (c.groups || []).includes(g)).length;
+    html += '<div class="hit grp" data-g="' + g + '"><b>' + g + '</b><small>穴組・' + n + ' 張</small></div>';
+  });
+  names.slice(0, 8).forEach(c => {
+    html += '<div class="hit" data-i="' + c.id + '"><b>' + c.name + '</b><small>' + c.angle +
+            ((c.groups || []).length ? '・' + c.groups[0] : '') + '</small></div>';
+  });
+  if (!html) html = '<div class="hit">沒有符合的穴名或穴組</div>';
+  hits.innerHTML = html; hits.classList.add('on');
+  [...hits.querySelectorAll('.hit')].forEach(el => {
+    el.onclick = () => {
+      if (el.dataset.g) return openGroup(el.dataset.g);
+      if (el.dataset.i) jumpCard(cards.find(c => c.id === el.dataset.i));
+    };
+  });
+}
+qEl.addEventListener('input', search);
+qEl.addEventListener('focus', () => { if (qEl.value.trim()) search(); });
+document.addEventListener('click', e => { if (!e.target.closest('.searchbar')) hitsOff(); });
 
 $('card').onclick = flip;
 $('flip').onclick = flip;
