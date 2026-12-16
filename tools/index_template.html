@@ -61,7 +61,12 @@
   .controls button.main{background:var(--ink);color:#fff;border-color:var(--ink);flex:1.4}
   .pos{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
 .quizentry{margin-left:auto;font-size:13px;color:#fff;background:#2a6f5b;padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
-  .searchbar{margin-top:9px;position:relative}
+  .searchrow{display:flex;gap:8px;align-items:center;margin-top:9px}
+  .langsw{display:flex;flex:0 0 auto;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .langsw button{border:0;background:#fffdf5;padding:9px 11px;font-family:inherit;font-size:14px;
+    color:var(--muted);cursor:pointer}
+  .langsw button.on{background:var(--jade);color:#fff}
+  .searchbar{flex:1;min-width:0;position:relative}
   .searchbar input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;
     font-family:inherit;font-size:15px;background:#fffdf5;color:var(--ink)}
   .hits{display:none;position:absolute;left:0;right:0;top:46px;background:#fffef8;border:1px solid var(--line);
@@ -81,9 +86,15 @@
     <span id="count">—</span>
     <a class="quizentry" href="site/quiz.html">抽卡・今日學習 →</a>
   </div>
-  <div class="searchbar">
-    <input id="q" type="search" placeholder="搜穴名或穴組：靈骨、靈大魁、手六白" autocomplete="off">
-    <div class="hits" id="hits"></div>
+  <div class="searchrow">
+    <div class="langsw" id="langsw">
+      <button type="button" data-lang="hant" class="on">繁</button>
+      <button type="button" data-lang="hans">簡</button>
+    </div>
+    <div class="searchbar">
+      <input id="q" type="search" placeholder="搜穴名或穴組：靈骨、靈大魁、手六白" autocomplete="off">
+      <div class="hits" id="hits"></div>
+    </div>
   </div>
   <div class="deckbar" id="deckbar"></div>
 </header>
@@ -127,7 +138,25 @@
 
 <script>
 const DATA = __DATA__;
-const decks = DATA.decks, cards = DATA.cards;
+const I18N = {
+  hant: {title:'針灸記憶卡', quiz:'抽卡・今日學習 →', ph:'搜穴名或穴組：靈骨、靈大魁、手六白',
+    hint:'點卡片任一位置，或按下方「翻面」看答案。', loc:'標準定位', extra:'補充', caution:'注意',
+    acu:'在 3D 站看位置', prev:'上一張', flip:'翻面', next:'下一張',
+    grpLabel:'穴組：', grpTag:'穴組・', cardUnit:' 張', grpPos:'穴組 ', backHint:'點上方標籤回牌組',
+    countPre:'已收錄 ', countSuf:' 張', pos:'第 ', size:' 張・',
+    foot:'資料版本 v1.0.1，共 ', foot2:' 張卡。翻卡只作瀏覽，復習排程與答題記錄請到 ',
+    none:'沒有符合的穴名或穴組'},
+  hans: {title:'针灸记忆卡', quiz:'抽卡・今日学习 →', ph:'搜穴名或穴组：灵骨、灵大魁、手六白',
+    hint:'点卡片任一位置，或按下方「翻面」看答案。', loc:'标准定位', extra:'补充', caution:'注意',
+    acu:'在 3D 站看位置', prev:'上一张', flip:'翻面', next:'下一张',
+    grpLabel:'穴组：', grpTag:'穴组・', cardUnit:' 张', grpPos:'穴组 ', backHint:'点上方标签回牌组',
+    countPre:'已收录 ', countSuf:' 张', pos:'第 ', size:' 张・',
+    foot:'数据版本 v1.0.1，共 ', foot2:' 张卡。翻卡只作浏览，复习排程与答题记录请到 ',
+    none:'没有符合的穴名或穴组'}
+};
+let lang = localStorage.getItem('acuLang') === 'hans' ? 'hans' : 'hant';
+const T = () => I18N[lang];
+let decks = DATA[lang].decks, cards = DATA[lang].cards;
 let deckIdx = Number(localStorage.getItem('acuDeck') || 0);
 let idx = Number(localStorage.getItem('acuIdx_' + deckIdx) || 0);
 if (deckIdx >= decks.length) deckIdx = 0;
@@ -150,12 +179,12 @@ function drawDecks(){
     const n = pool().length;
     const back = document.createElement('button');
     back.type = 'button'; back.className = 'deck on';
-    back.innerHTML = '<span>穴組：' + grp + '（' + n + '）</span>';
+    back.innerHTML = '<span>' + T().grpLabel + grp + '（' + n + '）</span>';
     back.onclick = () => { grp = null; $('q').value = ''; $('card').classList.remove('flipped'); drawDecks(); render(); };
     $('deckbar').appendChild(back);
     const hint = document.createElement('span');
     hint.style.cssText = 'font-size:12px;color:#6b7a74;align-self:center;padding:0 4px';
-    hint.textContent = '點上方標籤回牌組';
+    hint.textContent = T().backHint;
     $('deckbar').appendChild(hint);
     return;
   }
@@ -187,9 +216,9 @@ function render(){
   $('caution').textContent = c.caution || '—';
   const a = $('acu');
   a.href = c.link;
-  a.innerHTML = '<span>' + (c.linkLabel || '在 3D 站看位置') + '</span>';
-  $('pos').textContent = '第 ' + (idx + 1) + ' / ' + list.length + ' 張・' + (grp ? '穴組 ' + grp : decks[deckIdx].name);
-  $('count').textContent = '已收錄 ' + cards.length + ' 張';
+  a.innerHTML = '<span>' + (c.linkLabel || T().acu) + '</span>';
+  $('pos').textContent = T().pos + (idx + 1) + ' / ' + list.length + T().size + (grp ? T().grpPos + grp : decks[deckIdx].name);
+  $('count').textContent = T().countPre + cards.length + T().countSuf;
   $('total').textContent = cards.length;
   localStorage.setItem('acuIdx_' + deckIdx, idx);
 }
@@ -243,13 +272,13 @@ function search(){
   let html = '';
   gs.slice(0, 4).forEach(g => {
     const n = cards.filter(c => (c.groups || []).includes(g)).length;
-    html += '<div class="hit grp" data-g="' + g + '"><b>' + g + '</b><small>穴組・' + n + ' 張</small></div>';
+    html += '<div class="hit grp" data-g="' + g + '"><b>' + g + '</b><small>' + T().grpTag + n + T().cardUnit + '</small></div>';
   });
   names.slice(0, 8).forEach(c => {
     html += '<div class="hit" data-i="' + c.id + '"><b>' + c.name + '</b><small>' + c.angle +
             ((c.groups || []).length ? '・' + c.groups[0] : '') + '</small></div>';
   });
-  if (!html) html = '<div class="hit">沒有符合的穴名或穴組</div>';
+  if (!html) html = '<div class="hit">' + T().none + '</div>';
   hits.innerHTML = html; hits.classList.add('on');
   [...hits.querySelectorAll('.hit')].forEach(el => {
     el.onclick = () => {
@@ -262,6 +291,44 @@ qEl.addEventListener('input', search);
 qEl.addEventListener('focus', () => { if (qEl.value.trim()) search(); });
 document.addEventListener('click', e => { if (!e.target.closest('.searchbar')) hitsOff(); });
 
+/* ── 繁／簡切換 ── */
+function applyLang(){
+  const t = T();
+  document.documentElement.lang = lang === 'hans' ? 'zh-Hans' : 'zh-Hant';
+  document.title = t.title;
+  document.querySelector('.title h1').textContent = t.title;
+  document.querySelector('.quizentry').innerHTML = t.quiz;
+  qEl.placeholder = t.ph;
+  document.querySelector('.hint').textContent = t.hint;
+  const h3 = document.querySelectorAll('.sect h3');
+  if (h3.length >= 3){ h3[0].textContent = t.loc; h3[1].textContent = t.extra; h3[2].textContent = t.caution; }
+  $('flip').textContent = t.flip;
+  $('prev').textContent = t.prev;
+  $('next').textContent = t.next;
+  document.querySelector('footer').innerHTML =
+    t.foot + '<span id="total">' + cards.length + '</span>' + t.foot2 +
+    '<a href="site/quiz.html">' + t.quiz.replace(' →', '') + '</a>。';
+  [...document.querySelectorAll('#langsw button')].forEach(b =>
+    b.classList.toggle('on', b.dataset.lang === lang));
+}
+
+function setLang(l){
+  if (l === lang) return;
+  lang = l;
+  localStorage.setItem('acuLang', l);
+  const keep = deckIdx;
+  cards = DATA[lang].cards; decks = DATA[lang].decks;
+  deckIdx = keep < decks.length ? keep : 0;
+  grp = null; qEl.value = '';
+  if (idx >= pool().length) idx = 0;
+  hitsOff();
+  applyLang(); drawDecks(); render();
+}
+
+[...document.querySelectorAll('#langsw button')].forEach(b => {
+  b.onclick = () => setLang(b.dataset.lang);
+});
+
 $('card').onclick = flip;
 $('flip').onclick = flip;
 $('prev').onclick = () => go(-1);
@@ -272,7 +339,7 @@ document.addEventListener('keydown', e => {
   if (e.key === ' ' || e.key === 'Enter'){ e.preventDefault(); flip(); }
 });
 
-drawDecks();
+applyLang();
 drawDecks();
 render();
 if (location.hash === '#back') $('card').classList.add('flipped');

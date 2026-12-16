@@ -1,39 +1,88 @@
 # acu-cards：針灸記憶卡
 
-網站已上線：https://bengdex.github.io/acu-cards/
+網站：https://bengdex.github.io/acu-cards/
 倉庫：https://github.com/bengdex/acu-cards
+3D 站（acu-nexus）：https://bengdex.github.io/acu-nexus/
 
-Pages 走分支 main 的根目錄，根目錄那份 `index.html` 就是首頁。改卡後流程：改各段 `build_cards.py` 或資料、跑 `tools/build_site_data.py`、跑 `tools/check_site_data.py`、跑 `tools/build_index.py`、提交推送，Pages 一兩分鐘後自動重建。
+Pages 走 `main` 分支根目錄，根目錄的 `index.html` 就是首頁。
 
-## 第一段已完成（資料層）
+## 現況（2026-12-16）
 
-- `site/data/cards.json`：三十張卡，含牌組、深連結、審核狀態。
-- `site/data/decks.json`：三個牌組索引，手太陰肺經、手陽明大腸經、手少陰心經各十張。
-- `tools/build_site_data.py`：把各段卡片合併成網站資料，自動組深連結。
-- `tools/check_site_data.py`：識別碼、深連結格式、牌組計數、審核狀態、卡面無代號，五類檢查。
+| 項目 | 數字 |
+|---|---|
+| 卡片總數 | 722 張 |
+| 牌組 | 30 個 |
+| 十四經特定穴 | 435 張／22 牌組 |
+| 董氏奇穴 | 152 張／5 牌組（一一、二二、三三、四四、六六） |
+| 經外奇穴 | 80 張／1 牌組 |
+| 常見針方・教材方 | 42 張 |
+| 常見針方・倪海廈方 | 11 張 |
+| 語系 | 繁中／簡中，可在首頁最上方切換 |
+| 待校 | 287 張（董氏首批與新批針方，尚未併入正式進度） |
 
-## 深連結
+## 改卡流程
 
-格式固定為 3D 站網址加語言參數加井號穴碼，例如 `?lang=zh-Hant#LU11`。純穴碼開左側，要指定右側再加底線 L 或 R。網址只在 `tools/build_site_data.py` 一處設定，3D 站搬家時改一行即可。
+```
+python3 tools/build_site_data.py      # 各來源檔 → site/data/cards.json、decks.json
+python3 tools/check_site_data.py      # 0 項問題才往下
+python3 tools/build_index.py          # 產出 index.html（繁簡雙語內嵌）
+python3 tools/build_quiz_demo.py      # 題庫示例頁
+node site/js/srs_test.js              # 排程測試 17 項
+node tools/sim_accept.js              # 驗收模擬 27 項
+```
 
-## 第二段已完成（頁面）
+全綠後 commit 推送，Pages 一兩分鐘重建。
 
-- `index.html`（倉庫根目錄，Pages 首頁）：單檔翻卡介面，資料內嵌，雙擊就能開，不必起伺服器。
-- `tools/index_template.html`：頁面模板；`tools/build_index.py` 把資料填進去，改卡後重跑一次即可。
-- 手機優先：牌組橫向切換、點卡片翻面、上一張下一張、翻面狀態切換時自動翻回正面、位置記在瀏覽器本機。
-- 反面上有「在 3D 站看位置」按鈕，直接帶穴碼跳到 3D 站。
-- 已用 500 像素寬截圖驗過版面，正面與背面都正常；翻頁與換牌組也測過（第三張、換到第二牌組回到第一張）。
+## 目錄
 
-## 第三段已完成（上線）
+- `site/data/`：`cards.json`（全卡）、`decks.json`（牌組索引）、`cards-data.js`（抽卡頁用）。
+- `site/js/`：`srs.js`（三態排程、階梯 1/3/5/7/14/28、配額 5–50）、`quiz.js`（五型四選一＋針方題）、`srs_test.js`。
+- `site/quiz.html`：抽卡與今日學習。
+- `tools/index_template.html`：首頁模板，`build_index.py` 把雙語資料填進 `__DATA__`。
+- `tools/build_site_data.py`：來源清單在 `TUNG_SOURCES`（董氏）與 `EXTRA_SOURCES`（經外奇穴、針方）。
+- `skills/acu-quiz/`：抽卡 Skill。
 
-- 首頁回 200 且內容是翻卡頁，不是 README。
-- 十五個穴碼全部存在於 3D 站資料，十五條深連結全部回 200。
-- 兩份資料檔在網站上可直接讀取。
+## 資料硬規則
 
-## 第四段（心包經）已併入
+1. 卡面一律中文穴名與經名，不得出現 `LU5`、`EX-HN1` 這類代號（`check_site_data.py` 有正則檢查，代號只能放 caution）。
+2. 董氏定位句內不得用分號，出題引擎按「。；」切句，會被截斷。
+3. 新來源檔加入 `TUNG_SOURCES` 或 `EXTRA_SOURCES` 一行即可上線；不想上線的來源就不要加，卡片不進站台。
+4. 卡片欄位：`uid`、`code`、`name_zh`、`angle`、`front`、`back_loc`、`back_extra`、`caution`、`source`、`status`、`section`、`tags`；針方卡另有 `main_pts`、`assoc_pts`。
 
-網站資料已含手厥陰心包經十張，共四十張、四牌組；尚未推送到線上。
+## 繁簡雙語
 
-## 尚未做
+`tools/build_index.py` 用 opencc（t2s）在建置時產出一份簡中資料，與繁中資料一起內嵌，只轉文字欄位，URL 與 id 不動。首頁最上方「繁／簡」切換，選擇存在 `localStorage.acuLang`，重整後保持。搜索不分語系，繁簡輸入都能命中。
 
-- 背面內容較長的卡（補充與注意同時很長）目前靠卡片內捲動，尚未逐張確認。
+## 搜索與穴組
+
+首頁搜索框可輸入穴名、別名或穴組。卡片若帶 `groups` 欄位，點任一成員都會進同一組：
+
+| 穴組 | 成員 |
+|---|---|
+| 靈大魁 | 靈骨、大白、重魁 |
+| 手六白 | 上白、中白、下白、內白、外白、分白＋總卡 |
+| 六完水曲 | 六完、水曲（止血） |
+| 木斗木留 | 木斗、木留（肝膽抖癱） |
+| 門金上下 | 門金上、門金下（腹瀉肛門婦科） |
+| 火硬火主 | 火硬、火主（心肺上焦，孕婦禁針） |
+
+## 董氏定位來源
+
+主來源 `https://www.tungs-acupuncture.com/`（董氏心氣神針傳承網），與《董氏針灸正經奇穴學》1968 原書互校；六六部位八穴另依林正泰講義改為四對同水平內外並列。76 條中 73 條已改寫，膻靈、土胃、三頂三條未取得可考條文，卡面標「暫沿用原稿待校」。逐條對照見 `記憶卡/董氏奇穴/源資料/定位來源_核對表.md`（在專案目錄，不在本站）。
+
+## 版本沿革
+
+| 版 | 內容 |
+|---|---|
+| v1–v3 | 十四經特定穴 346 張、抽卡與排程、題庫 |
+| v4 | 董氏三三部位 |
+| v5 | 董氏四四部位 |
+| v6 | 董氏六六部位（含海豹） |
+| v7 | 經外奇穴 80 卡、常見針方教材方 42 卡、董氏定位查證、手六白與六六並列修正、穴名／穴組搜索、倪海廈針方 11 卡、繁簡切換 |
+
+## 待辦
+
+- 董氏常見針方（林正泰十大針方）建卡，名稱擬「董氏常見針方・林正泰方」。
+- 七七、八八、九九、十十部位建卡；五五部位未建；v5 未收正脊穴。
+- 287 張待校卡與講義逐穴對校後轉「已審」。
+- acu-cards ↔ acu-nexus 互聯，等 3D 站更新完董氏穴與董氏針方後再做。
