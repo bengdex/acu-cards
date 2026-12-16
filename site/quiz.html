@@ -380,10 +380,11 @@ function parseQuick(card){ const m=/快速找穴[：:]\s*([^。]+。?)/.exec(car
 
 function typesFor(card,cards){
   const m=locMap(cards), out=[];
-  if(!card.tung) out.push('meridian');   // 董氏奇穴不屬十四經，不出歸經題
+  if(!card.tung && !card.nonMeridian) out.push('meridian');   // 董氏、經外奇穴、針方不屬十四經，不出歸經題
   if(m[card.code]) out.push('name2loc','loc2name');
   if(parseWushu(card)) out.push('wushu');
   if(parseQuick(card)) out.push('quickfind');
+  if(card.plan && card.mainPts) out.push('plan');   // 針方卡：問主穴
   return out;
 }
 
@@ -412,6 +413,7 @@ function makeQuestion(card,type,cards,rnd=Math.random){
   else if(type==='meridian'){ stem=`${card.name}屬於哪一條經？`; answerText=card.meridian; field='meridian'; }
   else if(type==='wushu'){ const w=parseWushu(card); if(!w) return null; stem=`${card.name}是五輸穴中的哪一種？`; answerText=w.role+(w.element?`（${w.element}）`:''); distractors=pick(['井穴（木）','滎穴（火）','輸穴（土）','經穴（金）','合穴（水）'].filter(x=>x!==answerText),3,rnd); }
   else if(type==='quickfind'){ const q=parseQuick(card); if(!q||q.length<10) return null; stem=`口訣「${firstSentence(q,40)}」指的是哪一穴？`; answerText=card.name; }
+  else if(type==='plan'){ if(!card.mainPts) return null; stem=`${card.name}的針方主穴是哪一組？`; answerText=card.mainPts; field='mainPts'; const pool=[...new Set(cards.filter(c=>c.plan&&c.mainPts&&c.code!==card.code).map(c=>c.mainPts))].filter(v=>v!==card.mainPts); distractors=pick(pool,3,rnd); }
   else return null;
 
   if(!answerText) return null;
@@ -429,12 +431,13 @@ function finish(card,type,stem,options,answerText,cards){
 
 function explainFor(card,type,answerText,cards){
   const m = cards?locMap(cards):{};
-  const typeName={name2loc:'定位題',loc2name:'認穴題',meridian:'歸經題',wushu:'五輸題',quickfind:'口訣題'}[type]||'題目';
+  const typeName={name2loc:'定位題',loc2name:'認穴題',meridian:'歸經題',wushu:'五輸題',quickfind:'口訣題',plan:'針方題'}[type]||'題目';
   const lines=[`【${typeName}】正解：${answerText}`];
   if(type==='name2loc'||type==='loc2name'){ lines.push(`定位：${m[card.code]||card.back||''}`); const q=parseQuick(card); if(q) lines.push(`怎麼找：${q}`); }
   if(type==='meridian') lines.push(`歸經：${card.meridian}。先想這條經的走向與鄰近穴，再用「不屬於這條經」排除。`);
   if(type==='wushu'){ const w=parseWushu(card); if(w) lines.push(`五輸：${w.role}${w.element?`，五行屬${w.element}`:''}。陰經以輸為原，陽經原穴另立，別把原穴和輸穴混著記。`); }
   if(type==='quickfind'){ const q=parseQuick(card); if(q) lines.push(`口訣記法：${q}`); }
+  if(type==='plan'){ lines.push(`主穴：${card.mainPts||''}`); if(card.assocPts) lines.push(`配穴：${card.assocPts}`); if(card.extra) lines.push(card.extra); }
   if(card.caution) lines.push(`注意：${card.caution}`);
   lines.push('易錯提醒：同經穴位距離近，先抓骨標誌再比寸數，不要憑「大概位置」。');
   return lines.join('\n');

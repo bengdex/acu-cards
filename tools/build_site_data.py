@@ -43,6 +43,13 @@ TUNG_SOURCES = [
 ]
 
 
+# 經外奇穴與針方：不屬十四經、無 3D 資料，同樣跳過穴碼檢查與深連結
+EXTRA_SOURCES = [
+    ('/home/user/Doubao/chats/38457113584228098/記憶卡/經外奇穴/源資料/cards_ex.json', 'deck-ex', '經外奇穴・常用'),
+    ('/home/user/Doubao/chats/38457113584228098/記憶卡/針方/源資料/cards_plan.json', 'deck-plan', '常見針方・教材方'),
+]
+
+
 LOC_RE = re.compile(r'定位[：:]\s*([^。]+)。')
 
 def with_locations(raw, deck_id):
@@ -152,6 +159,27 @@ def main():
                 'status': c['status'],
                 'tung': True,
             })
+    for path, deck_id, deck_name in EXTRA_SOURCES:
+        raw = json.load(open(path, encoding='utf-8'))
+        section = raw[0]['section']
+        decks.append({'id': deck_id, 'name': deck_name,
+                      'section': section, 'count': len(raw)})
+        for c in raw:
+            if c['uid'] in seen:
+                raise SystemExit('UID 重複：' + c['uid'])
+            seen.add(c['uid'])
+            item = {
+                'id': c['uid'], 'deck': deck_id, 'code': c['code'], 'name': c['name_zh'],
+                'meridian': c['meridian'], 'angle': c['angle'], 'front': c['front'],
+                'back': c['back_loc'], 'extra': c['back_extra'], 'caution': c['caution'],
+                'link': '', 'linkLabel': '', 'source': c['source'], 'status': c['status'],
+                'nonMeridian': True,
+            }
+            if c.get('main_pts'):
+                item['plan'] = True
+                item['mainPts'] = c['main_pts']
+                item['assocPts'] = c.get('assoc_pts', '')
+            cards.append(item)
     out = {'version': '1.0', 'pointDataVersion': ver,
            'acuBase': 'https://bengdex.github.io/acu-nexus/',
            'count': len(cards), 'cards': cards}

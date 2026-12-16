@@ -161,7 +161,19 @@
    "name": "董氏奇穴・六六部位",
    "section": "董氏奇穴・六六部位",
    "count": 22
+  },
+  {
+   "id": "deck-ex",
+   "name": "經外奇穴・常用",
+   "section": "經外奇穴・常用",
+   "count": 80
+  },
+  {
+   "id": "deck-plan",
+   "name": "常見針方・教材方",
+   "section": "常見針方・教材方",
+   "count": 42
   }
  ],
- "count": 27
+ "count": 29
 }

@@ -17,7 +17,8 @@ def main():
     for c in cards['cards']:
         tag = c['id']
         need = ('id','deck','code','name','front','back','status')
-        if not c.get('tung'):
+        off = c.get('tung') or c.get('nonMeridian')
+        if not off:
             need = need + ('link',)
         for k in need:
             if not c.get(k):
@@ -25,10 +26,10 @@ def main():
         if tag in ids: probs.append(f'{tag} 識別碼重複')
         ids.add(tag)
         if c['deck'] not in deck_ids: probs.append(f'{tag} 牌組不存在')
-        if not c.get('tung') and not LINK.match(c['link']):
+        if not off and not LINK.match(c['link']):
             probs.append(f'{tag} 深連結格式不符')  # 董氏奇穴暫無 3D 資料，不要求深連結
         if CODE.search(c['front'] + c['back']): probs.append(f'{tag} 卡面出現代號')
-        if c.get('tung'):
+        if off:
             if c['status'] not in ('已審', '待校'):
                 probs.append(f'{tag} 狀態應為 已審 或 待校')
         elif c['status'] != '已審':
