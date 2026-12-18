@@ -169,6 +169,12 @@
    "count": 48
   },
   {
+   "id": "deck-dong-88",
+   "name": "董氏奇穴・八八部位",
+   "section": "董氏奇穴・八八部位",
+   "count": 88
+  },
+  {
    "id": "deck-ex",
    "name": "經外奇穴・常用",
    "section": "經外奇穴・常用",
@@ -193,5 +199,5 @@
    "count": 5
   }
  ],
- "count": 32
+ "count": 33
 }
