@@ -133,6 +133,12 @@
    "count": 18
   },
   {
+   "id": "deck-dong-10",
+   "name": "董氏奇穴・十十部位",
+   "section": "董氏奇穴・十十部位",
+   "count": 42
+  },
+  {
    "id": "deck-dong-11",
    "name": "董氏奇穴・一一部位",
    "section": "董氏奇穴・一一部位",
@@ -199,5 +205,5 @@
    "count": 5
   }
  ],
- "count": 33
+ "count": 34
 }
