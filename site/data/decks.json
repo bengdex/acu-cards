@@ -142,13 +142,13 @@
    "id": "deck-dong-11",
    "name": "董氏奇穴・一一部位",
    "section": "董氏奇穴・一一部位",
-   "count": 28
+   "count": 40
   },
   {
    "id": "deck-dong-22",
    "name": "董氏奇穴・二二部位",
    "section": "董氏奇穴・二二部位",
-   "count": 40
+   "count": 44
   },
   {
    "id": "deck-dong-33",
@@ -163,10 +163,16 @@
    "count": 28
   },
   {
+   "id": "deck-dong-55",
+   "name": "董氏奇穴・五五部位",
+   "section": "董氏奇穴・五五部位",
+   "count": 2
+  },
+  {
    "id": "deck-dong-66",
    "name": "董氏奇穴・六六部位",
    "section": "董氏奇穴・六六部位",
-   "count": 24
+   "count": 30
   },
   {
    "id": "deck-dong-77",
@@ -179,6 +185,12 @@
    "name": "董氏奇穴・八八部位",
    "section": "董氏奇穴・八八部位",
    "count": 88
+  },
+  {
+   "id": "deck-dong-99",
+   "name": "董氏奇穴・九九部位",
+   "section": "董氏奇穴・九九部位",
+   "count": 30
   },
   {
    "id": "deck-ex",
@@ -205,5 +217,5 @@
    "count": 5
   }
  ],
- "count": 34
+ "count": 36
 }
