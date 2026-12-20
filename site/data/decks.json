@@ -136,13 +136,13 @@
    "id": "deck-dong-10",
    "name": "董氏奇穴・十十部位",
    "section": "董氏奇穴・十十部位",
-   "count": 42
+   "count": 44
   },
   {
    "id": "deck-dong-11",
    "name": "董氏奇穴・一一部位",
    "section": "董氏奇穴・一一部位",
-   "count": 40
+   "count": 42
   },
   {
    "id": "deck-dong-22",
@@ -154,13 +154,13 @@
    "id": "deck-dong-33",
    "name": "董氏奇穴・三三部位",
    "section": "董氏奇穴・三三部位",
-   "count": 48
+   "count": 50
   },
   {
    "id": "deck-dong-44",
    "name": "董氏奇穴・四四部位",
    "section": "董氏奇穴・四四部位",
-   "count": 28
+   "count": 30
   },
   {
    "id": "deck-dong-55",
@@ -178,7 +178,7 @@
    "id": "deck-dong-77",
    "name": "董氏奇穴・七七部位",
    "section": "董氏奇穴・七七部位",
-   "count": 48
+   "count": 50
   },
   {
    "id": "deck-dong-88",
@@ -191,6 +191,12 @@
    "name": "董氏奇穴・九九部位",
    "section": "董氏奇穴・九九部位",
    "count": 30
+  },
+  {
+   "id": "deck-dong-xb",
+   "name": "董氏奇穴・胸背放血",
+   "section": "董氏奇穴・胸背放血",
+   "count": 2
   },
   {
    "id": "deck-ex",
@@ -217,5 +223,5 @@
    "count": 5
   }
  ],
- "count": 36
+ "count": 37
 }

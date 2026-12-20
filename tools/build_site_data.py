@@ -45,6 +45,7 @@ TUNG_SOURCES = [
     ('/home/user/Doubao/chats/38457113584228098/記憶卡/董氏奇穴/源資料/cards_dong77.json', 'deck-dong-77'),
     ('/home/user/Doubao/chats/38457113584228098/記憶卡/董氏奇穴/源資料/cards_dong88.json', 'deck-dong-88'),
     ('/home/user/Doubao/chats/38457113584228098/記憶卡/董氏奇穴/源資料/cards_dong99.json', 'deck-dong-99'),
+    ('/home/user/Doubao/chats/38457113584228098/記憶卡/董氏奇穴/源資料/cards_dongxb.json', 'deck-dong-xb'),
 ]
 
 
