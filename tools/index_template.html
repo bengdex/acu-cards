@@ -77,6 +77,18 @@
   .hit small{color:var(--muted);margin-left:7px;font-size:12px}
   .hit.grp{background:#eef5f0}
   footer{margin-top:18px;font-size:12px;color:var(--muted);line-height:1.7}
+  .gradebar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:2px 0 8px}
+  .gradebar span.glabel{font-size:12px;color:var(--muted);letter-spacing:.06em}
+  .gb{border:1px solid var(--line);background:#fffdf5;border-radius:8px;padding:4px 10px;
+    font-family:inherit;font-size:12px;color:var(--muted);cursor:pointer}
+  .gb.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  details.stats{margin:0 0 10px;font-size:12px;color:var(--muted)}
+  details.stats summary{cursor:pointer;padding:4px 0;letter-spacing:.06em}
+  table.gt{width:100%;border-collapse:collapse;margin-top:6px;font-size:12px}
+  table.gt th,table.gt td{border:1px solid var(--line);padding:4px 6px;text-align:center}
+  table.gt th{background:#efe8d8;color:#4a5750;font-weight:600}
+  table.gt td.n{text-align:left}
+  table.gt tr.total td{background:#f3eee0;font-weight:600}
 </style>
 </head>
 <body>
@@ -97,6 +109,8 @@
     </div>
   </div>
   <div class="deckbar" id="deckbar"></div>
+  <div class="gradebar" id="gradebar"></div>
+  <details class="stats" id="statsBox"><summary id="statsSum"></summary><div id="gradestats"></div></details>
 </header>
 
 <main>
@@ -145,14 +159,18 @@ const I18N = {
     grpLabel:'穴組：', grpTag:'穴組・', cardUnit:' 張', grpPos:'穴組 ', backHint:'點上方標籤回牌組',
     countPre:'已收錄 ', countSuf:' 張', pos:'第 ', size:' 張・',
     foot:'資料版本 v1.0.1，共 ', foot2:' 張卡。翻卡只作瀏覽，復習排程與答題記錄請到 ',
-    none:'沒有符合的穴名或穴組'},
+    none:'沒有符合的穴名或穴組',
+    gradeLabel:'來源等級：', gAll:'全部', statsSum:'來源分級統計（按牌組）',
+    thDeck:'牌組', thSum:'小計', gNone:'其他'},
   hans: {title:'针灸记忆卡', quiz:'抽卡・今日学习 →', ph:'搜穴名或穴组：灵骨、灵大魁、手六白',
     hint:'点卡片任一位置，或按下方「翻面」看答案。', loc:'标准定位', extra:'补充', caution:'注意',
     acu:'在 3D 站看位置', prev:'上一张', flip:'翻面', next:'下一张',
     grpLabel:'穴组：', grpTag:'穴组・', cardUnit:' 张', grpPos:'穴组 ', backHint:'点上方标签回牌组',
     countPre:'已收录 ', countSuf:' 张', pos:'第 ', size:' 张・',
     foot:'数据版本 v1.0.1，共 ', foot2:' 张卡。翻卡只作浏览，复习排程与答题记录请到 ',
-    none:'没有符合的穴名或穴组'}
+    none:'没有符合的穴名或穴组',
+    gradeLabel:'来源等级：', gAll:'全部', statsSum:'来源分级统计（按牌组）',
+    thDeck:'牌组', thSum:'小计', gNone:'其他'}
 };
 let lang = localStorage.getItem('acuLang') === 'hans' ? 'hans' : 'hant';
 const T = () => I18N[lang];
@@ -170,8 +188,49 @@ const SIMP = {灵:'靈',门:'門',肾:'腎',胆:'膽',头:'頭',会:'會',阴:'�
   双:'雙',侧:'側',节:'節',腕:'腕',顺:'順',复:'復',还:'還',归:'歸',灵:'靈',压:'壓',围:'圍'};
 const norm = s => (s || '').replace(/[灵门肾胆头会阴阳经络气针风湿热虚实补泻医学听长强龙马鸡鱼龟鸟万与为这个们时间体内边关开极脏脉妇产儿瘫痹颤战双侧节顺复还归压围]/g, ch => SIMP[ch] || ch);
 let grp = null;                                   // 目前檢視的穴組，null 表示看牌組
-const pool = () => grp ? cards.filter(c => (c.groups || []).includes(grp))
-                       : cards.filter(c => c.deck === decks[deckIdx].id);
+let grade = null;                                 // 來源等級篩選，null 表示全部
+const gradeOf = c => { const m = /【([SABCD])\s*級/.exec(c.source || ''); return m ? m[1] : 'X'; };
+const pool = () => {
+  const base = grp ? cards.filter(c => (c.groups || []).includes(grp))
+                   : cards.filter(c => c.deck === decks[deckIdx].id);
+  return grade ? base.filter(c => gradeOf(c) === grade) : base;
+};
+function drawGrade(){
+  const bar = $('gradebar'); if (!bar) return;
+  bar.innerHTML = '<span class="glabel">' + T().gradeLabel + '</span>';
+  const all = grp ? cards.filter(c => (c.groups || []).includes(grp))
+                  : cards.filter(c => c.deck === decks[deckIdx].id);
+  const mk = (val, label) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'gb' + (grade === val ? ' on' : '');
+    const n = val ? all.filter(c => gradeOf(c) === val).length : all.length;
+    b.textContent = label + ' ' + n;
+    b.onclick = () => { grade = val; idx = 0; $('card').classList.remove('flipped'); drawGrade(); render(); };
+    bar.appendChild(b);
+  };
+  mk(null, T().gAll);
+  ['S', 'A', 'B'].forEach(g => { if (all.some(c => gradeOf(c) === g)) mk(g, g + ' 級'); });
+}
+function drawStats(){
+  const box = $('gradestats'); if (!box) return;
+  $('statsSum').textContent = T().statsSum;
+  const order = ['S', 'A', 'B', 'X'];
+  const rows = decks.map(d => {
+    const cs = cards.filter(c => c.deck === d.id);
+    const cnt = {}; order.forEach(g => cnt[g] = 0);
+    cs.forEach(c => { const g = gradeOf(c); cnt[g in cnt ? g : 'X']++; });
+    return { name: d.name, cnt, n: cs.length };
+  });
+  const tot = {}; order.forEach(g => tot[g] = 0);
+  rows.forEach(r => order.forEach(g => tot[g] += r.cnt[g]));
+  let h = '<table class="gt"><tr><th>' + T().thDeck + '</th><th>S</th><th>A</th><th>B</th><th>' + T().gNone + '</th><th>' + T().thSum + '</th></tr>';
+  rows.forEach(r => {
+    h += '<tr><td class="n">' + r.name + '</td><td>' + r.cnt.S + '</td><td>' + r.cnt.A + '</td><td>' + r.cnt.B + '</td><td>' + r.cnt.X + '</td><td>' + r.n + '</td></tr>';
+  });
+  const allN = rows.reduce((a, r) => a + r.n, 0);
+  h += '<tr class="total"><td class="n">' + T().gAll + '</td><td>' + tot.S + '</td><td>' + tot.A + '</td><td>' + tot.B + '</td><td>' + tot.X + '</td><td>' + allN + '</td></tr></table>';
+  box.innerHTML = h;
+}
 
 function drawDecks(){
   $('deckbar').innerHTML = '';
@@ -180,7 +239,7 @@ function drawDecks(){
     const back = document.createElement('button');
     back.type = 'button'; back.className = 'deck on';
     back.innerHTML = '<span>' + T().grpLabel + grp + '（' + n + '）</span>';
-    back.onclick = () => { grp = null; $('q').value = ''; $('card').classList.remove('flipped'); drawDecks(); render(); };
+    back.onclick = () => { grp = null; grade = null; $('q').value = ''; $('card').classList.remove('flipped'); drawDecks(); drawGrade(); render(); };
     $('deckbar').appendChild(back);
     const hint = document.createElement('span');
     hint.style.cssText = 'font-size:12px;color:#6b7a74;align-self:center;padding:0 4px';
@@ -198,7 +257,7 @@ function drawDecks(){
       if (idx >= pool().length) idx = 0;
       localStorage.setItem('acuDeck', i);
       $('card').classList.remove('flipped');
-      drawDecks(); render();
+      grade = null; drawDecks(); drawGrade(); render();
     };
     $('deckbar').appendChild(b);
   });
@@ -240,7 +299,7 @@ function openGroup(g, at){
   if (at) idx = Math.max(0, pool().findIndex(c => c.id === at));
   qEl.value = g; hitsOff();
   $('card').classList.remove('flipped');
-  drawDecks(); render();
+  drawDecks(); drawGrade(); render();
 }
 
 function jumpCard(c){
@@ -253,7 +312,7 @@ function jumpCard(c){
   idx = Math.max(0, pool().findIndex(x => x.id === c.id));
   qEl.value = ''; hitsOff();
   $('card').classList.remove('flipped');
-  drawDecks(); render();
+  drawDecks(); drawGrade(); render();
 }
 
 function search(){
@@ -322,7 +381,8 @@ function setLang(l){
   grp = null; qEl.value = '';
   if (idx >= pool().length) idx = 0;
   hitsOff();
-  applyLang(); drawDecks(); render();
+  grade = null;
+  applyLang(); drawDecks(); drawGrade(); drawStats(); render();
 }
 
 [...document.querySelectorAll('#langsw button')].forEach(b => {
@@ -341,6 +401,8 @@ document.addEventListener('keydown', e => {
 
 applyLang();
 drawDecks();
+drawGrade();
+drawStats();
 render();
 if (location.hash === '#back') $('card').classList.add('flipped');
 </script>
