@@ -160,7 +160,7 @@ const I18N = {
     countPre:'已收錄 ', countSuf:' 張', pos:'第 ', size:' 張・',
     foot:'資料版本 v1.0.1，共 ', foot2:' 張卡。翻卡只作瀏覽，復習排程與答題記錄請到 ',
     none:'沒有符合的穴名或穴組',
-    gradeLabel:'來源等級：', gAll:'全部', statsSum:'來源分級統計（按牌組）',
+    gradeLabel:'來源等級：', gAll:'全部', statsSum:'來源分級統計（按牌組）', gUnit:' 級',
     thDeck:'牌組', thSum:'小計', gNone:'其他'},
   hans: {title:'针灸记忆卡', quiz:'抽卡・今日学习 →', ph:'搜穴名或穴组：灵骨、灵大魁、手六白',
     hint:'点卡片任一位置，或按下方「翻面」看答案。', loc:'标准定位', extra:'补充', caution:'注意',
@@ -169,7 +169,7 @@ const I18N = {
     countPre:'已收录 ', countSuf:' 张', pos:'第 ', size:' 张・',
     foot:'数据版本 v1.0.1，共 ', foot2:' 张卡。翻卡只作浏览，复习排程与答题记录请到 ',
     none:'没有符合的穴名或穴组',
-    gradeLabel:'来源等级：', gAll:'全部', statsSum:'来源分级统计（按牌组）',
+    gradeLabel:'来源等级：', gAll:'全部', statsSum:'来源分级统计（按牌组）', gUnit:' 级',
     thDeck:'牌组', thSum:'小计', gNone:'其他'}
 };
 let lang = localStorage.getItem('acuLang') === 'hans' ? 'hans' : 'hant';
@@ -209,7 +209,7 @@ function drawGrade(){
     bar.appendChild(b);
   };
   mk(null, T().gAll);
-  ['S', 'A', 'B'].forEach(g => { if (all.some(c => gradeOf(c) === g)) mk(g, g + ' 級'); });
+  ['S', 'A', 'B'].forEach(g => { if (all.some(c => gradeOf(c) === g)) mk(g, g + T().gUnit); });
 }
 function drawStats(){
   const box = $('gradestats'); if (!box) return;
