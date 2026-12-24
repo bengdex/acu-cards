@@ -71,6 +71,43 @@ function renderProgress(){
   box.appendChild(t);
 }
 
+const TYPE_NAME = {name2loc:'名稱→定位', loc2name:'定位→名稱', meridian:'歸經', wushu:'五輸角色', quickfind:'口訣'};
+function renderWrong(){
+  const box = document.getElementById('wrongbox'); if(!box) return;
+  const rows = wrongBook(db).filter(r => CARDS.some(c => c.code === r.code));
+  const deckName = {}; DECKS.forEach(d => deckName[d.id] = d.name);
+  const deckOf = {}; CARDS.forEach(c => { if(!deckOf[c.code]) deckOf[c.code] = deckName[c.deck] || ''; });
+  box.innerHTML = '';
+  if(!rows.length){
+    box.innerHTML = '<div class="sub">目前沒有錯題。答錯的穴會自動收進這裡，之後可以只練這批。</div>';
+    return;
+  }
+  box.innerHTML = `<div class="sub">累計 ${rows.length} 穴答錯過，依錯次排序；練熟可按右側 × 移出。</div>`;
+  const list = el('div','chips');
+  rows.slice(0,40).forEach(r=>{
+    const tp = r.types.map(([t,n])=>`${TYPE_NAME[t]||t}×${n}`).join('、');
+    const chip = el('span','chip due', `${NAME[r.code]||r.code}<i>錯 ${r.lapses} 次・${r.lastWrong}${tp?'・'+tp:''}</i>`);
+    const x = el('b','x','×');
+    x.title = '移出錯題本';
+    x.onclick = (e)=>{ e.stopPropagation(); clearWrong(db, r.code); saveAll(); renderWrong(); };
+    chip.appendChild(x);
+    list.appendChild(chip);
+  });
+  box.appendChild(list);
+  const row = el('div','brow');
+  const b1 = el('button','btn','只練這批錯題（前 10 穴）');
+  b1.onclick = ()=> startQuiz(rows.slice(0,10).map(r=>r.code), 'wrong');
+  const b2 = el('button','btn ghostb','匯出錯題清單 CSV');
+  b2.onclick = ()=>{
+    const head = ['穴名','穴碼','牌組','錯次','最近答錯','題型分布','目前狀態'];
+    const lines = rows.map(r=>[NAME[r.code]||r.code, r.code, deckOf[r.code]||'', r.lapses, r.lastWrong,
+      r.types.map(([t,n])=>`${TYPE_NAME[t]||t}×${n}`).join(' '), r.state].map(v=>`"${String(v).replace(/"/g,'""')}"`).join(','));
+    download('acu-wrong-'+DATE+'.csv', '\ufeff'+[head.join(',')].concat(lines).join('\n'), 'text/csv;charset=utf-8');
+  };
+  row.appendChild(b1); row.appendChild(b2);
+  box.appendChild(row);
+}
+
 function dueList(){
   const allowed = new Set(selectedCodes());
   return dueToday(db, DATE).filter(x => allowed.has(x.code));
@@ -202,14 +239,14 @@ document.addEventListener('click', e=>{
         const btn=box.querySelector('.exp button');
         btn.onclick=()=>{ body.style.display='block'; btn.style.display='none'; };
       }
-      results.push({code:q.code, correct:q.selected===q.answerIndex});
+      results.push({code:q.code, correct:q.selected===q.answerIndex, type:q.type});
     });
     submitGroup(db, results, DATE); results.forEach(r=>{ if(!r.correct){} }); saveAll();
     document.getElementById('result').textContent=`答對 ${right} / ${results.length}（答錯的題可按 AI 解析）`;
     document.getElementById('submit').style.display='none';
     document.getElementById('next').style.display='inline-block';
     document.getElementById('next').textContent = (gi+1<queue.length) ? '下一組' : '完成，回今日頁';
-    renderProgress(); renderReview();
+    renderProgress(); renderReview(); renderWrong();
   }
   if(e.target.id==='next'){
     if(gi+1<queue.length){ gi++; renderGroup(); }
@@ -255,7 +292,7 @@ function exportAnki(all){
   download('anki-acu-'+(all?'all':'sel')+'-'+DATE+'.txt', rows.join('\n'), 'text/tab-separated-values;charset=utf-8');
 }
 
-function renderAll(){ renderSettings(); renderProgress(); renderReview(); renderLearn(); }
+function renderAll(){ renderSettings(); renderProgress(); renderReview(); renderLearn(); renderWrong(); }
 renderAll();
 """
 
@@ -283,6 +320,7 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
 .chip.due{border-color:#d9a441;background:#fffaf0}
 .chip i{font-style:normal;color:#a2762a;font-size:11px;margin-left:4px}
+.chip .x{display:inline-block;margin-left:6px;color:#b8543f;cursor:pointer;font-weight:700;font-style:normal}
 .btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin-top:8px}
 .hint{font-size:13px;color:#7a8696;background:#fffdf3;border:1px dashed #e3d9b8;border-radius:9px;padding:7px 10px;margin:6px 0 10px}
 .bcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin:8px 0 10px;min-height:130px;cursor:pointer;user-select:none}
@@ -323,6 +361,11 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 
 <div class="sec" id="learn">
   <h2>⑤ 今日新卡</h2>
+</div>
+
+<div class="sec" id="wrongsec">
+  <h2>⑤-2 錯題本</h2>
+  <div id="wrongbox"></div>
 </div>
 
 <div class="sec" id="browsewrap" style="display:none">

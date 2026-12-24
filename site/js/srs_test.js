@@ -61,3 +61,13 @@ ok(S.recordQuestion(db,'A',{type:'name2loc',fp:'x1'},'2026-12-11').length>=1,'�
 ok(S.tooSimilar({type:'name2loc',fp:'x1'}, S.questionHistory(db,'A','2026-12-12')).similar===true,'同題型同干擾項→太像');
 ok(S.tooSimilar({type:'loc2name',fp:'y2'}, S.questionHistory(db,'A','2026-12-12')).similar===false,'換題型換干擾項→可出');
 ok(S.pickType(['name2loc','loc2name','meridian'], S.questionHistory(db,'A','2026-12-12'))!=='name2loc','挑題型會避開近 28 天用過的');
+
+// 錯題本
+const wb0=S.wrongBook(db);
+ok(wb0.some(x=>x.code==='G' && x.lapses>=1), '錯題本收錄答錯的穴');
+ok(Array.isArray(wb0[0].types), '錯題本記錄題型分布');
+S.submitGroup(db,[{code:'G',correct:false,type:'loc2name'}],'2026-12-10');
+ok(S.wrongBook(db).find(x=>x.code==='G').lapses===wb0.find(x=>x.code==='G').lapses+1,'再答錯一次→錯次累加');
+S.clearWrong(db,'G');
+ok(!S.wrongBook(db).some(x=>x.code==='G'), '清除後移出錯題本');
+ok(S.get(db,'G').state==='未掌握', '清錯題不改複習狀態');

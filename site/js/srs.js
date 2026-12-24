@@ -92,6 +92,9 @@ function submitGroup(db, results, date=today()){
     } else {
       c.state = STATE.NEW; c.stage = 0; c.streak = []; c.due = null;
       c.lapses = (c.lapses||0)+1; c.lastWrong = date;
+      // 錯題本：記下答錯的題型，供日後專練
+      c.wrong = c.wrong || {};
+      if(r.type) c.wrong[r.type] = (c.wrong[r.type] || 0) + 1;
     }
     touched.push({ code:r.code, state:c.state, stage:c.stage, due:c.due });
   }
@@ -99,6 +102,25 @@ function submitGroup(db, results, date=today()){
   d.answered += results.length;
   d.correct += results.filter(r=>r.correct).length;
   return { db, touched };
+}
+
+/* 錯題本：答錯過的穴（依錯次排序） */
+function wrongBook(db){
+  const out = [];
+  for(const [code,c] of Object.entries(db.cards)){
+    if(!c.lapses) continue;
+    const types = Object.entries(c.wrong||{}).sort((a,b)=>b[1]-a[1]);
+    out.push({ code, lapses:c.lapses, lastWrong:c.lastWrong||'', types,
+               state:c.state, stage:c.stage||0 });
+  }
+  out.sort((a,b)=> b.lapses-a.lapses || (a.lastWrong<b.lastWrong?1:-1));
+  return out;
+}
+
+/* 清掉指定穴的錯題紀錄（不影響複習階梯） */
+function clearWrong(db, code){
+  const c = db.cards[code]; if(!c) return db;
+  c.lapses = 0; c.wrong = {}; return db;
 }
 
 /* 今日到期複習（due 在今天或更早；已掌握優先） */
@@ -240,4 +262,4 @@ function deckProgress(db, cards, selectedDecks, deckNames){
   return { decks: list, selected: picked, overall };
 }
 
-if(typeof module !== 'undefined') module.exports = { KEY, LADDER, STATE, QUOTA_OPTIONS, GROUP_SIZE, today, addDays, diffDays, blank, load, save, setQuota, groupsFor, get, cardOf, markLearned, submitGroup, dueToday, newForToday, stats, deckStats, overall, exportJSON, importJSON, Q_WINDOW_DAYS, recordQuestion, questionHistory, tooSimilar, pickType, deckProgress };
+if(typeof module !== 'undefined') module.exports = { KEY, LADDER, STATE, QUOTA_OPTIONS, GROUP_SIZE, today, addDays, diffDays, blank, load, save, setQuota, groupsFor, get, cardOf, markLearned, submitGroup, dueToday, newForToday, stats, deckStats, overall, wrongBook, clearWrong, exportJSON, importJSON, Q_WINDOW_DAYS, recordQuestion, questionHistory, tooSimilar, pickType, deckProgress };
