@@ -249,7 +249,7 @@ function dueList(){
   return dueToday(db, DATE).filter(x => allowed.has(x.code));
 }
 function renderReview(){
-  const box=document.getElementById('review'); box.innerHTML='';
+  const box=document.getElementById('reviewbody'); box.innerHTML='';
   const list=dueList();
   const overdue = list.filter(x=>x.overdue>0).length;
   box.innerHTML = list.length
@@ -271,7 +271,7 @@ function renderReview(){
 function renderLearn(){
   const codes = selectedCodes().filter(c => get(db,c).state===STATE.NEW && !((db.daily[DATE]&&db.daily[DATE].new)||[]).includes(c));
   const take = codes.slice(0, db.settings.quota);
-  const box=document.getElementById('learn'); box.innerHTML='';
+  const box=document.getElementById('learnbody'); box.innerHTML='';
   if(!db.settings.decks.length){ box.innerHTML='<div class="sub">還沒勾牌組。先在上面勾至少一個，才會出今日新卡。</div>'; return; }
   if(!take.length){ box.innerHTML='<div class="sub">所選牌組的未掌握卡都學過了，或今天已排完。換牌組或加張數再試。</div>'; return; }
   box.innerHTML=`<div class="sub">今天要學 ${take.length} 張（配額 ${db.settings.quota}）</div>`;
@@ -513,10 +513,12 @@ table.dt tr.ok td{color:#3f7a4f}table.dt tr.bad td{color:#b8543f}
 </div>
 <div class="sec" id="review">
   <h2>④ 今日到期複習</h2>
+  <div id="reviewbody"></div>
 </div>
 
 <div class="sec" id="learn">
   <h2>⑤ 今日新卡</h2>
+  <div id="learnbody"></div>
 </div>
 
 
@@ -629,7 +631,7 @@ if (__LANG === 'hans') document.documentElement.lang = 'zh-Hans';
 ''')
 live_html = live_html.replace('__BOOT__', '''
 if(CARDS.length){ start(); } else {
-  document.getElementById('learn').innerHTML = '<div class="sub">資料未載入（請確認 data/cards-data.js 存在且先於本頁載入）</div>';
+  document.getElementById('learnbody').innerHTML = '<div class="sub">資料未載入（請確認 data/cards-data.js 存在且先於本頁載入）</div>';
 }
 ''')
 (site/'quiz.html').write_text(live_html, encoding='utf-8')
