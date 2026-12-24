@@ -191,6 +191,59 @@ function submitMock(){
   renderProgress(); renderReview(); renderWrong();
 }
 
+/* ── 逐穴明細：狀態／階梯／下次到期／錯次 ── */
+let detailSort = 'due';
+function renderDetail(){
+  const box = document.getElementById('detailbox'); if(!box) return;
+  const codes = selectedCodes();
+  const rows = codes.map(code=>{
+    const c = get(db, code);
+    return { code, name:NAME[code]||code, state:c.state, stage:c.stage||0,
+             due:c.due||'', lapses:c.lapses||0 };
+  });
+  if(detailSort==='due'){
+    rows.sort((a,b)=> (a.due||'9999').localeCompare(b.due||'9999') || b.lapses-a.lapses);
+  } else if(detailSort==='wrong'){
+    rows.sort((a,b)=> b.lapses-a.lapses || (a.due||'9999').localeCompare(b.due||'9999'));
+  } else {
+    rows.sort((a,b)=> a.name.localeCompare(b.name,'zh-Hant'));
+  }
+  const cnt = {未掌握:0, 待確認:0, 已掌握:0};
+  rows.forEach(r=>cnt[r.state]=(cnt[r.state]||0)+1);
+  box.innerHTML = `<div class="sub">所選牌組 ${rows.length} 穴：未掌握 ${cnt['未掌握']}／待確認 ${cnt['待確認']}／已掌握 ${cnt['已掌握']}</div>`;
+
+  const bar2 = el('div','brow');
+  [['due','按到期日'],['wrong','按錯次'],['name','按穴名']].forEach(([k,label])=>{
+    const b = el('button','pill'+(detailSort===k?' on':''), label);
+    b.onclick = ()=>{ detailSort=k; renderDetail(); };
+    bar2.appendChild(b);
+  });
+  const ex = el('button','btn ghostb','匯出明細 CSV');
+  ex.onclick = ()=>{
+    const head = ['穴名','穴碼','狀態','階梯','下次到期','錯次'];
+    const lines = rows.map(r=>[r.name,r.code,r.state,r.stage||'-',r.due||'-',r.lapses].map(v=>`"${String(v).replace(/"/g,'""')}"`).join(','));
+    download('acu-detail-'+DATE+'.csv','\ufeff'+[head.join(',')].concat(lines).join('\n'),'text/csv;charset=utf-8');
+  };
+  bar2.appendChild(ex);
+  box.appendChild(bar2);
+
+  const det = document.createElement('details');
+  const sum = document.createElement('summary');
+  sum.textContent = '展開逐穴表（' + rows.length + ' 穴）';
+  det.appendChild(sum);
+  const tb = el('table','dt');
+  tb.innerHTML = '<thead><tr><th>穴名</th><th>狀態</th><th>階梯</th><th>下次到期</th><th>錯次</th></tr></thead>';
+  const body = document.createElement('tbody');
+  rows.forEach(r=>{
+    const tr = document.createElement('tr');
+    const cls = r.state==='已掌握' ? 'ok' : (r.lapses>0 ? 'bad' : '');
+    if(cls) tr.className = cls;
+    tr.innerHTML = `<td>${r.name}</td><td>${r.state}</td><td>${r.stage?('第'+(r.stage+1)+'階'):'-'}</td><td>${r.due||'-'}</td><td>${r.lapses||'-'}</td>`;
+    body.appendChild(tr);
+  });
+  tb.appendChild(body); det.appendChild(tb); box.appendChild(det);
+}
+
 function dueList(){
   const allowed = new Set(selectedCodes());
   return dueToday(db, DATE).filter(x => allowed.has(x.code));
@@ -386,7 +439,7 @@ function renderMockBar(){
     box.appendChild(b);
   });
 }
-function renderAll(){ renderSettings(); renderProgress(); renderReview(); renderLearn(); renderTypes(); renderWrong(); renderMockBar(); }
+function renderAll(){ renderSettings(); renderProgress(); renderDetail(); renderReview(); renderLearn(); renderTypes(); renderWrong(); renderMockBar(); }
 renderAll();
 """
 
@@ -415,7 +468,11 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 .chip.due{border-color:#d9a441;background:#fffaf0}
 .chip i{font-style:normal;color:#a2762a;font-size:11px;margin-left:4px}
 .chip .x{display:inline-block;margin-left:6px;color:#b8543f;cursor:pointer;font-weight:700;font-style:normal}
-
+details summary{cursor:pointer;color:var(--sub);font-size:13px;margin:8px 0}
+table.dt{width:100%;border-collapse:collapse;font-size:13px}
+table.dt th,table.dt td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left}
+table.dt th{background:#fbf6e9;font-weight:600}
+table.dt tr.ok td{color:#3f7a4f}table.dt tr.bad td{color:#b8543f}
 .btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin-top:8px}
 .hint{font-size:13px;color:#7a8696;background:#fffdf3;border:1px dashed #e3d9b8;border-radius:9px;padding:7px 10px;margin:6px 0 10px}
 .bcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin:8px 0 10px;min-height:130px;cursor:pointer;user-select:none}
@@ -472,6 +529,11 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
   <div id="mocklist"></div>
   <button class="btn" id="mocksubmit" style="display:none">交卷計分</button>
   <div class="sub" id="mockresult"></div>
+</div>
+
+<div class="sec" id="detailsec">
+  <h2>③-2 逐穴明細</h2>
+  <div id="detailbox"></div>
 </div>
 
 <div class="sec" id="wrongsec">
