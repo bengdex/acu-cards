@@ -108,6 +108,89 @@ function renderWrong(){
   box.appendChild(row);
 }
 
+/* ── 題型專練 ── */
+const TYPE_ORDER = ['name2loc','loc2name','meridian','wushu','quickfind'];
+function renderTypes(){
+  const box = document.getElementById('typebar'); if(!box) return;
+  if(!db.settings.quizTypes) db.settings.quizTypes = [];
+  box.innerHTML = '';
+  const mk = (label, val)=>{
+    const on = val ? db.settings.quizTypes.length===1 && db.settings.quizTypes[0]===val : db.settings.quizTypes.length===0;
+    const b = el('button','pill'+(on?' on':''), label);
+    b.onclick = ()=>{ db.settings.quizTypes = val ? [val] : []; saveAll(); renderTypes(); };
+    box.appendChild(b);
+  };
+  mk('不限（五型混出）', null);
+  TYPE_ORDER.forEach(t=>mk(TYPE_NAME[t], t));
+}
+
+/* ── 模擬考 ── */
+let mock = null, mockTimerId = null;
+function fmtDur(sec){ const m=Math.floor(sec/60), s2=sec%60; return (m<10?'0':'')+m+':'+(s2<10?'0':'')+s2; }
+
+function startMock(ncodes){
+  const codes = shuffle(selectedCodes()).slice(0, ncodes);
+  if(codes.length < 5){ alert('所選牌組的穴太少，先多勾幾個牌組'); return; }
+  const allowedCards = CARDS.filter(c => db.settings.decks.indexOf(c.deck) >= 0);
+  const groups=[]; for(let i=0;i<codes.length;i+=5) groups.push(codes.slice(i,i+5));
+  const qs=[];
+  groups.forEach(g=>{ buildGroup(allowedCards, g, db, DATE, g.length, Math.random, db.settings.quizTypes).forEach(q=>qs.push(q)); });
+  if(!qs.length){ alert('這些穴目前出不了題（可能缺定位句）。換牌組或取消題型限制。'); return; }
+  mock = { qs, started: Date.now(), submitted:false };
+  document.getElementById('learnwrap').style.display='none';
+  document.getElementById('mockbar').style.display='none';
+  document.getElementById('mocktimer').style.display='block';
+  document.getElementById('mocksubmit').style.display='inline-block';
+  document.getElementById('mockresult').textContent='';
+  const list=document.getElementById('mocklist'); list.innerHTML='';
+  qs.forEach((q,i)=>{
+    const box=el('div','q');
+    box.innerHTML=`<div class="qhead">第 ${i+1} 題・${TYPE_NAME[q.type]||q.type}</div><div class="stem">${q.stem}</div><div class="opts"></div><div class="exp"><div class="body"></div></div>`;
+    const opts=box.querySelector('.opts');
+    q.options.forEach((o,j)=>{
+      const o2=el('div','opt',`<span class="k">${'ABCD'[j]}</span><span>${o}</span>`);
+      o2.onclick=()=>{ if(mock.submitted) return; [...opts.children].forEach(x=>x.classList.remove('sel')); o2.classList.add('sel'); q.selected=j; };
+      opts.appendChild(o2);
+    });
+    box._q=q; list.appendChild(box);
+  });
+  clearInterval(mockTimerId);
+  mockTimerId = setInterval(()=>{
+    if(!mock) return;
+    document.getElementById('mocktimer').textContent = '已用時間 '+fmtDur(Math.floor((Date.now()-mock.started)/1000));
+  }, 1000);
+  document.getElementById('mocktimer').textContent = '已用時間 00:00';
+  location.hash='mocksec';
+}
+
+function submitMock(){
+  if(!mock || mock.submitted) return;
+  mock.submitted = true;
+  const secs = Math.floor((Date.now()-mock.started)/1000);
+  clearInterval(mockTimerId);
+  let right=0; const results=[]; const wrongs=[];
+  document.querySelectorAll('#mocklist .q').forEach(box=>{
+    const q=box._q;
+    [...box.querySelectorAll('.opt')].forEach((o2,j)=>{ o2.classList.remove('sel'); if(j===q.answerIndex) o2.classList.add('right'); if(q.selected===j&&j!==q.answerIndex) o2.classList.add('wrong'); });
+    if(q.selected===q.answerIndex) right++;
+    else {
+      wrongs.push(NAME[q.code]||q.code);
+      const body=box.querySelector('.exp .body');
+      body.textContent='你選了 '+(q.selected==null?'（未作答）':'ABCD'[q.selected]+'。')+'\n\n'+q.explain;
+      box.querySelector('.exp').style.display='block';
+    }
+    results.push({code:q.code, correct:q.selected===q.answerIndex, type:q.type});
+  });
+  submitGroup(db, results, DATE); saveAll();
+  const n=results.length, pct=Math.round(right/n*100);
+  document.getElementById('mockresult').innerHTML =
+    `得分 <b>${right} / ${n}</b>（${pct}%）・用時 ${fmtDur(secs)}・平均 ${Math.round(secs/n)} 秒/題` +
+    (wrongs.length? `<br>錯題 ${wrongs.length} 穴：${wrongs.slice(0,12).join('、')}${wrongs.length>12?' 等':''}` : '<br>全對。');
+  document.getElementById('mocksubmit').style.display='none';
+  document.getElementById('mockbar').style.display='';
+  renderProgress(); renderReview(); renderWrong();
+}
+
 function dueList(){
   const allowed = new Set(selectedCodes());
   return dueToday(db, DATE).filter(x => allowed.has(x.code));
@@ -182,6 +265,8 @@ function goBrowse(step){ browse.i = (browse.i + step + browse.cards.length) % br
 document.addEventListener('change', e=>{ if(e.target.id==='impprog' && e.target.files[0]) importProgress(e.target.files[0]); });
 
 document.addEventListener('click', e=>{
+  if(e.target.id==='mocksubmit') submitMock();
+  if(e.target.id==='mockback'){ mock=null; clearInterval(mockTimerId); document.getElementById('mocksec').scrollIntoView(); }
   if(e.target.id==='expprog') exportProgress();
   if(e.target.id==='exanki') exportAnki();
   if(e.target.id==='exankiAll') exportAnki(true);
@@ -197,7 +282,7 @@ function startQuiz(codes, mode='learn'){ quizMode=mode;
   const groups=[]; for(let i=0;i<codes.length;i+=5) groups.push(codes.slice(i,i+5));
   // 出題與干擾項也只用勾選牌組內的卡，避免選項冒出別牌組的穴
   const allowedCards = CARDS.filter(c => db.settings.decks.indexOf(c.deck) >= 0);
-  queue = groups.map(g=>buildGroup(allowedCards, g, db, DATE, Math.min(5,g.length)));
+  queue = groups.map(g=>buildGroup(allowedCards, g, db, DATE, Math.min(5,g.length), Math.random, db.settings.quizTypes));
   gi=0; answered={};
   document.getElementById('quizwrap').style.display='block';
   document.getElementById('browsewrap').style.display='none';
@@ -292,7 +377,16 @@ function exportAnki(all){
   download('anki-acu-'+(all?'all':'sel')+'-'+DATE+'.txt', rows.join('\n'), 'text/tab-separated-values;charset=utf-8');
 }
 
-function renderAll(){ renderSettings(); renderProgress(); renderReview(); renderLearn(); renderWrong(); }
+function renderMockBar(){
+  const box=document.getElementById('mockbar'); if(!box) return;
+  box.innerHTML='';
+  [20,30,50].forEach(n=>{
+    const b=el('button','pill',`考 ${n} 題`);
+    b.onclick=()=>startMock(n);
+    box.appendChild(b);
+  });
+}
+function renderAll(){ renderSettings(); renderProgress(); renderReview(); renderLearn(); renderTypes(); renderWrong(); renderMockBar(); }
 renderAll();
 """
 
@@ -321,6 +415,7 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 .chip.due{border-color:#d9a441;background:#fffaf0}
 .chip i{font-style:normal;color:#a2762a;font-size:11px;margin-left:4px}
 .chip .x{display:inline-block;margin-left:6px;color:#b8543f;cursor:pointer;font-weight:700;font-style:normal}
+
 .btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer;margin-top:8px}
 .hint{font-size:13px;color:#7a8696;background:#fffdf3;border:1px dashed #e3d9b8;border-radius:9px;padding:7px 10px;margin:6px 0 10px}
 .bcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin:8px 0 10px;min-height:130px;cursor:pointer;user-select:none}
@@ -361,6 +456,22 @@ h1{font-size:19px;margin:0 0 2px}.sec{margin:18px 0}
 
 <div class="sec" id="learn">
   <h2>⑤ 今日新卡</h2>
+</div>
+
+<div class="sec" id="typesec">
+  <h2>⑤-1 題型專練</h2>
+  <div id="typebar"></div>
+  <div class="sub" style="margin-top:6px">只考某一種題型（例：只練「名稱→定位」）。設為「不限」則五型混出。</div>
+</div>
+
+<div class="sec" id="mocksec">
+  <h2>⑦-1 模擬考（計時・一次交卷）</h2>
+  <div id="mockbar"></div>
+  <div class="sub" id="mockinfo">從所選牌組隨機抽題，中途不給答案；交卷後才計分與解析。錯題會自動進錯題本。</div>
+  <div id="mocktimer" class="sub" style="display:none"></div>
+  <div id="mocklist"></div>
+  <button class="btn" id="mocksubmit" style="display:none">交卷計分</button>
+  <div class="sub" id="mockresult"></div>
 </div>
 
 <div class="sec" id="wrongsec">

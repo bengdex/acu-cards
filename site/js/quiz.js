@@ -97,7 +97,7 @@ function explainFor(card,type,answerText,cards){
   return lines.join('\n');
 }
 
-function buildGroup(cards,codes,db,date,n,rnd=Math.random){
+function buildGroup(cards,codes,db,date,n,rnd=Math.random,allowedTypes=null){
   const byCode=new Map();
   for(const c of cards){ if(!byCode.has(c.code)) byCode.set(c.code,[]); byCode.get(c.code).push(c); }
   const targets=codes.map(c=>byCode.get(c)).filter(Boolean);
@@ -106,7 +106,8 @@ function buildGroup(cards,codes,db,date,n,rnd=Math.random){
   for(let i=0;i<targets.length*8 && out.length<n;i++){
     const card=targets[i%targets.length][0];
     const hist=(db&&SRS)?SRS.questionHistory(db,card.code,date):[];
-    const avail=typesFor(card,cards);
+    const availAll=typesFor(card,cards);
+    const avail=(allowedTypes&&allowedTypes.length)?availAll.filter(t=>allowedTypes.indexOf(t)>=0):availAll;
     if(!avail.length) continue;
     let type=SRS?SRS.pickType(avail,hist,rnd):avail[Math.floor(rnd()*avail.length)];
     let q=makeQuestion(card,type,cards,rnd), tries=0;
