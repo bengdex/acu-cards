@@ -507,6 +507,10 @@ table.dt tr.ok td{color:#3f7a4f}table.dt tr.bad td{color:#b8543f}
   <h2>③ 進度</h2><div id="progress"></div>
 </div>
 
+<div class="sec" id="detailsec">
+  <h2>③-2 逐穴明細</h2>
+  <div id="detailbox"></div>
+</div>
 <div class="sec" id="review">
   <h2>④ 今日到期複習</h2>
 </div>
@@ -515,31 +519,19 @@ table.dt tr.ok td{color:#3f7a4f}table.dt tr.bad td{color:#b8543f}
   <h2>⑤ 今日新卡</h2>
 </div>
 
+
+
+
 <div class="sec" id="typesec">
   <h2>⑤-1 題型專練</h2>
   <div id="typebar"></div>
   <div class="sub" style="margin-top:6px">只考某一種題型（例：只練「名稱→定位」）。設為「不限」則五型混出。</div>
 </div>
-
-<div class="sec" id="mocksec">
-  <h2>⑦-1 模擬考（計時・一次交卷）</h2>
-  <div id="mockbar"></div>
-  <div class="sub" id="mockinfo">從所選牌組隨機抽題，中途不給答案；交卷後才計分與解析。錯題會自動進錯題本。</div>
-  <div id="mocktimer" class="sub" style="display:none"></div>
-  <div id="mocklist"></div>
-  <button class="btn" id="mocksubmit" style="display:none">交卷計分</button>
-  <div class="sub" id="mockresult"></div>
-</div>
-
-<div class="sec" id="detailsec">
-  <h2>③-2 逐穴明細</h2>
-  <div id="detailbox"></div>
-</div>
-
 <div class="sec" id="wrongsec">
   <h2>⑤-2 錯題本</h2>
   <div id="wrongbox"></div>
 </div>
+
 
 <div class="sec" id="browsewrap" style="display:none">
   <h2>⑥ 記卡（正面↔背面，循環）</h2>
@@ -553,7 +545,15 @@ table.dt tr.ok td{color:#3f7a4f}table.dt tr.bad td{color:#b8543f}
     <button class="btn" id="blearn">已學習，開始出題</button>
   </div>
 </div>
-
+<div class="sec" id="mocksec">
+  <h2>⑦-1 模擬考（計時・一次交卷）</h2>
+  <div id="mockbar"></div>
+  <div class="sub" id="mockinfo">從所選牌組隨機抽題，中途不給答案；交卷後才計分與解析。錯題會自動進錯題本。</div>
+  <div id="mocktimer" class="sub" style="display:none"></div>
+  <div id="mocklist"></div>
+  <button class="btn" id="mocksubmit" style="display:none">交卷計分</button>
+  <div class="sub" id="mockresult"></div>
+</div>
 <div class="sec">
   <h2>⑧ 備份與匯出</h2>
   <div class="brow">
