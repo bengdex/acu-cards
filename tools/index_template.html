@@ -48,6 +48,10 @@
   .sect p{margin:0;font-size:16px;line-height:1.85}
   .sect p.small{font-size:14px;line-height:1.8;color:#4a5750}
   .caution{background:#fbf0e6;border-left:3px solid #d98b52;padding:9px 11px;border-radius:6px}
+.sect.alt{background:#eef4fb;border-left:3px solid #6f93bd;padding:9px 11px;border-radius:6px}
+.sect.alt p{color:#2f4d6e}
+.duebadge{display:inline-block;margin-left:8px;background:#fdeee4;color:#a8501f;border:1px solid #e7b48e;border-radius:999px;padding:3px 10px;font-size:13px}
+.duebadge b{font-weight:700}
   .caution p{color:#8a4a1e;font-size:14px}
   .acu{
     display:inline-block;margin-top:4px;text-decoration:none;background:var(--jade);color:#fff;
@@ -97,6 +101,7 @@
     <h1>針灸記憶卡</h1>
     <span id="count">—</span>
     <a class="quizentry" href="site/quiz.html">抽卡・今日學習 →</a>
+    <span class="duebadge" id="duebadge" style="display:none"></span>
   </div>
   <div class="searchrow">
     <div class="langsw" id="langsw">
@@ -131,6 +136,12 @@
           <h3>補充</h3>
           <p class="small" id="extra"></p>
         </div>
+        <div class="sect alt" id="altsect" style="display:none">
+          <h3 id="alttitle">另一來源</h3>
+          <p class="small" id="altsrc"></p>
+          <p id="altloc"></p>
+          <p class="small" id="altnote">兩說並存，未作取捨。</p>
+        </div>
         <div class="sect caution">
           <h3>注意</h3>
           <p id="caution"></p>
@@ -156,6 +167,9 @@ const I18N = {
   hant: {title:'針灸記憶卡', quiz:'抽卡・今日學習 →', ph:'搜穴名或穴組：靈骨、靈大魁、手六白',
     hint:'點卡片任一位置，或按下方「翻面」看答案。', loc:'標準定位', extra:'補充', caution:'注意',
     acu:'在 3D 站看位置', prev:'上一張', flip:'翻面', next:'下一張',
+    altTitle:'另一來源（並列）', altNote:'兩說並存，未作取捨。',
+    duePre:'今日待複習 ', dueUnit:' 穴', dueNone:'今日無到期複習',
+    mockPre:'最近一次模擬考 ', mockUnit:'%',
     grpLabel:'穴組：', grpTag:'穴組・', cardUnit:' 張', grpPos:'穴組 ', backHint:'點上方標籤回牌組',
     countPre:'已收錄 ', countSuf:' 張', pos:'第 ', size:' 張・',
     foot:'資料版本 v1.0.1，共 ', foot2:' 張卡。翻卡只作瀏覽，復習排程與答題記錄請到 ',
@@ -165,6 +179,9 @@ const I18N = {
   hans: {title:'针灸记忆卡', quiz:'抽卡・今日学习 →', ph:'搜穴名或穴组：灵骨、灵大魁、手六白',
     hint:'点卡片任一位置，或按下方「翻面」看答案。', loc:'标准定位', extra:'补充', caution:'注意',
     acu:'在 3D 站看位置', prev:'上一张', flip:'翻面', next:'下一张',
+    altTitle:'另一来源（并列）', altNote:'两说并存，未作取舍。',
+    duePre:'今日待复习 ', dueUnit:' 穴', dueNone:'今日无到期复习',
+    mockPre:'最近一次模拟考 ', mockUnit:'%',
     grpLabel:'穴组：', grpTag:'穴组・', cardUnit:' 张', grpPos:'穴组 ', backHint:'点上方标签回牌组',
     countPre:'已收录 ', countSuf:' 张', pos:'第 ', size:' 张・',
     foot:'数据版本 v1.0.1，共 ', foot2:' 张卡。翻卡只作浏览，复习排程与答题记录请到 ',
@@ -263,6 +280,35 @@ function drawDecks(){
   });
 }
 
+/* 從抽卡頁的存檔（localStorage）算今日到期數與最近模考成績 */
+function readSrs(){
+  try{
+    const raw = localStorage.getItem('acu.srs.v1');
+    if(!raw) return null;
+    const d = JSON.parse(raw); if(!d || d.v!==1) return null;
+    const today = (()=>{ const x=new Date(), p=n=>String(n).padStart(2,'0');
+      return x.getFullYear()+'-'+p(x.getMonth()+1)+'-'+p(x.getDate()); })();
+    let due = 0;
+    for(const c of Object.values(d.cards||{})){
+      if(c && c.due && c.due <= today) due++;
+    }
+    const mock = (d.mock||[]).slice(-1)[0] || null;
+    return { due, mock };
+  }catch(e){ return null; }
+}
+
+function renderBadge(){
+  const el = $('duebadge'); if(!el) return;
+  const st = readSrs();
+  if(!st){ el.style.display='none'; return; }
+  const parts = [];
+  if(st.due) parts.push(T().duePre + '<b>' + st.due + '</b>' + T().dueUnit);
+  else parts.push(T().dueNone);
+  if(st.mock) parts.push(T().mockPre + '<b>' + Math.round(st.mock.right/st.mock.n*100) + '</b>' + T().mockUnit);
+  el.innerHTML = parts.join('｜');
+  el.style.display = 'inline-block';
+}
+
 function render(){
   const list = pool();
   if (idx >= list.length) idx = 0;
@@ -273,6 +319,14 @@ function render(){
   $('back').textContent = c.back;
   $('extra').textContent = c.extra || '—';
   $('caution').textContent = c.caution || '—';
+  const as = $('altsect');
+  if (c.alt && c.alt.loc){
+    as.style.display = '';
+    $('alttitle').textContent = T().altTitle;
+    $('altsrc').textContent = c.alt.src || '';
+    $('altloc').textContent = c.alt.loc;
+    $('altnote').textContent = T().altNote;
+  } else { as.style.display = 'none'; }
   const a = $('acu');
   a.href = c.link;
   a.innerHTML = '<span>' + (c.linkLabel || T().acu) + '</span>';
@@ -280,6 +334,7 @@ function render(){
   $('count').textContent = T().countPre + cards.length + T().countSuf;
   $('total').textContent = cards.length;
   localStorage.setItem('acuIdx_' + deckIdx, idx);
+  renderBadge();
 }
 
 function flip(){ $('card').classList.toggle('flipped'); }
@@ -347,6 +402,16 @@ function search(){
   });
 }
 qEl.addEventListener('input', search);
+/* ?q=穴名：直接帶入並跳轉（供針方本地版與外部連結用） */
+(function(){
+  try{
+    const q0 = new URLSearchParams(location.search).get('q');
+    if(!q0) return;
+    qEl.value = q0;
+    const fn = (typeof search === 'function') ? search : null;
+    if(fn) fn(); else qEl.dispatchEvent(new Event('input'));
+  }catch(e){}
+})();
 qEl.addEventListener('focus', () => { if (qEl.value.trim()) search(); });
 document.addEventListener('click', e => { if (!e.target.closest('.searchbar')) hitsOff(); });
 

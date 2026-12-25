@@ -169,6 +169,8 @@ def main():
                 'groups': c.get('groups', []),
                 'alias': c.get('alias', []),
             })
+            if c.get('alt_loc'):
+                cards[-1]['alt'] = {'src': c.get('alt_src', ''), 'loc': c['alt_loc']}
     for path, deck_id, deck_name in EXTRA_SOURCES:
         raw = json.load(open(path, encoding='utf-8'))
         section = raw[0]['section']

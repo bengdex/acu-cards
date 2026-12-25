@@ -126,10 +126,33 @@ function renderTypes(){
 
 /* ── 模擬考 ── */
 let mock = null, mockTimerId = null;
+/* 最近成績 */
+function renderMockHistory(){
+  const box=document.getElementById('mockhist'); if(!box) return;
+  const list=(db.mock||[]).slice(-6).reverse();
+  if(!list.length){ box.innerHTML='<div class="sub">還沒有模擬考紀錄。考一次就會存在這裡。</div>'; return; }
+  const rows=list.map(m=>`<tr><td>${m.date}</td><td>${m.right}/${m.n}</td><td>${Math.round(m.right/m.n*100)}%</td><td>${fmtDur(m.secs)}</td></tr>`).join('');
+  box.innerHTML=`<table class="dt"><thead><tr><th>日期</th><th>得分</th><th>正確率</th><th>用時</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+/* 考前 20 穴：錯次多、逾期久者優先，只在所選牌組內挑 */
+function examTop(codes, n){
+  const todayStr = DATE;
+  const scored = codes.map(code=>{
+    const c = get(db, code);
+    const overdue = c.due ? diffDays(c.due, todayStr) : 0;
+    let score = (c.lapses||0)*3 + Math.max(0, overdue) + (c.state===STATE.NEW ? 1 : 0);
+    if(c.state===STATE.MASTERED && !overdue) score -= 2;
+    return { code, score };
+  });
+  scored.sort((a,b)=> b.score-a.score);
+  return scored.slice(0, n).map(x=>x.code);
+}
+
 function fmtDur(sec){ const m=Math.floor(sec/60), s2=sec%60; return (m<10?'0':'')+m+':'+(s2<10?'0':'')+s2; }
 
-function startMock(ncodes){
-  const codes = shuffle(selectedCodes()).slice(0, ncodes);
+function startMock(ncodes, givenCodes){
+  const codes = givenCodes ? givenCodes.slice(0, ncodes) : shuffle(selectedCodes()).slice(0, ncodes);
   if(codes.length < 5){ alert('所選牌組的穴太少，先多勾幾個牌組'); return; }
   const allowedCards = CARDS.filter(c => db.settings.decks.indexOf(c.deck) >= 0);
   const groups=[]; for(let i=0;i<codes.length;i+=5) groups.push(codes.slice(i,i+5));
@@ -181,14 +204,18 @@ function submitMock(){
     }
     results.push({code:q.code, correct:q.selected===q.answerIndex, type:q.type});
   });
-  submitGroup(db, results, DATE); saveAll();
+  submitGroup(db, results, DATE);
+  db.mock = db.mock || [];
+  db.mock.push({ date:DATE, n:results.length, right, secs });
+  if(db.mock.length>30) db.mock = db.mock.slice(-30);
+  saveAll();
   const n=results.length, pct=Math.round(right/n*100);
   document.getElementById('mockresult').innerHTML =
     `得分 <b>${right} / ${n}</b>（${pct}%）・用時 ${fmtDur(secs)}・平均 ${Math.round(secs/n)} 秒/題` +
     (wrongs.length? `<br>錯題 ${wrongs.length} 穴：${wrongs.slice(0,12).join('、')}${wrongs.length>12?' 等':''}` : '<br>全對。');
   document.getElementById('mocksubmit').style.display='none';
   document.getElementById('mockbar').style.display='';
-  renderProgress(); renderReview(); renderWrong();
+  renderProgress(); renderReview(); renderWrong(); renderMockHistory();
 }
 
 /* ── 逐穴明細：狀態／階梯／下次到期／錯次 ── */
@@ -304,8 +331,12 @@ function renderBrowse(){
   card.innerHTML = browse.flipped
     ? `<div class="fl">背面</div><div class="btext">${c.back||''}</div>`
     : `<div class="fl">正面</div><div class="btext big">${c.front||c.name}</div>`;
-  if(c.extra || c.caution){
-    const extra = browse.flipped ? `<div class="bextra">${[c.extra,c.caution?'⚠ '+c.caution:''].filter(Boolean).join('<br>')}</div>` : '';
+  if(c.extra || c.caution || (browse.flipped && c.alt)){
+    const rows=[];
+    if(c.extra) rows.push(c.extra);
+    if(c.caution) rows.push('⚠ '+c.caution);
+    if(browse.flipped && c.alt && c.alt.loc) rows.push('〈另一來源〉'+c.alt.src+'作「'+c.alt.loc+'」；兩說並存，未作取捨。');
+    const extra = browse.flipped ? `<div class="bextra">${rows.join('<br>')}</div>` : '';
     card.innerHTML += extra;
   }
   const link = document.getElementById('blink');
@@ -319,6 +350,7 @@ document.addEventListener('change', e=>{ if(e.target.id==='impprog' && e.target.
 
 document.addEventListener('click', e=>{
   if(e.target.id==='mocksubmit') submitMock();
+  if(e.target.id==='examtop'){ const codes=examTop(selectedCodes(), 20); if(!codes.length){ alert('所選牌組沒有穴可挑'); } else startMock(codes.length, codes); }
   if(e.target.id==='mockback'){ mock=null; clearInterval(mockTimerId); document.getElementById('mocksec').scrollIntoView(); }
   if(e.target.id==='expprog') exportProgress();
   if(e.target.id==='exanki') exportAnki();
@@ -439,7 +471,7 @@ function renderMockBar(){
     box.appendChild(b);
   });
 }
-function renderAll(){ renderSettings(); renderProgress(); renderDetail(); renderReview(); renderLearn(); renderTypes(); renderWrong(); renderMockBar(); }
+function renderAll(){ renderSettings(); renderProgress(); renderDetail(); renderReview(); renderLearn(); renderTypes(); renderWrong(); renderMockBar(); renderMockHistory(); }
 renderAll();
 """
 
@@ -555,6 +587,10 @@ table.dt tr.ok td{color:#3f7a4f}table.dt tr.bad td{color:#b8543f}
   <div id="mocklist"></div>
   <button class="btn" id="mocksubmit" style="display:none">交卷計分</button>
   <div class="sub" id="mockresult"></div>
+  <div class="brow" style="margin-top:10px">
+    <button class="btn ghostb" id="examtop">考前衝刺（挑 20 穴）</button>
+  </div>
+  <div id="mockhist"></div>
 </div>
 <div class="sec">
   <h2>⑧ 備份與匯出</h2>
