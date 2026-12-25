@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index,follow">
+<title>針灸學教材方 42 條・查詢</title>
+<style>
+  :root{--ink:#1d2a26;--muted:#6b7a74;--paper:#f6f3ea;--card:#fffef8;--line:#d9d2c0;--jade:#2f7a5f}
+  *{box-sizing:border-box}
+  body{margin:0;padding:16px;background:var(--paper);color:var(--ink);
+    font-family:"Noto Serif TC","Songti TC","PingFang TC","Microsoft JhengHei",serif;min-height:100vh}
+  h1{font-size:19px;margin:0 0 4px;letter-spacing:.06em}
+  .note{font-size:12px;color:var(--muted);line-height:1.7;margin:0 0 12px}
+  input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;
+    font-family:inherit;font-size:16px;background:#fffdf5;color:var(--ink)}
+  .hint{font-size:12px;color:var(--muted);margin:8px 2px 0}
+  .res{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+  .card{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:14px 15px}
+  .nm{font-size:17px;font-weight:600;margin:0 0 6px}
+  .fm{font-size:15px;line-height:1.85;margin:0}
+  .ex{font-size:13px;line-height:1.8;color:#4a5a52;margin:8px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+  .chip{font-size:12px;padding:3px 9px;border-radius:999px;background:#e2efe6;color:#286349;text-decoration:none}
+  a.chip:hover{background:#cfe6da}
+  .chip.miss{background:#f0ece2;color:#8a7f6a;border:1px dashed #c9bfa9}
+  .legend{font-size:12px;color:var(--muted);margin:6px 2px 0}
+  .legend i{font-style:normal;padding:1px 6px;border-radius:999px;background:#e2efe6;color:#286349}
+  .legend em{font-style:normal;padding:1px 6px;border-radius:999px;background:#f0ece2;color:#8a7f6a;border:1px dashed #c9bfa9}
+  .empty{font-size:15px;color:var(--muted);padding:18px 4px}
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+  .tabs button{font-family:inherit;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer;
+    border:1px solid var(--line);background:#fffdf5;color:var(--ink)}
+  .tabs button.on{background:var(--jade);border-color:var(--jade);color:#fff}
+  .tabs button small{font-size:11px;opacity:.7;margin-left:3px}
+  .cnt{font-size:12px;color:var(--muted);margin:6px 2px 0}
+  .other{font-size:13px;color:var(--muted);line-height:2;margin:6px 2px 0}
+  .other a{color:var(--jade);margin-right:8px;text-decoration:none;border-bottom:1px dotted var(--jade)}
+  .tag{font-size:11px;font-weight:400;padding:1px 7px;border-radius:999px;background:#eef1ea;color:#6b7a74}
+</style>
+</head>
+<body>
+<h1>針灸學教材方 42 條</h1>
+<p class="note">梁繁榮、王華主編《針灸學》新世紀第五版（中國中醫藥出版社，2021）下篇針灸治療；每條附頁碼可回查。僅供學習參考。</p>
+<input id="q" type="search" placeholder="輸入病名或穴位，例如 面痛" autocomplete="off">
+<p class="hint">支援片段比對與常見口語說法，可同時用穴名反查它出現在哪些方。</p>
+<div class="tabs" id="tabs"></div>
+<p class="legend">穴位標籤：<i>綠底</i> 已建卡，點擊跳到卡片站查該穴；<em>虛線</em> 卡片站尚未收錄。</p>
+<p class="cnt" id="cnt"></p>
+<div class="res" id="out"></div>
+
+<script>
+const DATA = [{"no":1,"name":"面痛","cat":"頭面","formula":"四白、下關、地倉、合谷、太沖、內庭","ex":"兼症加減：眼部痛加攢竹、陽白；上頜痛加巨髎、顴髎；下頜痛加夾承漿、頰車。　教材位置：教材《針灸學》第五版 217／242 頁｜出處方欄原文：教材方欄按痛處加減，未按證分方","exp":[],"pts":[]},{"no":2,"name":"感冒・風寒","cat":"全身","formula":"列缺、合谷、風池、太陽、外關","ex":"兼症加減：夾濕加陰陵泉；夾暑加委中；頭痛甚加印堂、頭維；鼻塞甚加迎香；咽痛甚加少商；全身痠楚加身柱；體虛加足三里、關元。　教材位置：教材《針灸學》第五版 218／243 頁｜出處方欄原文：風寒　配穴：風門、肺俞","exp":[],"pts":[]},{"no":3,"name":"感冒・風熱","cat":"全身","formula":"列缺、合谷、風池、太陽、外關","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 218／243 頁｜出處方欄原文：風熱　配穴：曲池、大椎","exp":[],"pts":[]},{"no":4,"name":"咳嗽・外感｜風寒","cat":"上焦","formula":"肺俞、列缺、合谷","ex":"兼症加減：咽痛加少商。　教材位置：教材《針灸學》第五版 219／244 頁｜出處方欄原文：外感｜風寒　配穴：風門","exp":[],"pts":[]},{"no":5,"name":"咳嗽・外感｜風熱","cat":"上焦","formula":"肺俞、列缺、合谷","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 219／244 頁｜出處方欄原文：外感｜風熱　配穴：大椎、風池","exp":[],"pts":[]},{"no":6,"name":"咳嗽・內傷｜痰濕","cat":"上焦","formula":"肺俞、中府、太淵、三陰交","ex":"兼症加減：胸痛加膻中；脅痛加陽陵泉；咽乾癢加太溪；咯血加孔最；盜汗加陰郄；浮腫、小便不利加陰陵泉、中極；氣短乏力加足三里、氣海。　教材位置：教材《針灸學》第五版 219／244 頁｜出處方欄原文：內傷｜痰濕　配穴：陰陵泉、豐隆","exp":[],"pts":[]},{"no":7,"name":"咳嗽・內傷｜肝火","cat":"上焦","formula":"肺俞、中府、太淵、三陰交","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 219／244 頁｜出處方欄原文：內傷｜肝火　配穴：行間、魚際","exp":[],"pts":[]},{"no":8,"name":"咳嗽・內傷｜肺陰虧","cat":"上焦","formula":"肺俞、中府、太淵、三陰交","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 219／244 頁｜出處方欄原文：內傷｜肺陰虧　配穴：膏肓、太溪","exp":[],"pts":[]},{"no":9,"name":"哮喘・實證｜風寒外襲","cat":"上焦","formula":"列缺、尺澤、肺俞、中府、定喘","ex":"兼症加減：喘甚加天突。　教材位置：教材《針灸學》第五版 220／245 頁｜出處方欄原文：實證｜風寒外襲　配穴：風門、合谷","exp":[],"pts":[]},{"no":10,"name":"哮喘・實證｜痰熱阻肺","cat":"上焦","formula":"列缺、尺澤、肺俞、中府、定喘","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 220／245 頁｜出處方欄原文：實證｜痰熱阻肺　配穴：豐隆、曲池","exp":[],"pts":[]},{"no":11,"name":"哮喘・虛證｜肺氣虛","cat":"上焦","formula":"肺俞、膏肓、腎俞、太淵、太溪、足三里、定喘","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 221／246 頁｜出處方欄原文：虛證｜肺氣虛　配穴：氣海、膻中","exp":[],"pts":[]},{"no":12,"name":"哮喘・虛證｜腎氣虛","cat":"上焦","formula":"肺俞、膏肓、腎俞、太淵、太溪、足三里、定喘","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 221／246 頁｜出處方欄原文：虛證｜腎氣虛　配穴：陰谷、關元","exp":[],"pts":[]},{"no":13,"name":"心悸・心膽虛怯","cat":"上焦","formula":"內關、郄門、神門、厥陰俞、膻中","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：心膽虛怯　配穴：心俞、膽俞","exp":[],"pts":[]},{"no":14,"name":"心悸・心脾兩虛","cat":"上焦","formula":"內關、郄門、神門、厥陰俞、膻中","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：心脾兩虛　配穴：心俞、脾俞","exp":[],"pts":[]},{"no":15,"name":"心悸・陰虛火旺","cat":"上焦","formula":"內關、郄門、神門、厥陰俞、膻中","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：陰虛火旺　配穴：腎俞、太溪","exp":[],"pts":[]},{"no":16,"name":"心悸・水氣凌心","cat":"上焦","formula":"內關、郄門、神門、厥陰俞、膻中","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：水氣凌心　配穴：三焦俞、水分","exp":[],"pts":[]},{"no":17,"name":"心悸・心脈瘀阻","cat":"上焦","formula":"內關、郄門、神門、厥陰俞、膻中","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：心脈瘀阻　配穴：心俞、膈俞","exp":[],"pts":[]},{"no":18,"name":"不寐・肝火擾心","cat":"上焦","formula":"百會、神門、三陰交、照海、申脈、安眠","ex":"兼症加減：噩夢加厲兌、隱白；頭暈加風池、懸鐘；重症加神庭、印堂、四神聰。　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：肝火擾心　配穴：太沖、行間、俠溪","exp":[],"pts":[]},{"no":19,"name":"不寐・心脾兩虛","cat":"上焦","formula":"百會、神門、三陰交、照海、申脈、安眠","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：心脾兩虛　配穴：心俞、脾俞、足三里","exp":[],"pts":[]},{"no":20,"name":"不寐・心腎不交","cat":"上焦","formula":"百會、神門、三陰交、照海、申脈、安眠","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：心腎不交　配穴：心俞、腎俞、太溪","exp":[],"pts":[]},{"no":21,"name":"不寐・心膽氣虛","cat":"上焦","formula":"百會、神門、三陰交、照海、申脈、安眠","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：心膽氣虛　配穴：心俞、膽俞","exp":[],"pts":[]},{"no":22,"name":"不寐・脾胃不和","cat":"上焦","formula":"百會、神門、三陰交、照海、申脈、安眠","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 222／247 頁｜出處方欄原文：脾胃不和　配穴：豐隆、中脘、足三里","exp":[],"pts":[]},{"no":23,"name":"泄瀉・寒濕內盛","cat":"中焦","formula":"神闕、天樞、大腸俞、上巨虛、陰陵泉","ex":"兼症加減：慢性泄瀉加脾俞、足三里；久瀉虛陷加百會；明顯精神心理症狀加神門、內關；瀉下膿血加曲池、合谷、三陰交、內庭（教材記載，出現膿血便應就醫）。　教材位置：教材《針灸學》第五版 235–236／260–261 頁｜出處方欄原文：寒濕內盛　配穴：關元、水分","exp":[],"pts":[]},{"no":24,"name":"泄瀉・濕熱傷中","cat":"中焦","formula":"神闕、天樞、大腸俞、上巨虛、陰陵泉","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 235／260 頁｜出處方欄原文：濕熱傷中　配穴：內庭、曲池","exp":[],"pts":[]},{"no":25,"name":"泄瀉・食滯胃腸","cat":"中焦","formula":"神闕、天樞、大腸俞、上巨虛、陰陵泉","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 235／260 頁｜出處方欄原文：食滯胃腸　配穴：中脘、建里","exp":[],"pts":[]},{"no":26,"name":"泄瀉・脾胃虛弱","cat":"中焦","formula":"神闕、天樞、大腸俞、上巨虛、陰陵泉","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 235／260 頁｜出處方欄原文：脾胃虛弱　配穴：脾俞、胃俞","exp":[],"pts":[]},{"no":27,"name":"泄瀉・肝氣乘脾","cat":"中焦","formula":"神闕、天樞、大腸俞、上巨虛、陰陵泉","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 235／260 頁｜出處方欄原文：肝氣乘脾　配穴：肝俞、太沖","exp":[],"pts":[]},{"no":28,"name":"泄瀉・腎陽虛衰","cat":"中焦","formula":"神闕、天樞、大腸俞、上巨虛、陰陵泉","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 235／260 頁｜出處方欄原文：腎陽虛衰　配穴：腎俞、命門、關元","exp":[],"pts":[]},{"no":29,"name":"帶下病・腎虛不固","cat":"下焦","formula":"帶脈、中極、白環俞、三陰交、陰陵泉","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 250／275 頁｜出處方欄原文：腎虛不固　配穴：關元、腎俞","exp":[],"pts":[]},{"no":30,"name":"帶下病・脾虛濕盛","cat":"下焦","formula":"帶脈、中極、白環俞、三陰交、陰陵泉","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 250／275 頁｜出處方欄原文：脾虛濕盛　配穴：氣海、足三里、脾俞","exp":[],"pts":[]},{"no":31,"name":"帶下病・濕熱下注","cat":"下焦","formula":"帶脈、中極、白環俞、三陰交、陰陵泉","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 250／275 頁｜出處方欄原文：濕熱下注　配穴：水道、次髎、行間","exp":[],"pts":[]},{"no":32,"name":"斑禿・氣血兩虛","cat":"頭面","formula":"阿是穴、百會、風池、膈俞、太淵","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 265／290 頁｜出處方欄原文：氣血兩虛　配穴：足三里、三陰交","exp":["阿是"],"pts":[{"n":"阿是","ok":false}]},{"no":33,"name":"斑禿・肝腎不足","cat":"頭面","formula":"阿是穴、百會、風池、膈俞、太淵","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 265／290 頁｜出處方欄原文：肝腎不足　配穴：肝俞、腎俞","exp":["阿是"],"pts":[{"n":"阿是","ok":false}]},{"no":34,"name":"斑禿・氣滯血瘀","cat":"頭面","formula":"阿是穴、百會、風池、膈俞、太淵","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 265／290 頁｜出處方欄原文：氣滯血瘀　配穴：太沖、血海","exp":["阿是"],"pts":[{"n":"阿是","ok":false}]},{"no":35,"name":"斑禿・血熱生風","cat":"頭面","formula":"阿是穴、百會、風池、膈俞、太淵","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 265／290 頁｜出處方欄原文：血熱生風　配穴：血海、三陰交","exp":["阿是"],"pts":[{"n":"阿是","ok":false}]},{"no":36,"name":"踝關節扭傷・急性期｜足少陽經筋及陽蹻脈證","cat":"下肢","formula":"阿是穴、陽池","ex":"兼症加減：教材此處以扭傷 24 小時內作為急性期分支。　教材位置：教材《針灸學》第五版 280／305 頁｜出處方欄原文：急性期｜足少陽經筋及陽蹻脈證　配穴：懸鐘、丘墟、申脈","exp":["阿是"],"pts":[{"n":"阿是","ok":false}]},{"no":37,"name":"踝關節扭傷・急性期｜足太陰經筋及陰蹻脈證","cat":"下肢","formula":"阿是穴、太淵","ex":"兼症加減：參同病急性期口徑。　教材位置：教材《針灸學》第五版 280／305 頁｜出處方欄原文：急性期｜足太陰經筋及陰蹻脈證　配穴：三陰交、商丘、照海","exp":["阿是"],"pts":[{"n":"阿是","ok":false}]},{"no":38,"name":"踝關節扭傷・恢復期｜足少陽經筋及陽蹻脈證","cat":"下肢","formula":"阿是穴","ex":"兼症加減：教材此處以扭傷 24 小時後作為恢復期分支，不作自行治療指引。　教材位置：教材《針灸學》第五版 281／306 頁｜出處方欄原文：恢復期｜足少陽經筋及陽蹻脈證　配穴：丘墟、足臨泣、申脈","exp":["阿是"],"pts":[{"n":"阿是","ok":false}]},{"no":39,"name":"踝關節扭傷・恢復期｜足太陰經筋及陰蹻脈證","cat":"下肢","formula":"阿是穴","ex":"兼症加減：參同病恢復期口徑。　教材位置：教材《針灸學》第五版 281／306 頁｜出處方欄原文：恢復期｜足太陰經筋及陰蹻脈證　配穴：商丘、照海、水泉","exp":["阿是"],"pts":[{"n":"阿是","ok":false}]},{"no":40,"name":"慢性疲勞綜合徵・肝氣鬱結","cat":"全身","formula":"百會、關元、腎俞、足三里、三陰交、太沖","ex":"兼症加減：失眠心悸加內關、照海；健忘加印堂、水溝；頭暈、注意力不集中加四神聰、懸鐘。　教材位置：教材《針灸學》第五版 295／320 頁｜出處方欄原文：肝氣鬱結　配穴：期門、膻中","exp":[],"pts":[]},{"no":41,"name":"慢性疲勞綜合徵・脾氣虛弱","cat":"全身","formula":"百會、關元、腎俞、足三里、三陰交、太沖","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 295／320 頁｜出處方欄原文：脾氣虛弱　配穴：脾俞","exp":[],"pts":[]},{"no":42,"name":"慢性疲勞綜合徵・心腎不交","cat":"全身","formula":"百會、關元、腎俞、足三里、三陰交、太沖","ex":"兼症加減：原方未列　教材位置：教材《針灸學》第五版 295／320 頁｜出處方欄原文：心腎不交　配穴：神門、太溪","exp":[],"pts":[]}];
+const SYN = {"腰痛":"腰背","腰痠":"腰背","胃痛":"胃部","經痛":"痛經","耳鳴":"耳朵","鼻塞":"鼻炎","心痛":"心臟","心慌":"心臟","掉髮":"脫髮","禿頭":"脫髮","糖尿":"糖尿病","結石":"腎結石","失眠多夢":"失眠","頸痛":"頸椎","肩痛":"肩周","五十肩":"肩周","網球手":"網球肘","媽媽手":"腱鞘炎","足底筋膜炎":"足跟痛","板機指":"腱鞘炎","坐骨":"坐骨神經","扁桃腺":"咽炎","失眠":"不寐","睡不著":"不寐","拉肚子":"泄瀉","腹瀉":"泄瀉","腹泄":"泄瀉","掉頭髮":"斑禿","白帶":"帶下","帶下":"帶下","心神不寧":"心悸","喘":"哮喘","氣喘":"哮喘","扭傷":"踝關節扭傷","腳踝扭到":"踝關節扭傷","疲勞":"慢性疲勞","倦怠":"慢性疲勞","面痛":"面痛","三叉神經痛":"面痛"};
+const CATS = [["頭面","頭面五官"],["下肢","腰腿下肢"],["上焦","上焦心肺"],["中焦","中焦肝膽脾胃"],["下焦","下焦腎婦男科"],["全身","全身雜症"]];
+const SITE = 'https://bengdex.github.io/acu-cards/?q=';
+const $ = id => document.getElementById(id);
+let curCat = CATS.length ? CATS[0][0] : '';
+let lastScope = [];
+function storedScope(pool){ lastScope = [...new Set(pool.map(it => it.cat))]; }
+
+function chipsOf(it){
+  return (it.exp || []).map(x => {
+    const ok = (it.pts || []).some(p => p.n === x && p.ok);
+    return ok
+      ? '<a class="chip" href="' + SITE + encodeURIComponent(x) + '" target="_blank" rel="noopener">' + x + '</a>'
+      : '<span class="chip miss">' + x + '</span>';
+  }).join('');
+}
+
+function cardOf(it){
+  const chips = chipsOf(it);
+  return '<div class="card"><p class="nm">' + it.name +
+         ' <span class="tag">' + it.cat + '</span></p>' +
+         '<p class="fm">' + it.formula + '</p>' +
+         (it.ex ? '<p class="ex">' + it.ex + '</p>' : '') +
+         (chips ? '<div class="chips">' + chips + '</div>' : '') + '</div>';
+}
+
+function drawTabs(){
+  $('tabs').innerHTML = CATS.map(([k, label]) => {
+    const n = DATA.filter(it => it.cat === k).length;
+    return '<button data-cat="' + k + '"' + (k === curCat ? ' class="on"' : '') + '>' +
+           label + '<small>' + n + '</small></button>';
+  }).join('');
+  [...$('tabs').querySelectorAll('button')].forEach(b => {
+    b.onclick = () => { curCat = b.dataset.cat; drawTabs(); draw($('q').value); };
+  });
+}
+
+function draw(kw){
+  const k = (kw || '').trim();
+  const base = DATA.filter(it => it.cat === curCat);
+  const match = (arr, q) => arr.filter(it => it.name.includes(q) || it.formula.includes(q));
+  let pool, scopeNote = '';
+  if (!k){ pool = base; }
+  else {
+    // 有關鍵字就跨部位查（部位頁籤只管無關鍵字時的瀏覽）
+    const k2 = SYN[k] || null;
+    pool = match(DATA, k);
+    if (k2) pool = pool.concat(match(DATA, k2));
+    const seen = new Set();
+    pool = pool.filter(it => !seen.has(it.no) && seen.add(it.no));
+    storedScope(pool);
+    if (pool.length){
+      const where = [...new Set(pool.map(it => it.cat))];
+      scopeNote = '<p class="other">跨部位命中 ' + pool.length + ' 條，來自：' + where.join('、') + '</p>';
+    }
+  }
+  if (!pool.length){
+    let tip = '';
+    if (k){
+      const k2 = SYN[k] || null;
+      const other = DATA.filter(it => it.name.includes(k) || it.formula.includes(k) ||
+                                    (k2 && (it.name.includes(k2) || it.formula.includes(k2))));
+      if (other.length){
+        const where = [...new Set(other.map(it => it.cat))].join('、');
+        tip = '<p class="other">此部位查無，但「' + where + '」有 ' + other.length + ' 條：' +
+              other.slice(0, 6).map(it => '<a href="#" data-jump="' + it.no + '">' + it.name + '</a>').join('') +
+              (other.length > 6 ? ' 等' : '') + '</p>';
+      }
+    }
+    $('out').innerHTML = scopeNote + '<p class="empty">' + (k ? '查無此方。' : '此部位尚無條目。') + '</p>' + tip;
+    [...$('out').querySelectorAll('a[data-jump]')].forEach(a => {
+      a.onclick = ev => {
+        ev.preventDefault();
+        const it = DATA.find(x => x.no == a.dataset.jump);
+        if (it){ curCat = it.cat; drawTabs(); draw(it.name); }
+      };
+    });
+    $('cnt').textContent = '';
+    return;
+  }
+  $('out').innerHTML = scopeNote + pool.map(cardOf).join('');
+  $('cnt').textContent = '共 ' + pool.length + ' 條' + (k ? '（關鍵字：' + k + '）' : '');
+}
+
+drawTabs();
+$('q').addEventListener('input', e => draw(e.target.value));
+draw('');
+</script>
+</body>
+</html>

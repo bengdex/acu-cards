@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>新中醫 12 經絡虛實針方 · 補母瀉官取穴</title>
+<style>
+:root{
+  --bg:#f6f4ef; --card:#fffdf9; --ink:#26231f; --sub:#6b645b; --line:#e2dcd2;
+  --bu:#2f6fb3; --bu-bg:#eaf2fa; --xie:#c2543d; --xie-bg:#fbeee9;
+  --gold:#a9853f;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+.wrap{overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font-family:"Noto Serif CJK TC","Songti TC","PingFang TC","Microsoft JhengHei",serif;
+  line-height:1.65;-webkit-text-size-adjust:100%}
+.wrap{max-width:960px;margin:0 auto;padding:18px 16px 80px}
+header.top{text-align:center;padding:10px 0 4px}
+header.top h1{font-size:23px;margin:0 0 6px;letter-spacing:.06em;font-weight:700}
+header.top .ver{font-size:12px;color:var(--sub);letter-spacing:.04em}
+header.top .rule{width:56px;height:2px;background:var(--gold);margin:10px auto;opacity:.7}
+header.top p.sub{font-size:13px;color:var(--sub);margin:0}
+
+.toolbar{position:sticky;top:0;z-index:30;background:rgba(246,244,239,.96);
+  backdrop-filter:blur(6px);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.searchrow{display:flex;gap:8px}
+.searchrow input{flex:1;min-width:0;font-size:15px;padding:9px 12px;border:1px solid var(--line);
+  border-radius:9px;background:#fff;color:var(--ink);font-family:inherit}
+.searchrow input:focus{outline:2px solid #cfd9e6}
+.searchrow button{font-family:inherit;font-size:14px;padding:9px 13px;border:1px solid var(--line);
+  background:#fff;border-radius:9px;color:var(--ink);cursor:pointer;white-space:nowrap}
+.searchrow button:hover{background:#f0ece4}
+.tabs{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.tabs button{font-family:inherit;font-size:13.5px;padding:5px 12px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--sub);cursor:pointer}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+h2.sec{font-size:16px;margin:22px 0 10px;letter-spacing:.05em;display:flex;align-items:center;gap:8px}
+h2.sec::before{content:"";width:3px;height:15px;background:var(--gold);display:inline-block;border-radius:2px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(268px,100%),1fr));gap:12px}
+.mcard{min-width:0;background:var(--card);min-width:0;border:1px solid var(--line);border-radius:12px;padding:12px 13px;
+  box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.mcard h3{font-size:15px;margin:0 0 8px;font-weight:700;letter-spacing:.03em}
+.mcard h3 small{font-weight:400;color:var(--sub);font-size:11.5px;margin-left:6px}
+.staterow{display:flex;gap:8px;margin-top:6px;min-width:0}
+.stbtn{flex:1 1 120px;min-width:0;overflow:hidden;min-width:0;overflow:hidden;text-align:left;font-family:inherit;font-size:12.5px;padding:7px 9px;border-radius:9px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink);line-height:1.5}
+.stbtn:hover{border-color:#c9c0b2;background:#faf7f1}
+.stbtn b{font-size:13px}
+.stbtn .mini{display:block;color:var(--sub);font-size:11.5px;margin-top:2px;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* 案 */
+.casehead{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 15px;margin-bottom:12px}
+.casehead h2{margin:0 0 4px;font-size:20px;letter-spacing:.06em}
+.casehead .meta{font-size:12px;color:var(--sub)}
+.casehead .meta code{background:#efeade;padding:1px 5px;border-radius:4px;font-size:11.5px}
+.layer{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.layer>.lh{display:flex;align-items:center;gap:8px;padding:9px 13px;background:#f2eee5;border-bottom:1px solid var(--line)}
+.layer>.lh .tag{font-size:12px;letter-spacing:.08em;color:#fff;background:var(--ink);border-radius:5px;padding:2px 7px}
+.layer>.lh .nm{font-size:13.5px;font-weight:700}
+.layer>.lh .st{margin-left:auto;font-size:12px;color:var(--sub)}
+.pt{display:flex;gap:9px;padding:10px 13px;border-bottom:1px dashed var(--line);align-items:flex-start}
+.pt:last-child{border-bottom:0}
+.pt .pn{font-family:inherit;font-size:15px;font-weight:700;background:none;border:0;padding:0;
+  cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:#c9c0b2;
+  text-underline-offset:3px;white-space:nowrap}
+.pt .pn:hover{color:var(--gold)}
+.pt .body{flex:1;min-width:0}
+.pt .basis{font-size:12.5px;color:var(--sub);word-break:break-word}
+.pt .loc{font-size:11.5px;color:#8d857a;text-decoration:none;border-bottom:1px dotted #bdb4a6;margin-left:6px;white-space:nowrap}
+.pt .loc:hover{color:var(--gold);border-color:var(--gold)}
+.pt .src{font-size:11px;color:#8d857a;margin-top:3px;font-family:ui-monospace,Menlo,monospace}
+.mth{font-size:11.5px;border-radius:5px;padding:1.5px 7px;white-space:nowrap;font-weight:700;letter-spacing:.06em}
+.mth.bu{color:var(--bu);background:var(--bu-bg);border:1px solid #c9dcf0}
+.mth.xie{color:var(--xie);background:var(--xie-bg);border:1px solid #f0d2c8}
+
+/* 穴位索引 */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.pchip{font-family:inherit;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:9px;
+  padding:8px 10px;cursor:pointer;color:var(--ink)}
+.pchip:hover{border-color:#c9c0b2;background:#faf7f1}
+.pchip b{font-size:14px;display:block}
+.pchip span{font-size:11px;color:var(--sub)}
+
+/* 抽屜 */
+.mask{position:fixed;inset:0;background:rgba(30,26,20,.35);opacity:0;pointer-events:none;
+  transition:opacity .18s;z-index:60}
+.mask.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;left:50%;transform:translateX(-50%) translateY(14px);bottom:0;width:100%;max-width:660px;
+  max-height:82vh;overflow:auto;background:#fffdf9;border-radius:16px 16px 0 0;border:1px solid var(--line);
+  box-shadow:0 -6px 30px rgba(0,0,0,.16);z-index:70;opacity:0;pointer-events:none;transition:.2s}
+.drawer.on{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+.drawer .dh{position:sticky;top:0;background:#fffdf9;padding:12px 15px;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:10px}
+.drawer .dh h3{margin:0;font-size:17px}
+.drawer .dh .cnt{font-size:12px;color:var(--sub)}
+.drawer .dh .x{margin-left:auto;border:0;background:#f0ece4;border-radius:8px;width:30px;height:30px;
+  font-size:15px;cursor:pointer;color:var(--ink);font-family:inherit}
+.drawer .dbody{padding:10px 15px 24px}
+.occ{display:flex;gap:8px;align-items:baseline;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.occ:last-child{border-bottom:0}
+.occ a{color:var(--ink);text-decoration:none;font-weight:700;border-bottom:1px solid #d8d0c3}
+.occ a:hover{border-color:var(--gold);color:var(--gold)}
+.occ .ly{font-size:11.5px;color:var(--sub);white-space:nowrap}
+
+.rulebox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:6px}
+.rulebox summary{cursor:pointer;font-size:13.5px;font-weight:700;letter-spacing:.03em;color:var(--ink)}
+.rulebox summary::marker{color:var(--gold)}
+.rulebody{font-size:12.5px;color:var(--sub);line-height:1.85;margin-top:8px}
+.rulebody p{margin:0 0 8px}
+.rulebody p:last-child{margin-bottom:0}
+.rulebody b{color:var(--ink)}
+.fangcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 12px;margin-bottom:14px}
+.fangcard h2{margin:0 0 4px;font-size:20px;letter-spacing:.06em}
+.fangcard .tags{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0 12px}
+.fangcard .pillx{font-size:12px;border-radius:999px;padding:3px 10px;border:1px solid var(--line);background:#f6f2e9;color:#6b645b}
+.fangcard .pillx.hot{background:#fbeee9;border-color:#f0d2c8;color:#c2543d;font-weight:700}
+.fangcard svg{width:100%;height:auto;display:block;background:#fdfbf6;border:1px solid var(--line);border-radius:10px}
+.frows{margin-top:12px;font-size:13.5px;line-height:1.9}
+.frows .r{display:flex;gap:10px;border-bottom:1px dashed var(--line);padding:6px 0}
+.frows .r:last-child{border-bottom:0}
+.frows .k{flex:0 0 66px;color:var(--sub);font-size:12.5px;padding-top:2px}
+.frows .v{flex:1;min-width:0}
+.note{background:#fbf8f1;border:1px solid var(--line);border-radius:10px;padding:11px 13px;
+  font-size:12.5px;color:var(--sub);margin-top:16px}
+.note b{color:var(--ink)}
+.empty{padding:26px 6px;text-align:center;color:var(--sub);font-size:13.5px}
+footer.foot{margin-top:26px;padding-top:12px;border-top:1px solid var(--line);
+  font-size:11.5px;color:#8d857a;text-align:center;line-height:1.9}
+a.top-link{font-size:12px;color:var(--sub);text-decoration:none;border-bottom:1px dotted #bdb4a6}
+@media (max-width:520px){
+  .wrap{padding:14px 12px 72px}
+  header.top h1{font-size:20px}
+  .grid{grid-template-columns:1fr}
+  .pgrid{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}
+  .pt{flex-wrap:wrap;gap:6px}
+  .pt .body{flex-basis:100%}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>新中醫 · 12 經絡虛實針方</h1>
+    <div class="ver">補母瀉官 · 四層取穴　｜　資料版本 <span id="ver"></span></div>
+    <div class="rule"></div>
+    <p class="sub">選一經 → 看虛證／實證 → 四層穴位與補瀉，點穴名可反查它出現在哪些辨證</p>
+  </header>
+
+  <div class="toolbar">
+    <div class="searchrow">
+      <input id="q" type="search" placeholder="搜穴名、經名、病證…（例：太白、肺虛、膽）" autocomplete="off">
+      <button id="btnAll" type="button">穴位索引</button>
+    </div>
+    <div class="tabs">
+      <button id="tabM" class="on" type="button">十二經</button>
+      <button id="tabP" type="button">穴位索引</button>
+
+    </div>
+  </div>
+
+  <main id="main"></main>
+
+  <div class="note">
+    <b>怎麼用</b>：虛證補母、實證瀉官之外，這一版照原稿把取穴分成四層——<b>本經</b>（本經母穴／官穴）、
+    <b>表裡同名經</b>、<b>表裡經</b>、<b>別通經</b>。同一個穴在不同案、不同層可能一補一瀉（例：太白在肺虛・本經是補，
+    在心實・本經是瀉），所以回覆一定要帶「哪一案、哪一層」。
+  </div>
+
+  <footer class="foot">
+    資料來源：使用者自建《新中醫針灸・經絡查詢》<span id="src"></span>　｜　版本 <span id="ver2"></span><br>
+    P 碼為原稿（Word）段落順序，不是頁碼，用來回查原句。<br>
+    僅供中醫學習與師承備考參考，臨床請由合格醫師辨證。
+  </footer>
+</div>
+
+<div class="mask" id="mask"></div>
+<div class="drawer" id="drawer">
+  <div class="dh">
+    <h3 id="dTitle"></h3>
+    <span class="cnt" id="dCnt"></span>
+    <button class="x" id="dClose" type="button">✕</button>
+  </div>
+  <div class="dbody" id="dBody"></div>
+</div>
+
+<script>
+const DATA = {"meta":{"name":"經絡辨證取穴（補母瀉官）","version":"2026.11.05-r11","source":"https://new-tcm-acupuncture.pages.dev/","locator":"P編號為Word document.xml的段落順序（含空段落）；不是頁碼。","note":"依十二經虛實辨證，標明本經／表裡同名經／表裡經／別通經四層與補瀉；P 碼可回溯原稿段落。"},"meridians":[{"id":"lung","name":"手太陰肺經"},{"id":"colon","name":"手陽明大腸經"},{"id":"stomach","name":"足陽明胃經"},{"id":"spleen","name":"足太陰脾經"},{"id":"heart","name":"手少陰心經"},{"id":"small-intestine","name":"手太陽小腸經"},{"id":"bladder","name":"足太陽膀胱經"},{"id":"kidney","name":"足少陰腎經"},{"id":"pericardium","name":"手厥陰心包經"},{"id":"triple-burner","name":"手少陽三焦經"},{"id":"gallbladder","name":"足少陽膽經"},{"id":"liver","name":"足厥陰肝經"}],"cases":[{"id":"lung-deficiency","title":"肺虛","meridian":"lung","state":"虛","range":"P0015–P0113","roles":[{"layer":"main","name":"手太陰肺經","state":"虛","points":[{"name":"太白","method":"補","src":["P0029","P0031"],"basis":"A 母經母穴(補)；土經土穴 = 脾經土穴 = 太白(補)"},{"name":"太淵","method":"補","src":["P0032","P0034"],"basis":"B 本經母穴(補)；本經土穴 = 肺經土穴 = 太淵(補)"},{"name":"勞宮","method":"瀉","src":["P0035","P0037"],"basis":"C 官經官穴(瀉)；官經官穴 = 火經火穴 = 心/心包經火穴 = 勞宮(瀉)"},{"name":"魚際","method":"瀉","src":["P0039","P0041"],"basis":"D本經官穴(瀉)；本經火穴 = 肺經火穴 = 魚際(瀉)"}]},{"layer":"same","name":"足陽明胃經","state":"實","points":[{"name":"足臨泣","method":"補","src":["P0051","P0053"],"basis":"A 官經官穴(補)；官經官穴 = 木經木穴 = 膽經木穴 = 足臨泣(補)"},{"name":"陷谷","method":"補","src":["P0054","P0056"],"basis":"B 本經官穴(補)；本經官穴 = 胃經木穴 = 陷谷(補)"},{"name":"商陽","method":"瀉","src":["P0057","P0059"],"basis":"C 子經子穴(瀉)；子經子穴 = 金經金穴 = 大腸經金穴 = 商陽(瀉)"},{"name":"厲兌","method":"瀉","src":["P0060","P0062"],"basis":"D 本經子穴(瀉)；本經子穴 = 胃經金穴 = 厲兌(瀉)"}]},{"layer":"paired","name":"手陽明大腸經","state":"實","points":[{"name":"陽谷","method":"補","src":["P0072","P0074","P0307","P0309","P0311","P0721","P0724","P0726"],"basis":"A 官經官穴(補)；官經官穴 = 火經火穴 = 小腸經火穴 = 陽谷(補)；A官經官穴(補)；火經火穴 = 小腸經火穴；小腸經火穴 = 前谷(補)；A官經官穴(補)；官經官穴 = 火經火穴 = 小腸經火穴；小腸經火穴 = 陽谷(補)"},{"name":"陽溪","method":"補","src":["P0075","P0077"],"basis":"B 本經官穴(補)；本經官穴 = 大腸經火穴 = 陽溪(補)"},{"name":"足通谷","method":"瀉","src":["P0078","P0080"],"basis":"C 子經子穴(瀉)；子經子穴 = 水經水穴 = 膀胱經水穴 = 足通谷(瀉)"},{"name":"二間","method":"瀉","src":["P0081","P0083"],"basis":"D 本經子穴(瀉)；本經子穴 =  大腸經水穴 = 二間(瀉)"}]},{"layer":"divergent","name":"足太陽膀胱經","state":"虛","points":[{"name":"商陽","method":"補","src":["P0102","P0104"],"basis":"A 母經母穴(補)；母經母穴 = 金經金穴 = 大腸經金穴 = 商陽(補)"},{"name":"至陰","method":"補","src":["P0105","P0107"],"basis":"B 本經母穴(補)；本經母穴 = 膀胱經金穴 = 至陰(補)"},{"name":"足三里","method":"瀉","src":["P0108","P0110"],"basis":"C 官經官穴(瀉)；官經官穴 = 土經土穴 = 胃經土穴 = 足三里(瀉)"},{"name":"委中","method":"瀉","src":["P0111","P0113"],"basis":"D 本經官穴(瀉)；本經官穴 = 本經土穴 = 膀胱經土穴 = 委中(瀉)"}]}]},{"id":"lung-excess","title":"肺實","meridian":"lung","state":"實","range":"P0114–P0175","roles":[{"layer":"main","name":"手太陰肺經","state":"實","points":[{"name":"少府","method":"補","src":["P0128","P0130"],"basis":"A官經官穴(補)；官經官穴 = 火經火穴 = 心經火穴 = 少府(補)"},{"name":"魚際","method":"補","src":["P0131","P0133"],"basis":"B本經官穴(補)；本經官穴 = 肺經火穴 = 魚際(補)"},{"name":"陰谷","method":"瀉","src":["P0134","P0136"],"basis":"C子經子穴(瀉)；子經子穴 = 水經水穴 = 陰谷(瀉)"},{"name":"尺澤","method":"瀉","src":["P0137","P0139"],"basis":"D本經子穴(瀉)；本經子穴 = 本經水穴 = 尺澤(瀉)"}]},{"layer":"same","name":"足陽明胃經","state":"虛","points":[{"name":"陽谷","method":"補","src":["P0427","P0431"],"basis":"A母經母穴(補)；小腸經火穴 = 陽谷(補)"},{"name":"解溪","method":"補","src":["P0432","P0435"],"basis":"B本經母穴(補)；本經母穴 = 胃經火穴 = 解溪(補)"},{"name":"足臨泣","method":"瀉","src":["P0436","P0440"],"basis":"C官經官穴(瀉)；膽經木穴= 足臨泣(瀉)"},{"name":"陷谷","method":"瀉","src":["P0441","P0444"],"basis":"D本經官穴(瀉)；本經官穴 = 本經木穴= 陷谷(瀉)"}]},{"layer":"paired","name":"手陽明大腸經","state":"虛","points":[{"name":"足三里","method":"補","src":["P0193","P0196"],"basis":"母經母穴(補)；母經母穴 = 土經土穴 = 胃經土穴 = 足三里(補)"},{"name":"曲池","method":"補","src":["P0197","P0199"],"basis":"本經母穴(補)；本經母穴 = 大腸經母穴 = 大腸經土穴 = 曲池(補)"},{"name":"陽谷","method":"瀉","src":["P0201","P0203"],"basis":"官經官穴(瀉)；官經官穴 = 火經火穴 = 小腸經火穴=陽谷(瀉)"},{"name":"陽溪","method":"瀉","src":["P0206","P0209"],"basis":"本經官穴(瀉)；本經官穴 = 本經火穴 = 陽溪(瀉)"}]},{"layer":"divergent","name":"足太陽膀胱經","state":"實","points":[{"name":"足三里","method":"補","src":["P0162","P0165"],"basis":"官經官穴(補)；官經官穴 = 土經土穴 = 胃經土穴 = 足三里(補)"},{"name":"委中","method":"補","src":["P0166","P0168"],"basis":"本經官穴(補)；本經官穴 = 本經土穴 = 委中(補)"},{"name":"足臨泣","method":"瀉","src":["P0169","P0172"],"basis":"子經子穴(瀉)；子經子穴 = 木經木穴 = 足臨泣(瀉)"},{"name":"束骨","method":"瀉","src":["P0173","P0175"],"basis":"本經子穴(瀉)；本經子穴 = 本經木穴 = 束骨(瀉)"}]}]},{"id":"colon-deficiency","title":"大腸虛","meridian":"colon","state":"虛","range":"P0176–P0294","roles":[{"layer":"main","name":"手陽明大腸經","state":"虛","points":[{"name":"足三里","method":"補","src":["P0193","P0196"],"basis":"母經母穴(補)；母經母穴 = 土經土穴 = 胃經土穴 = 足三里(補)"},{"name":"曲池","method":"補","src":["P0197","P0199"],"basis":"本經母穴(補)；本經母穴 = 大腸經母穴 = 大腸經土穴 = 曲池(補)"},{"name":"陽谷","method":"瀉","src":["P0201","P0203"],"basis":"官經官穴(瀉)；官經官穴 = 火經火穴 = 小腸經火穴=陽谷(瀉)"},{"name":"陽溪","method":"瀉","src":["P0206","P0209"],"basis":"本經官穴(瀉)；本經官穴 = 本經火穴 = 陽溪(瀉)"}]},{"layer":"same","name":"足太陰脾經","state":"實","points":[{"name":"大敦","method":"補","src":["P0220","P0223"],"basis":"A 官經官穴(補)；官經官穴 = 木經木穴 = 肝經木穴 = 大敦(補)"},{"name":"隱白","method":"補","src":["P0224","P0227","P0484","P0486","P0488","P0226","P0819","P0821","P0823","P1311","P1312","P1314"],"basis":"B 本經官穴(補)；本經官穴 = 本經木穴 = 隱白(補)；B本經官穴(補)；本經官穴 = 本經土穴= 脾經土穴；脾經土穴 = 太白(補)；五輸穴口訣: 隱白大都太白脾，商丘陰陵泉要知。；B本經官穴(補)；本經官穴 = 脾經木穴；脾經木穴 = 隱白(補)；B 本經官穴（補）；本經官穴 = 本經木穴 = 脾經木穴；脾經木穴 = 隱白（補）"},{"name":"經渠","method":"瀉","src":["P0228","P0231"],"basis":"C 子經子穴(瀉)；子經子穴 = 金經金穴 = 肺經金穴 = 經渠(瀉)"},{"name":"商丘","method":"瀉","src":["P0232","P0236"],"basis":"D 本經子穴(瀉)；本經子穴 = 土經金穴 = 商丘(瀉)"}]},{"layer":"paired","name":"手太陰肺經","state":"實","points":[{"name":"少府","method":"補","src":["P0248","P0251"],"basis":"A官經官穴(補)；火經火穴 = 心經火穴 = 少府 (補)"},{"name":"魚際","method":"補","src":["P0252","P0255"],"basis":"B本經官穴(補)；本經官穴 = 金經火穴 = 魚際(補)"},{"name":"陰谷","method":"瀉","src":["P0257","P0259"],"basis":"C子經子穴(瀉)；子經子穴 = 水經水穴 = 腎經水穴 = 陰谷(瀉)"},{"name":"尺澤","method":"瀉","src":["P0261","P0264"],"basis":"D本經子穴(瀉)；本經子穴 = 金經水穴 = 尺澤(瀉)"}]},{"layer":"divergent","name":"足厥陰肝經","state":"虛","points":[{"name":"陰谷","method":"補","src":["P0277","P0278"],"basis":"A母經母穴(補)；水經水穴 = 腎經水穴=陰谷(補)"},{"name":"曲泉","method":"補","src":["P0280","P0282"],"basis":"B本經母穴(補)；本經母穴 = 木經水穴 = 曲泉(補)"},{"name":"經渠","method":"瀉","src":["P0285","P0289"],"basis":"C 官經官穴(瀉)；肺經金穴 =經渠(瀉)"},{"name":"中封","method":"瀉","src":["P0290","P0294"],"basis":"D本經官穴(瀉)；木經金穴 = 中封(瀉)"}]}]},{"id":"colon-excess","title":"大腸實","meridian":"colon","state":"實","range":"P0295–P0410","roles":[{"layer":"main","name":"手陽明大腸經","state":"實","points":[{"name":"陽谷","method":"補","src":["P0307","P0311","P0309","P0072","P0074","P0721","P0724","P0726"],"basis":"A官經官穴(補)；小腸經火穴 = 前谷(補)；火經火穴 = 小腸經火穴；A 官經官穴(補)；官經官穴 = 火經火穴 = 小腸經火穴 = 陽谷(補)；A官經官穴(補)；官經官穴 = 火經火穴 = 小腸經火穴；小腸經火穴 = 陽谷(補)"},{"name":"陽溪","method":"補","src":["P0312","P0316"],"basis":"B本經官穴(補)；大腸經火穴= 陽溪(補)"},{"name":"足通谷","method":"瀉","src":["P0317","P0321"],"basis":"C子經子穴(瀉)；膀胱經水穴 = 足通谷(瀉)"},{"name":"二間","method":"瀉","src":["P0322","P0326"],"basis":"D本經子穴(瀉)；金經水穴 = 二間(瀉)"}]},{"layer":"same","name":"足太陰脾經","state":"虛","points":[{"name":"少府","method":"補","src":["P0334","P0338"],"basis":"A母經母穴(補)；心經火穴 = 少府(補)"},{"name":"大都","method":"補","src":["P0339","P0343"],"basis":"B本經母穴(補)；脾經火穴 = 大都(補)"},{"name":"大敦","method":"瀉","src":["P0344","P0348"],"basis":"C官經官穴(瀉)；肝經木穴 = 大敦(瀉)"},{"name":"隱白","method":"瀉","src":["P0349","P0353"],"basis":"D本經官穴(瀉)；脾經木穴 = 隱白(瀉)"}]},{"layer":"paired","name":"手太陰肺經","state":"虛","points":[{"name":"太白","method":"補","src":["P0361","P0365"],"basis":"A母經母穴(補)；脾經土穴 = 太白(補)"},{"name":"太淵","method":"補","src":["P0366","P0370"],"basis":"B本經母穴(補)；肺經土穴 = 太淵(補)"},{"name":"勞宮","method":"瀉","src":["P0371","P0375"],"basis":"C官經官穴(瀉)；心包經火穴 = 勞宮(瀉)"},{"name":"魚際","method":"瀉","src":["P0376","P0379"],"basis":"D本經官穴(瀉)；本經官穴 = 肺經火穴 = 魚際(瀉)"}]},{"layer":"divergent","name":"足厥陰肝經","state":"實","points":[{"name":"經渠","method":"補","src":["P0392","P0396"],"basis":"A官經官穴(補)；肺經金穴 = 經渠(補)"},{"name":"中封","method":"補","src":["P0397","P0401","P0399","P2267","P2268","P2269","P2270"],"basis":"B本經官穴(補)；本經金穴 = 中封(瀉)；本經官穴 = 木經金穴；B 本經官穴（補）；本經官穴 = 本經金穴 = 肝經金穴；大敦行間太衝中，曲泉肝經屬木行。；肝經金穴 = 中封（補）"},{"name":"勞宮","method":"瀉","src":["P0402","P0406"],"basis":"C子經子穴(瀉)；心包經火穴 = 勞宮(瀉)"},{"name":"行間","method":"瀉","src":["P0407","P0410"],"basis":"D本經子穴(瀉)；本經子穴 = 木經火穴 = 行間(瀉)"}]}]},{"id":"stomach-deficiency","title":"胃虛","meridian":"stomach","state":"虛","range":"P0411–P0533","roles":[{"layer":"main","name":"足陽明胃經","state":"虛","points":[{"name":"陽谷","method":"補","src":["P0427","P0431"],"basis":"A母經母穴(補)；小腸經火穴 = 陽谷(補)"},{"name":"解溪","method":"補","src":["P0432","P0435"],"basis":"B本經母穴(補)；本經母穴 = 胃經火穴 = 解溪(補)"},{"name":"足臨泣","method":"瀉","src":["P0436","P0440"],"basis":"C官經官穴(瀉)；膽經木穴= 足臨泣(瀉)"},{"name":"陷谷","method":"瀉","src":["P0441","P0444"],"basis":"D本經官穴(瀉)；本經官穴 = 本經木穴= 陷谷(瀉)"}]},{"layer":"same","name":"手太陰肺經","state":"實","points":[{"name":"少府","method":"補","src":["P0453","P0457"],"basis":"A官經官穴(補)；心經火穴 = 少府(補)"},{"name":"魚際","method":"補","src":["P0458","P0461"],"basis":"B本經官穴(補)；本經官穴 = 本經火穴 = 魚際(補)"},{"name":"陰谷","method":"瀉","src":["P0462","P0466"],"basis":"C子經子穴(瀉)；腎經水穴 = 陰谷(瀉)"},{"name":"尺澤","method":"瀉","src":["P0467","P0470"],"basis":"D本經子穴(瀉)；本經子穴 = 本經水穴 = 肺經水穴=尺澤(瀉)"}]},{"layer":"paired","name":"足太陰脾經","state":"實","points":[{"name":"大敦","method":"補","src":["P0479","P0483"],"basis":"A官經官穴(補)；肝經木穴 = 大敦(補)"},{"name":"隱白","method":"補","src":["P0484","P0488","P0486","P0224","P0226","P0227","P0819","P0821","P0823","P1311","P1312","P1314"],"basis":"B本經官穴(補)；脾經土穴 = 太白(補)；本經官穴 = 本經土穴= 脾經土穴；B 本經官穴(補)；五輸穴口訣: 隱白大都太白脾，商丘陰陵泉要知。；本經官穴 = 本經木穴 = 隱白(補)；B本經官穴(補)；本經官穴 = 脾經木穴；脾經木穴 = 隱白(補)；B 本經官穴（補）；本經官穴 = 本經木穴 = 脾經木穴；脾經木穴 = 隱白（補）"},{"name":"經渠","method":"瀉","src":["P0489","P0493"],"basis":"C子經子穴(瀉)；肺經金穴 = 經渠(瀉)"},{"name":"商丘","method":"瀉","src":["P0494","P0497"],"basis":"D本經子穴(瀉)；本經子穴 = 土經金穴= 脾經金穴 = 商丘(瀉)"}]},{"layer":"divergent","name":"手厥陰心包經","state":"虛","points":[{"name":"大敦","method":"補","src":["P0515","P0519"],"basis":"A母經母穴(補)；肝經木穴 = 大敦(補)"},{"name":"中衝","method":"補","src":["P0520","P0524","P0508","P0510","P0521","P0522","P1672","P1674","P1967","P1969","P2118","P2120"],"basis":"B本經母穴(補)；心包經火穴 = 勞宮(補)；2 比照別通虛治療 即 心包虛；本 = 火，母 = 木，官 = 水；本 = 火，母 = 木，官 = 水；本經母穴 = 心包經火穴；本經母穴 = 本經木穴 = 心包經木穴；心包經木穴 = 中衝（補）；本經母穴 = 本經木穴 = 心包經木穴；心包經木穴 = 中衝（補）；本經母穴 = 本經木穴 = 心包經木穴；心包經木穴 = 中衝（補）"},{"name":"陰谷","method":"瀉","src":["P0525","P0529"],"basis":"C官經官穴(瀉)；腎經水穴 = 陰谷(瀉)"},{"name":"曲澤","method":"瀉","src":["P0530","P0533"],"basis":"D本經官穴(瀉)；本經官穴 = 心包經水穴 = 曲澤(瀉)"}]}]},{"id":"stomach-excess","title":"胃實","meridian":"stomach","state":"實","range":"P0534–P0684","roles":[{"layer":"main","name":"足陽明胃經","state":"實","points":[{"name":"足臨泣","method":"補","src":["P0560","P0564"],"basis":"A官經官穴(補)；膽經木穴 = 足臨泣(補)"},{"name":"陷谷","method":"補","src":["P0565","P0569"],"basis":"B本經官穴(補)；胃經木穴 = 陷谷(補)"},{"name":"商陽","method":"瀉","src":["P0570","P0574"],"basis":"C子經子穴(瀉)；大腸經金穴 = 商陽(瀉)"},{"name":"厲兌","method":"瀉","src":["P0575","P0578"],"basis":"D本經子穴(瀉)；本經子穴 = 胃經金穴 = 厲兌(瀉)"}]},{"layer":"same","name":"手太陰肺經","state":"虛","points":[{"name":"太白","method":"補","src":["P0594","P0598"],"basis":"A母經母穴(補)；脾經土穴 = 太白(補)"},{"name":"太淵","method":"補","src":["P0599","P0603"],"basis":"B本經母穴(補)；肺經土穴=太淵(補)"},{"name":"勞宮","method":"瀉","src":["P0604","P0608"],"basis":"C官經官穴(瀉)；心包經火穴 = 勞宮(瀉)"},{"name":"魚際","method":"瀉","src":["P0609","P0612"],"basis":"D本經官穴(瀉)；本經官穴 = 本經火穴 = 肺經火穴 = 魚際(瀉)"}]},{"layer":"paired","name":"足太陰脾經","state":"虛","points":[{"name":"少府","method":"補","src":["P0630","P0634"],"basis":"A母經母穴(補)；心經火穴 = 少府(補)"},{"name":"大都","method":"補","src":["P0635","P0639"],"basis":"B本經母穴(補)；脾經火穴 = 大都(補)"},{"name":"大敦","method":"瀉","src":["P0640","P0644"],"basis":"C官經官穴(瀉)；肝經木穴 = 大敦(瀉)"},{"name":"隱白","method":"瀉","src":["P0645","P0648"],"basis":"D本經官穴(瀉)；本經官穴 = 土經木穴 = 隱白(瀉)"}]},{"layer":"divergent","name":"手厥陰心包經","state":"實","points":[{"name":"陰谷","method":"補","src":["P0670","P0673"],"basis":"A官經官穴(補)；腎經水穴 = 陰谷(補)"},{"name":"曲澤","method":"補","src":["P0674","P0677"],"basis":"B本經官穴(補)；心包經水穴 = 曲澤(補)"},{"name":"太白","method":"瀉","src":["P0678","P0681"],"basis":"C子經子穴(瀉)；脾經土穴 = 太白(瀉)"},{"name":"大陵","method":"瀉","src":["P0682","P0684"],"basis":"D本經子穴(瀉)；本經子穴 = 心包經土穴 = 大陵(瀉)"}]}]},{"id":"spleen-deficiency","title":"脾虛","meridian":"spleen","state":"虛","range":"P0685–P0799","roles":[{"layer":"main","name":"足太陰脾經","state":"虛","points":[{"name":"少府","method":"補","src":["P0698","P0701"],"basis":"A母經母穴(補)；心經火穴 = 少府(補)"},{"name":"大都","method":"補","src":["P0702","P0705"],"basis":"B本經母穴(補)；脾經火穴 = 大都(補)"},{"name":"大敦","method":"瀉","src":["P0706","P0709"],"basis":"C官經官穴(瀉)；肝經木穴 = 大敦(瀉)"},{"name":"隱白","method":"瀉","src":["P0710","P0713"],"basis":"D本經官穴(瀉)；脾經木穴 = 隱白(瀉)"}]},{"layer":"same","name":"手陽明大腸經","state":"實","points":[{"name":"陽谷","method":"補","src":["P0721","P0726","P0307","P0309","P0311","P0072","P0074","P0724"],"basis":"A官經官穴(補)；小腸經火穴 = 陽谷(補)；A官經官穴(補)；火經火穴 = 小腸經火穴；小腸經火穴 = 前谷(補)；A 官經官穴(補)；官經官穴 = 火經火穴 = 小腸經火穴 = 陽谷(補)；官經官穴 = 火經火穴 = 小腸經火穴"},{"name":"陽溪","method":"補","src":["P0727","P0730"],"basis":"B本經官穴(補)；大腸經火穴 = 陽溪(補)"},{"name":"足通谷","method":"瀉","src":["P0731","P0735"],"basis":"C子經子穴(瀉)；膀胱經水穴 = 足通谷(瀉)"},{"name":"二間","method":"瀉","src":["P0736","P0739"],"basis":"D本經子穴(瀉)；大腸經水穴 = 二間(瀉)"}]},{"layer":"paired","name":"足陽明胃經","state":"實","points":[{"name":"足臨泣","method":"補","src":["P0746","P0750"],"basis":"A官經官穴(補)；膽經木穴 = 足臨泣(補)"},{"name":"陷谷","method":"補","src":["P0751","P0755"],"basis":"B本經官穴(補)；胃經木穴 = 陷谷(補)"},{"name":"商陽","method":"瀉","src":["P0756","P0760"],"basis":"C子經子穴(瀉)；大腸經金穴 = 商陽(瀉)"},{"name":"厲兌","method":"瀉","src":["P0761","P0765"],"basis":"D本經子穴(瀉)；胃經金穴 = 厲兌(瀉)"}]},{"layer":"divergent","name":"手太陽小腸經","state":"虛","points":[{"name":"足臨泣","method":"補","src":["P0780","P0784","P1130","P1133","P1138","P1600","P1604"],"basis":"A母經母穴(補)；膽經木穴 = 足臨泣(補)；小腸虛；本=陽土，母=陽火，官=陽木；小腸經火穴 = 陽谷（補）；小腸虛，補母瀉官；膽經木穴 = 足臨泣（補）"},{"name":"後溪","method":"補","src":["P0785","P0789","P1130","P1133","P1142","P1600","P1608"],"basis":"B本經母穴(補)；小腸經木穴 = 後溪(補)；小腸虛；本=陽土，母=陽火，官=陽木；胃經火穴 = 解溪（補）；小腸虛，補母瀉官；小腸經木穴 = 後溪（補）"},{"name":"足通谷","method":"瀉","src":["P0790","P0794","P1130","P1133","P1146","P1600","P1612"],"basis":"C官經官穴(瀉)；膀胱經水穴 = 足通谷(瀉)；小腸虛；本=陽土，母=陽火，官=陽木；膽經木穴 = 足臨泣（瀉）；小腸虛，補母瀉官；膀胱經水穴 = 足通谷（瀉）"},{"name":"前谷","method":"瀉","src":["P0795","P0799","P1130","P1133","P1150","P1600","P1616"],"basis":"D本經官穴(瀉)；小腸經水穴 = 前谷(瀉)；小腸虛；本=陽土，母=陽火，官=陽木；胃經木穴 = 陷谷（瀉）；小腸虛，補母瀉官；小腸經水穴 = 前谷（瀉）"}]}]},{"id":"spleen-excess","title":"脾實","meridian":"spleen","state":"實","range":"P0800–P0927","roles":[{"layer":"main","name":"足太陰脾經","state":"實","points":[{"name":"大敦","method":"補","src":["P0814","P0818"],"basis":"A官經官穴(補)；肝經木穴 = 大敦(補)"},{"name":"隱白","method":"補","src":["P0819","P0823","P0484","P0486","P0488","P0224","P0226","P0227","P0821","P1311","P1312","P1314"],"basis":"B本經官穴(補)；脾經木穴 = 隱白(補)；B本經官穴(補)；本經官穴 = 本經土穴= 脾經土穴；脾經土穴 = 太白(補)；B 本經官穴(補)；五輸穴口訣: 隱白大都太白脾，商丘陰陵泉要知。；本經官穴 = 本經木穴 = 隱白(補)；本經官穴 = 脾經木穴；B 本經官穴（補）；本經官穴 = 本經木穴 = 脾經木穴；脾經木穴 = 隱白（補）"},{"name":"經渠","method":"瀉","src":["P0824","P0828"],"basis":"C子經子穴(瀉)；肺經金穴 = 經渠(瀉)"},{"name":"商丘","method":"瀉","src":["P0829","P0833"],"basis":"D本經子穴(瀉)；本經金穴 = 商丘(瀉)"}]},{"layer":"same","name":"手陽明大腸經","state":"虛","points":[{"name":"足三里","method":"補","src":["P0841","P0845"],"basis":"A母經母穴(補)；胃經土穴 = 足三里(補)"},{"name":"曲池","method":"補","src":["P0846","P0850"],"basis":"B本經母穴(補)；大腸經土穴 = 曲池(補)"},{"name":"陽谷","method":"瀉","src":["P0851","P0855"],"basis":"C官經官穴(瀉)；小腸經火穴 = 陽谷(瀉)"},{"name":"陽溪","method":"瀉","src":["P0856","P0860"],"basis":"D本經官穴(瀉)；大腸經火穴 = 陽溪(瀉)"}]},{"layer":"paired","name":"足陽明胃經","state":"虛","points":[{"name":"陽谷","method":"補","src":["P0868","P0872"],"basis":"A母經母穴(補)；小腸經火穴 = 陽谷(補)"},{"name":"解溪","method":"補","src":["P0873","P0877"],"basis":"B本經母穴(補)；胃經火穴 = 解溪(補)"},{"name":"足臨泣","method":"瀉","src":["P0878","P0882"],"basis":"C官經官穴(瀉)；膽經木穴 = 足臨泣(瀉)"},{"name":"陷谷","method":"瀉","src":["P0883","P0887"],"basis":"D本經官穴(瀉)；胃經木穴 = 陷谷(瀉)"}]},{"layer":"divergent","name":"手太陽小腸經","state":"實","points":[{"name":"足通谷","method":"補","src":["P0915","P0919"],"basis":"A官經官穴(補)；膀胱經水穴 = 足通谷(補)"},{"name":"前谷","method":"補","src":["P0920","P0923"],"basis":"B本經官穴(補)；小腸經水穴 = 前谷(補)"},{"name":"足三里","method":"瀉","src":["P0924","P0925"],"basis":"C子經子穴(瀉)；子經子穴 = 子經土穴 = 胃經土穴厲兌內庭陷谷胃，衝陽解溪三里隨。胃經土穴 = 足三里（瀉）"},{"name":"小海","method":"瀉","src":["P0926","P0927"],"basis":"D本經子穴(瀉)；本經子穴 = 本經土穴 = 小腸經土穴少澤前谷後溪腕，陽谷小海小腸經。小腸經土穴 = 小海（瀉）"}]}]},{"id":"heart-deficiency","title":"心虛","meridian":"heart","state":"虛","range":"P0928–P1024","roles":[{"layer":"main","name":"手少陰心經","state":"虛","points":[{"name":"大敦","method":"補","src":["P0939","P0942"],"basis":"A 母經母穴（補）；肝經木穴 = 大敦（補）"},{"name":"少衝","method":"補","src":["P0943","P0946"],"basis":"B 本經母穴（補）；心經木穴 = 少衝（補）"},{"name":"陰谷","method":"瀉","src":["P0947","P0950"],"basis":"C 官經官穴（瀉）；腎經水穴 = 陰谷（瀉）"},{"name":"曲澤","method":"瀉","src":["P0951","P0954"],"basis":"D 本經官穴（瀉）；心包經水穴 = 曲澤（瀉）"}]},{"layer":"same","name":"足太陽膀胱經","state":"實","points":[{"name":"足三里","method":"補","src":["P0961","P0964"],"basis":"A 官經官穴（補）；胃經土穴 = 足三里（補）"},{"name":"委中","method":"補","src":["P0965","P0968"],"basis":"B 本經官穴（補）；膀胱經土穴 = 委中（補）"},{"name":"足臨泣","method":"瀉","src":["P0969","P0972"],"basis":"C 子經子穴（瀉）；膽經木穴 = 足臨泣（瀉）"},{"name":"束骨","method":"瀉","src":["P0973","P0976"],"basis":"D 本經子穴（瀉）；膀胱經木穴 = 束骨（瀉）"}]},{"layer":"paired","name":"手太陽小腸經","state":"實","points":[{"name":"足通谷","method":"補","src":["P0983","P0986"],"basis":"A 官經官穴（補）；膀胱經水穴 = 足通谷（補）"},{"name":"前谷","method":"補","src":["P0987","P0990"],"basis":"B 本經官穴（補）；小腸經水穴 = 前谷（補）"},{"name":"足三里","method":"瀉","src":["P0991","P0994"],"basis":"C 子經子穴（瀉）；胃經土穴 = 足三里（瀉）"},{"name":"小海","method":"瀉","src":["P0995","P0998"],"basis":"D 本經子穴（瀉）；小腸經土穴 = 小海（瀉）"}]},{"layer":"divergent","name":"足少陽膽經","state":"虛","points":[{"name":"足通谷","method":"補","src":["P1009","P1012"],"basis":"A 母經母穴（補）；膀胱經水穴 = 足通谷（補）"},{"name":"俠溪","method":"補","src":["P1013","P1016"],"basis":"B 本經母穴（補）；膽經水穴 = 俠溪（補）"},{"name":"商陽","method":"瀉","src":["P1017","P1020"],"basis":"C 官經官穴（瀉）；大腸經金穴 = 商陽（瀉）"},{"name":"足竅陰","method":"瀉","src":["P1021","P1024"],"basis":"D 本經官穴（瀉）；膽經金穴 = 足竅陰（瀉）"}]}]},{"id":"heart-excess","title":"心實","meridian":"heart","state":"實","range":"P1025–P1127","roles":[{"layer":"main","name":"手少陰心經","state":"實","points":[{"name":"陰谷","method":"補","src":["P1037","P1040"],"basis":"A 官經官穴（補）；腎經水穴 = 陰谷（補）"},{"name":"少海","method":"補","src":["P1041","P1044"],"basis":"B 本經官穴（補）；心經水穴 = 少海（補）"},{"name":"太白","method":"瀉","src":["P1045","P1048"],"basis":"C 子經子穴（瀉）；脾經土穴 = 太白（瀉）"},{"name":"大陵","method":"瀉","src":["P1049","P1053"],"basis":"D 本經子穴（瀉）；心包經土穴 = 大陵（瀉）"}]},{"layer":"same","name":"足太陽膀胱經","state":"虛","points":[{"name":"商陽","method":"補","src":["P1063","P1066"],"basis":"A 母經母穴（補）；大腸經金穴 = 商陽（補）"},{"name":"至陰","method":"補","src":["P1067","P1070"],"basis":"B 本經母穴（補）；膀胱經金穴 = 至陰（補）"},{"name":"足三里","method":"瀉","src":["P1071","P1074"],"basis":"C 官經官穴（瀉）；胃經土穴 = 足三里（瀉）"},{"name":"委中","method":"瀉","src":["P1075","P1078"],"basis":"D 本經官穴（瀉）；膀胱經土穴 = 委中（瀉）"}]},{"layer":"paired","name":"手太陽小腸經","state":"虛","points":[{"name":"足臨泣","method":"補","src":["P1085","P1088","P1130","P1133","P1138","P1600","P1604"],"basis":"A 母經母穴（補）；膽經木穴 = 足臨泣（補）；小腸虛；本=陽土，母=陽火，官=陽木；小腸經火穴 = 陽谷（補）；小腸虛，補母瀉官；膽經木穴 = 足臨泣（補）"},{"name":"後溪","method":"補","src":["P1089","P1092","P1130","P1133","P1142","P1600","P1608"],"basis":"B 本經母穴（補）；小腸經木穴 = 後溪（補）；小腸虛；本=陽土，母=陽火，官=陽木；胃經火穴 = 解溪（補）；小腸虛，補母瀉官；小腸經木穴 = 後溪（補）"},{"name":"足通谷","method":"瀉","src":["P1093","P1096","P1130","P1133","P1146","P1600","P1612"],"basis":"C 官經官穴（瀉）；膀胱經水穴 = 足通谷（瀉）；小腸虛；本=陽土，母=陽火，官=陽木；膽經木穴 = 足臨泣（瀉）；小腸虛，補母瀉官；膀胱經水穴 = 足通谷（瀉）"},{"name":"前谷","method":"瀉","src":["P1097","P1100","P1130","P1133","P1150","P1600","P1616"],"basis":"D 本經官穴（瀉）；小腸經水穴 = 前谷（瀉）；小腸虛；本=陽土，母=陽火，官=陽木；胃經木穴 = 陷谷（瀉）；小腸虛，補母瀉官；小腸經水穴 = 前谷（瀉）"}]},{"layer":"divergent","name":"足少陽膽經","state":"實","points":[{"name":"商陽","method":"補","src":["P1113","P1116"],"basis":"A 官經官穴（補）；大腸經金穴 = 商陽（補）"},{"name":"足竅陰","method":"補","src":["P1117","P1120"],"basis":"B 本經官穴（補）；膽經金穴 = 足竅陰（補）"},{"name":"陽谷","method":"瀉","src":["P1121","P1124"],"basis":"C 子經子穴（瀉）；小腸經火穴 = 陽谷（瀉）"},{"name":"陽輔","method":"瀉","src":["P1121","P1125","P1126","P1127","P1128","P2105","P2106","P2107","P2108"],"basis":"C 子經子穴（瀉）；D 本經子穴（瀉）；本經子穴 = 本經火穴 = 膽經火穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；小腸虛；D 本經子穴（瀉）；本經子穴 = 本經火穴 = 膽經火穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經火穴 = 陽輔（瀉）"}]}]},{"id":"small-intestine-deficiency","title":"小腸虛","meridian":"small-intestine","state":"虛","range":"P1128–P1224","roles":[{"layer":"main","name":"手太陽小腸經","state":"虛","points":[{"name":"足臨泣","method":"補","src":["P1135","P1138","P1133","P1088"],"basis":"A 母經母穴（補）；小腸經火穴 = 陽谷（補）；本=陽土，母=陽火，官=陽木；膽經木穴 = 足臨泣（補）"},{"name":"後溪","method":"補","src":["P1139","P1142","P1133","P1092"],"basis":"B 本經母穴（補）；胃經火穴 = 解溪（補）；本=陽土，母=陽火，官=陽木；小腸經木穴 = 後溪（補）"},{"name":"足通谷","method":"瀉","src":["P1143","P1146","P1133","P1096"],"basis":"C 官經官穴（瀉）；膽經木穴 = 足臨泣（瀉）；本=陽土，母=陽火，官=陽木；膀胱經水穴 = 足通谷（瀉）"},{"name":"前谷","method":"瀉","src":["P1147","P1150","P1133","P1100"],"basis":"D 本經官穴（瀉）；胃經木穴 = 陷谷（瀉）；本=陽土，母=陽火，官=陽木；小腸經水穴 = 前谷（瀉）"}]},{"layer":"same","name":"足少陰腎經","state":"實","points":[{"name":"太白","method":"補","src":["P1158","P1161"],"basis":"A 官經官穴（補）；脾經土穴 = 太白（補）"},{"name":"太溪","method":"補","src":["P1162","P1165"],"basis":"B 本經官穴（補）；腎經土穴 = 太溪（補）"},{"name":"大敦","method":"瀉","src":["P1166","P1169"],"basis":"C 子經子穴（瀉）；肝經木穴 = 大敦（瀉）"},{"name":"湧泉","method":"瀉","src":["P1170","P1173"],"basis":"D 本經子穴（瀉）；腎經木穴 = 湧泉（瀉）"}]},{"layer":"paired","name":"手少陰心經","state":"實","points":[{"name":"陰谷","method":"補","src":["P1181","P1184"],"basis":"A 官經官穴（補）；腎經水穴 = 陰谷（補）"},{"name":"少海","method":"補","src":["P1185","P1188"],"basis":"B 本經官穴（補）；心經水穴 = 少海（補）"},{"name":"太白","method":"瀉","src":["P1189","P1192"],"basis":"C 子經子穴（瀉）；脾經土穴 = 太白（瀉）"},{"name":"大陵","method":"瀉","src":["P1193","P1197"],"basis":"D 本經子穴（瀉）；心包經土穴 = 大陵（瀉）"}]},{"layer":"divergent","name":"足太陰脾經","state":"虛","points":[{"name":"少府","method":"補","src":["P1209","P1212"],"basis":"A 母經母穴（補）；心經火穴 = 少府（補）"},{"name":"大都","method":"補","src":["P1213","P1216"],"basis":"B 本經母穴（補）；脾經火穴 = 大都（補）"},{"name":"大敦","method":"瀉","src":["P1217","P1220"],"basis":"C 官經官穴（瀉）；肝經木穴 = 大敦（瀉）"},{"name":"隱白","method":"瀉","src":["P1221","P1224"],"basis":"D 本經官穴（瀉）；脾經木穴 = 隱白（瀉）"}]}]},{"id":"small-intestine-excess","title":"小腸實","meridian":"small-intestine","state":"實","range":"P1225–P1322","roles":[{"layer":"main","name":"手太陽小腸經","state":"實","points":[{"name":"足通谷","method":"補","src":["P1231","P1234"],"basis":"A 官經官穴（補）；膀胱經水穴 = 足通谷（補）"},{"name":"前谷","method":"補","src":["P1235","P1238"],"basis":"B 本經官穴（補）；小腸經水穴 = 前谷（補）"},{"name":"足三里","method":"瀉","src":["P1239","P1242"],"basis":"C 子經子穴（瀉）；胃經土穴 = 足三里（瀉）"},{"name":"小海","method":"瀉","src":["P1243","P1246"],"basis":"D 本經子穴（瀉）；小腸經土穴 = 小海（瀉）"}]},{"layer":"same","name":"足少陰腎經","state":"虛","points":[{"name":"經渠","method":"補","src":["P1254","P1257"],"basis":"A 母經母穴（補）；肺經金穴 = 經渠（補）"},{"name":"復溜","method":"補","src":["P1258","P1261"],"basis":"B 本經母穴（補）；腎經金穴 = 復溜（補）"},{"name":"太白","method":"瀉","src":["P1262","P1265"],"basis":"C 官經官穴（瀉）；脾經土穴 = 太白（瀉）"},{"name":"太溪","method":"瀉","src":["P1266","P1269"],"basis":"D 本經官穴（瀉）；腎經土穴 = 太溪（瀉）"}]},{"layer":"paired","name":"手少陰心經","state":"虛","points":[{"name":"大敦","method":"補","src":["P1278","P1281"],"basis":"A 母經母穴（補）；肝經木穴 = 大敦（補）"},{"name":"少衝","method":"補","src":["P1282","P1285"],"basis":"B 本經母穴（補）；心經木穴 = 少衝（補）"},{"name":"陰谷","method":"瀉","src":["P1286","P1289"],"basis":"C 官經官穴（瀉）；腎經水穴 = 陰谷（瀉）"},{"name":"曲澤","method":"瀉","src":["P1290","P1294"],"basis":"D 本經官穴（瀉）；心包經水穴 = 曲澤（瀉）"}]},{"layer":"divergent","name":"足太陰脾經","state":"實","points":[{"name":"大敦","method":"補","src":["P1307","P1310"],"basis":"A 官經官穴（補）；肝經木穴 = 大敦（補）"},{"name":"隱白","method":"補","src":["P1311","P1314","P0484","P0486","P0488","P0224","P0226","P0227","P0819","P0821","P0823","P1312"],"basis":"B 本經官穴（補）；脾經木穴 = 隱白（補）；B本經官穴(補)；本經官穴 = 本經土穴= 脾經土穴；脾經土穴 = 太白(補)；B 本經官穴(補)；五輸穴口訣: 隱白大都太白脾，商丘陰陵泉要知。；本經官穴 = 本經木穴 = 隱白(補)；B本經官穴(補)；本經官穴 = 脾經木穴；脾經木穴 = 隱白(補)；本經官穴 = 本經木穴 = 脾經木穴"},{"name":"經渠","method":"瀉","src":["P1315","P1318"],"basis":"C 子經子穴（瀉）；肺經金穴 = 經渠（瀉）"},{"name":"商丘","method":"瀉","src":["P1319","P1322"],"basis":"D 本經子穴（瀉）；脾經金穴 = 商丘（瀉）"}]}]},{"id":"bladder-deficiency","title":"膀胱虛","meridian":"bladder","state":"虛","range":"P1324–P1408","roles":[{"layer":"main","name":"足太陽膀胱經","state":"虛","points":[{"name":"商陽","method":"補","src":["P1330","P1331","P1332","P1333"],"basis":"A 母經母穴（補）；母經母穴 = 母經金穴 = 大腸經金穴；商陽二三間合谷，陽溪曲池大腸經。；大腸經金穴 = 商陽（補）"},{"name":"至陰","method":"補","src":["P1334","P1335","P1336","P1337"],"basis":"B 本經母穴（補）；本經母穴 = 本經金穴 = 膀胱經金穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經金穴 = 至陰（補）"},{"name":"足三里","method":"瀉","src":["P1338","P1339","P1340","P1341"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（瀉）"},{"name":"委中","method":"瀉","src":["P1342","P1343","P1344","P1345"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經土穴 = 膀胱經土穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經土穴 = 委中（瀉）"}]},{"layer":"same","name":"手少陰心經","state":"實","points":[{"name":"陰谷","method":"補","src":["P1350","P1351","P1352","P1353"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（補）"},{"name":"少海","method":"補","src":["P1354","P1355","P1356","P1357"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 心經水穴；少衝少府神門心，靈道少海心經尋。；心經水穴 = 少海（補）"},{"name":"太白","method":"瀉","src":["P1358","P1359","P1360","P1361"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（瀉）"},{"name":"大陵","method":"瀉","src":["P1362","P1363","P1364","P1365","P1366"],"basis":"D 本經子穴（瀉）；本經子穴原應 = 本經土穴 = 心經土穴；；因所瀉經絡為心經，替換為心包經。；中衝勞宮大陵包，間使曲澤心包道。；心包經土穴 = 大陵（瀉）"}]},{"layer":"paired","name":"足少陰腎經","state":"實","points":[{"name":"太白","method":"補","src":["P1371","P1372","P1373","P1374"],"basis":"A 官經官穴（補）；官經官穴 = 官經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（補）"},{"name":"太溪","method":"補","src":["P1375","P1376","P1377","P1378"],"basis":"B 本經官穴（補）；本經官穴 = 本經土穴 = 腎經土穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經土穴 = 太溪（補）"},{"name":"大敦","method":"瀉","src":["P1379","P1380","P1381","P1382"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經木穴 = 肝經木穴；大敦行間太衝中，曲泉肝經屬木行。；肝經木穴 = 大敦（瀉）"},{"name":"湧泉","method":"瀉","src":["P1383","P1384","P1385","P1386"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經木穴 = 腎經木穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經木穴 = 湧泉（瀉）"}]},{"layer":"divergent","name":"手太陰肺經","state":"虛","points":[{"name":"太白","method":"補","src":["P1392","P1393","P1394","P1395"],"basis":"A 母經母穴（補）；母經母穴 = 母經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（補）"},{"name":"太淵","method":"補","src":["P1396","P1397","P1398","P1399"],"basis":"B 本經母穴（補）；本經母穴 = 本經土穴 = 肺經土穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經土穴 = 太淵（補）"},{"name":"勞宮","method":"瀉","src":["P1400","P1401","P1402","P1403","P1404"],"basis":"C 官經官穴（瀉）；官經官穴原應 = 官經火穴 = 心經火穴；；因所瀉經絡為心經，替換為心包經。；中衝勞宮大陵包，間使曲澤心包道。；心包經火穴 = 勞宮（瀉）"},{"name":"魚際","method":"瀉","src":["P1405","P1406","P1407","P1408"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經火穴 = 肺經火穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經火穴 = 魚際（瀉）"}]}]},{"id":"bladder-excess","title":"膀胱實","meridian":"bladder","state":"實","range":"P1410–P1494","roles":[{"layer":"main","name":"足太陽膀胱經","state":"實","points":[{"name":"足三里","method":"補","src":["P1414","P1415","P1416","P1417"],"basis":"A 官經官穴（補）；官經官穴 = 官經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（補）"},{"name":"委中","method":"補","src":["P1418","P1419","P1420","P1421"],"basis":"B 本經官穴（補）；本經官穴 = 本經土穴 = 膀胱經土穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經土穴 = 委中（補）"},{"name":"足臨泣","method":"瀉","src":["P1422","P1423","P1424","P1425"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（瀉）"},{"name":"束骨","method":"瀉","src":["P1426","P1427","P1428","P1429"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經木穴 = 膀胱經木穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經木穴 = 束骨（瀉）"}]},{"layer":"same","name":"手少陰心經","state":"虛","points":[{"name":"大敦","method":"補","src":["P1433","P1434","P1435","P1436"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 肝經木穴；大敦行間太衝中，曲泉肝經屬木行。；肝經木穴 = 大敦（補）"},{"name":"少衝","method":"補","src":["P1437","P1438","P1439","P1440"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 心經木穴；少衝少府神門心，靈道少海心經尋。；心經木穴 = 少衝（補）"},{"name":"陰谷","method":"瀉","src":["P1441","P1442","P1443","P1444"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（瀉）"},{"name":"曲澤","method":"瀉","src":["P1445","P1446","P1447","P1448","P1449"],"basis":"D 本經官穴（瀉）；本經官穴原應 = 本經水穴 = 心經水穴；；因所瀉經絡為心經，替換為心包經。；中衝勞宮大陵包，間使曲澤心包道。；心包經水穴 = 曲澤（瀉）"}]},{"layer":"paired","name":"足少陰腎經","state":"虛","points":[{"name":"經渠","method":"補","src":["P1455","P1456","P1457","P1458"],"basis":"A 母經母穴（補）；母經母穴 = 母經金穴 = 肺經金穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經金穴 = 經渠（補）"},{"name":"復溜","method":"補","src":["P1459","P1460","P1461","P1462"],"basis":"B 本經母穴（補）；本經母穴 = 本經金穴 = 腎經金穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經金穴 = 復溜（補）"},{"name":"太白","method":"瀉","src":["P1463","P1464","P1465","P1466"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（瀉）"},{"name":"太溪","method":"瀉","src":["P1467","P1468","P1469","P1470"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經土穴 = 腎經土穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經土穴 = 太溪（瀉）"}]},{"layer":"divergent","name":"手太陰肺經","state":"實","points":[{"name":"少府","method":"補","src":["P1479","P1480","P1481","P1482"],"basis":"A 官經官穴（補）；官經官穴 = 官經火穴 = 心經火穴；少衝少府神門心，靈道少海心經尋。；心經火穴 = 少府（補）"},{"name":"魚際","method":"補","src":["P1483","P1484","P1485","P1486"],"basis":"B 本經官穴（補）；本經官穴 = 本經火穴 = 肺經火穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經火穴 = 魚際（補）"},{"name":"陰谷","method":"瀉","src":["P1487","P1488","P1489","P1490"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（瀉）"},{"name":"尺澤","method":"瀉","src":["P1491","P1492","P1493","P1494"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經水穴 = 肺經水穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經水穴 = 尺澤（瀉）"}]}]},{"id":"kidney-deficiency","title":"腎虛","meridian":"kidney","state":"虛","range":"P1495–P1577","roles":[{"layer":"main","name":"足少陰腎經","state":"虛","points":[{"name":"經渠","method":"補","src":["P1498","P1499","P1500","P1501"],"basis":"A 母經母穴（補）；母經母穴 = 母經金穴 = 肺經金穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經金穴 = 經渠（補）"},{"name":"復溜","method":"補","src":["P1502","P1503","P1504","P1505"],"basis":"B 本經母穴（補）；本經母穴 = 本經金穴 = 腎經金穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經金穴 = 復溜（補）"},{"name":"太白","method":"瀉","src":["P1506","P1507","P1508","P1509"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（瀉）"},{"name":"太溪","method":"瀉","src":["P1510","P1511","P1512","P1513"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經土穴 = 腎經土穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經土穴 = 太溪（瀉）"}]},{"layer":"same","name":"手太陽小腸經","state":"實","points":[{"name":"足通谷","method":"補","src":["P1518","P1519","P1520","P1521"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（補）"},{"name":"前谷","method":"補","src":["P1522","P1523","P1524","P1525"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 小腸經水穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經水穴 = 前谷（補）"},{"name":"足三里","method":"瀉","src":["P1526","P1527","P1528","P1529"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（瀉）"},{"name":"小海","method":"瀉","src":["P1530","P1531","P1532","P1533"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經土穴 = 小腸經土穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經土穴 = 小海（瀉）"}]},{"layer":"paired","name":"足太陽膀胱經","state":"實","points":[{"name":"足三里","method":"補","src":["P1537","P1538","P1539","P1540"],"basis":"A 官經官穴（補）；官經官穴 = 官經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（補）"},{"name":"委中","method":"補","src":["P1541","P1542","P1543","P1544"],"basis":"B 本經官穴（補）；本經官穴 = 本經土穴 = 膀胱經土穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經土穴 = 委中（補）"},{"name":"足臨泣","method":"瀉","src":["P1545","P1546","P1547","P1548"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（瀉）"},{"name":"束骨","method":"瀉","src":["P1549","P1550","P1551","P1552"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經木穴 = 膀胱經木穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經木穴 = 束骨（瀉）"}]},{"layer":"divergent","name":"手少陽三焦經","state":"虛","points":[{"name":"足臨泣","method":"補","src":["P1562","P1563","P1564","P1565"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（補）"},{"name":"中渚","method":"補","src":["P1566","P1567","P1568","P1569","P1840","P1841","P1842","P1843"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 小腸經木穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經木穴 = 後溪（補）；B 本經母穴（補）；本經母穴 = 本經木穴 = 三焦經木穴；關衝液門中渚焦，陽池支溝天井高。；三焦經木穴 = 中渚（補）"},{"name":"足通谷","method":"瀉","src":["P1570","P1571","P1572","P1573"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（瀉）"},{"name":"液門","method":"瀉","src":["P1574","P1575","P1576","P1577","P1848","P1849","P1850","P1851"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經水穴 = 小腸經水穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經水穴 = 前谷（瀉）；D 本經官穴（瀉）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井高。；三焦經水穴 = 液門（瀉）"}]}]},{"id":"kidney-excess","title":"腎實","meridian":"kidney","state":"實","range":"P1579–P1662","roles":[{"layer":"main","name":"足少陰腎經","state":"實","points":[{"name":"太白","method":"補","src":["P1582","P1583","P1584","P1585"],"basis":"A 官經官穴（補）；官經官穴 = 官經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（補）"},{"name":"太溪","method":"補","src":["P1586","P1587","P1588","P1589"],"basis":"B 本經官穴（補）；本經官穴 = 本經土穴 = 腎經土穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經土穴 = 太溪（補）"},{"name":"大敦","method":"瀉","src":["P1590","P1591","P1592","P1593"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經木穴 = 肝經木穴；大敦行間太衝中，曲泉肝經屬木行。；肝經木穴 = 大敦（瀉）"},{"name":"湧泉","method":"瀉","src":["P1594","P1595","P1596","P1597"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經木穴 = 腎經木穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經木穴 = 湧泉（瀉）"}]},{"layer":"same","name":"手太陽小腸經","state":"虛","points":[{"name":"足臨泣","method":"補","src":["P1601","P1602","P1603","P1604"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（補）"},{"name":"後溪","method":"補","src":["P1605","P1606","P1607","P1608"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 小腸經木穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經木穴 = 後溪（補）"},{"name":"足通谷","method":"瀉","src":["P1609","P1610","P1611","P1612"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（瀉）"},{"name":"前谷","method":"瀉","src":["P1613","P1614","P1615","P1616"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經水穴 = 小腸經水穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經水穴 = 前谷（瀉）"}]},{"layer":"paired","name":"足太陽膀胱經","state":"虛","points":[{"name":"商陽","method":"補","src":["P1622","P1623","P1624","P1625"],"basis":"A 母經母穴（補）；母經母穴 = 母經金穴 = 大腸經金穴；商陽二三間合谷，陽溪曲池大腸經。；大腸經金穴 = 商陽（補）"},{"name":"至陰","method":"補","src":["P1626","P1627","P1628","P1629"],"basis":"B 本經母穴（補）；本經母穴 = 本經金穴 = 膀胱經金穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經金穴 = 至陰（補）"},{"name":"足三里","method":"瀉","src":["P1630","P1631","P1632","P1633"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（瀉）"},{"name":"委中","method":"瀉","src":["P1634","P1635","P1636","P1637"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經土穴 = 膀胱經土穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經土穴 = 委中（瀉）"}]},{"layer":"divergent","name":"手少陽三焦經","state":"實","points":[{"name":"足通谷","method":"補","src":["P1647","P1648","P1649","P1650"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（補）"},{"name":"液門","method":"補","src":["P1651","P1652","P1653","P1654"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井消。；三焦經水穴 = 液門（補）"},{"name":"足三里","method":"瀉","src":["P1655","P1656","P1657","P1658"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（瀉）"},{"name":"天井","method":"瀉","src":["P1659","P1660","P1661","P1662"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經土穴 = 三焦經土穴；關衝液門中渚焦，陽池支溝天井消。；三焦經土穴 = 天井（瀉）"}]}]},{"id":"pericardium-deficiency","title":"心包虛","meridian":"pericardium","state":"虛","range":"P1663–P1745","roles":[{"layer":"main","name":"手厥陰心包經","state":"虛","points":[{"name":"大敦","method":"補","src":["P1667","P1668","P1669","P1670"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 肝經木穴；大敦行間太衝中，曲泉肝經屬木行。；肝經木穴 = 大敦（補）"},{"name":"中衝","method":"補","src":["P1671","P1672","P1673","P1674"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 心包經木穴；中衝勞宮大陵包，間使曲澤心包道。；心包經木穴 = 中衝（補）"},{"name":"陰谷","method":"瀉","src":["P1675","P1676","P1677","P1678"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（瀉）"},{"name":"曲澤","method":"瀉","src":["P1679","P1680","P1681","P1682"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經水穴 = 心包經水穴；中衝勞宮大陵包，間使曲澤心包道。；心包經水穴 = 曲澤（瀉）"}]},{"layer":"same","name":"足少陽膽經","state":"實","points":[{"name":"商陽","method":"補","src":["P1687","P1688","P1689","P1690"],"basis":"A 官經官穴（補）；官經官穴 = 官經金穴 = 大腸經金穴；商陽二三間合谷，陽溪曲池大腸經。；大腸經金穴 = 商陽（補）"},{"name":"足竅陰","method":"補","src":["P1691","P1692","P1693","P1694"],"basis":"B 本經官穴（補）；本經官穴 = 本經金穴 = 膽經金穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經金穴 = 足竅陰（補）"},{"name":"陽谷","method":"瀉","src":["P1695","P1696","P1697","P1698"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經火穴 = 小腸經火穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經火穴 = 陽谷（瀉）"},{"name":"陽輔","method":"瀉","src":["P1699","P1700","P1701","P1702"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經火穴 = 膽經火穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經火穴 = 陽輔（瀉）"}]},{"layer":"paired","name":"手少陽三焦經","state":"實","points":[{"name":"足通谷","method":"補","src":["P1707","P1708","P1709","P1710"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（補）"},{"name":"液門","method":"補","src":["P1711","P1712","P1713","P1714"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井高。；三焦經水穴 = 液門（補）"},{"name":"足三里","method":"瀉","src":["P1715","P1716","P1717","P1718"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（瀉）"},{"name":"天井","method":"瀉","src":["P1719","P1720","P1721","P1722"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經土穴 = 三焦經土穴；關衝液門中渚焦，陽池支溝天井高。；三焦經土穴 = 天井（瀉）"}]},{"layer":"divergent","name":"足陽明胃經","state":"虛","points":[{"name":"陽谷","method":"補","src":["P1730","P1731","P1732","P1733"],"basis":"A 母經母穴（補）；母經母穴 = 母經火穴 = 小腸經火穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經火穴 = 陽谷（補）"},{"name":"解溪","method":"補","src":["P1734","P1735","P1736","P1737"],"basis":"B 本經母穴（補）；本經母穴 = 本經火穴 = 胃經火穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經火穴 = 解溪（補）"},{"name":"足臨泣","method":"瀉","src":["P1738","P1739","P1740","P1741"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（瀉）"},{"name":"陷谷","method":"瀉","src":["P1742","P1743","P1744","P1745"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經木穴 = 胃經木穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經木穴 = 陷谷（瀉）"}]}]},{"id":"pericardium-excess","title":"心包實","meridian":"pericardium","state":"實","range":"P1747–P1828","roles":[{"layer":"main","name":"手厥陰心包經","state":"實","points":[{"name":"陰谷","method":"補","src":["P1751","P1752","P1753","P1754"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（補）"},{"name":"曲澤","method":"補","src":["P1755","P1756","P1757","P1758"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 心包經水穴；中衝勞宮大陵包，間使曲澤心包道。；心包經水穴 = 曲澤（補）"},{"name":"太白","method":"瀉","src":["P1759","P1760","P1761","P1762"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（瀉）"},{"name":"大陵","method":"瀉","src":["P1763","P1764","P1765","P1766"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經土穴 = 心包經土穴；中衝勞宮大陵包，間使曲澤心包道。；心包經土穴 = 大陵（瀉）"}]},{"layer":"same","name":"足少陽膽經","state":"虛","points":[{"name":"足通谷","method":"補","src":["P1771","P1772","P1773","P1774"],"basis":"A 母經母穴（補）；母經母穴 = 母經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（補）"},{"name":"俠溪","method":"補","src":["P1775","P1776","P1777","P1778"],"basis":"B 本經母穴（補）；本經母穴 = 本經水穴 = 膽經水穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經水穴 = 俠溪（補）"},{"name":"商陽","method":"瀉","src":["P1779","P1780","P1781","P1782"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經金穴 = 大腸經金穴；商陽二三間合谷，陽溪曲池大腸經。；大腸經金穴 = 商陽（瀉）"},{"name":"足竅陰","method":"瀉","src":["P1783","P1784","P1785","P1786"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經金穴 = 膽經金穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經金穴 = 足竅陰（瀉）"}]},{"layer":"paired","name":"手少陽三焦經","state":"虛","points":[{"name":"足臨泣","method":"補","src":["P1791","P1792","P1793","P1794"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（補）"},{"name":"中渚","method":"補","src":["P1795","P1796","P1797","P1798"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 三焦經木穴；關衝液門中渚焦，陽池支溝天井高。；三焦經木穴 = 中渚（補）"},{"name":"足通谷","method":"瀉","src":["P1799","P1800","P1801","P1802"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（瀉）"},{"name":"液門","method":"瀉","src":["P1803","P1804","P1805","P1806"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井高。；三焦經水穴 = 液門（瀉）"}]},{"layer":"divergent","name":"足陽明胃經","state":"實","points":[{"name":"足臨泣","method":"補","src":["P1813","P1814","P1815","P1816"],"basis":"A 官經官穴（補）；官經官穴 = 官經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（補）"},{"name":"陷谷","method":"補","src":["P1817","P1818","P1819","P1820"],"basis":"B 本經官穴（補）；本經官穴 = 本經木穴 = 胃經木穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經木穴 = 陷谷（補）"},{"name":"商陽","method":"瀉","src":["P1821","P1822","P1823","P1824"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經金穴 = 大腸經金穴；商陽二三間合谷，陽溪曲池大腸經。；大腸經金穴 = 商陽（瀉）"},{"name":"厲兌","method":"瀉","src":["P1825","P1826","P1827","P1828"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經金穴 = 胃經金穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經金穴 = 厲兌（瀉）"}]}]},{"id":"triple-burner-deficiency","title":"三焦虛","meridian":"triple-burner","state":"虛","range":"P1832–P1915","roles":[{"layer":"main","name":"手少陽三焦經","state":"虛","points":[{"name":"足臨泣","method":"補","src":["P1836","P1837","P1838","P1839"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（補）"},{"name":"中渚","method":"補","src":["P1840","P1841","P1842","P1843"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 三焦經木穴；關衝液門中渚焦，陽池支溝天井高。；三焦經木穴 = 中渚（補）"},{"name":"足通谷","method":"瀉","src":["P1844","P1845","P1846","P1847"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（瀉）"},{"name":"液門","method":"瀉","src":["P1848","P1849","P1850","P1851"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井高。；三焦經水穴 = 液門（瀉）"}]},{"layer":"same","name":"足厥陰肝經","state":"實","points":[{"name":"經渠","method":"補","src":["P1856","P1857","P1858","P1859"],"basis":"A 官經官穴（補）；官經官穴 = 官經金穴 = 肺經金穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經金穴 = 經渠（補）"},{"name":"中封","method":"補","src":["P1860","P1861","P1862","P1863"],"basis":"B 本經官穴（補）；本經官穴 = 本經金穴 = 肝經金穴；大敦行間太衝中，曲泉肝經屬木行。；肝經金穴 = 中封（補）"},{"name":"勞宮","method":"瀉","src":["P1864","P1865","P1866","P1867","P1868"],"basis":"C 子經子穴（瀉）；子經子穴原應 = 子經火穴 = 心經火穴；；因所瀉經絡為心經，替換為心包經。；中衝勞宮大陵包，間使曲澤心包道。；心包經火穴 = 勞宮（瀉）"},{"name":"行間","method":"瀉","src":["P1869","P1870","P1871","P1872"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經火穴 = 肝經火穴；大敦行間太衝中，曲泉肝經屬木行。；肝經火穴 = 行間（瀉）"}]},{"layer":"paired","name":"手厥陰心包經","state":"實","points":[{"name":"陰谷","method":"補","src":["P1877","P1878","P1879","P1880"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（補）"},{"name":"曲澤","method":"補","src":["P1881","P1882","P1883","P1884"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 心包經水穴；中衝勞宮大陵包，間使曲澤心包道。；心包經水穴 = 曲澤（補）"},{"name":"太白","method":"瀉","src":["P1885","P1886","P1887","P1888"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（瀉）"},{"name":"大陵","method":"瀉","src":["P1889","P1890","P1891","P1892"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經土穴 = 心包經土穴；中衝勞宮大陵包，間使曲澤心包道。；心包經土穴 = 大陵（瀉）"}]},{"layer":"divergent","name":"足少陰腎經","state":"虛","points":[{"name":"經渠","method":"補","src":["P1900","P1901","P1902","P1903"],"basis":"A 母經母穴（補）；母經母穴 = 母經金穴 = 肺經金穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經金穴 = 經渠（補）"},{"name":"復溜","method":"補","src":["P1904","P1905","P1906","P1907"],"basis":"B 本經母穴（補）；本經母穴 = 本經金穴 = 腎經金穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經金穴 = 復溜（補）"},{"name":"太白","method":"瀉","src":["P1908","P1909","P1910","P1911"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（瀉）"},{"name":"太溪","method":"瀉","src":["P1912","P1913","P1914","P1915"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經土穴 = 腎經土穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經土穴 = 太溪（瀉）"}]}]},{"id":"triple-burner-excess","title":"三焦實","meridian":"triple-burner","state":"實","range":"P1917–P2000","roles":[{"layer":"main","name":"手少陽三焦經","state":"實","points":[{"name":"足通谷","method":"補","src":["P1921","P1922","P1923","P1924"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（補）"},{"name":"液門","method":"補","src":["P1925","P1926","P1927","P1928"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井高。；三焦經水穴 = 液門（補）"},{"name":"足三里","method":"瀉","src":["P1929","P1930","P1931","P1932"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（瀉）"},{"name":"天井","method":"瀉","src":["P1933","P1934","P1935","P1936"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經土穴 = 三焦經土穴；關衝液門中渚焦，陽池支溝天井高。；三焦經土穴 = 天井（瀉）"}]},{"layer":"same","name":"足厥陰肝經","state":"虛","points":[{"name":"陰谷","method":"補","src":["P1941","P1942","P1943","P1944"],"basis":"A 母經母穴（補）；母經母穴 = 母經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（補）"},{"name":"曲泉","method":"補","src":["P1945","P1946","P1947","P1948"],"basis":"B 本經母穴（補）；本經母穴 = 本經水穴 = 肝經水穴；大敦行間太衝中，曲泉肝經屬木行。；肝經水穴 = 曲泉（補）"},{"name":"經渠","method":"瀉","src":["P1949","P1950","P1951","P1952"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經金穴 = 肺經金穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經金穴 = 經渠（瀉）"},{"name":"中封","method":"瀉","src":["P1953","P1954","P1955","P1956"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經金穴 = 肝經金穴；大敦行間太衝中，曲泉肝經屬木行。；肝經金穴 = 中封（瀉）"}]},{"layer":"paired","name":"手厥陰心包經","state":"虛","points":[{"name":"大敦","method":"補","src":["P1962","P1963","P1964","P1965"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 肝經木穴；大敦行間太衝中，曲泉肝經屬木行。；肝經木穴 = 大敦（補）"},{"name":"中衝","method":"補","src":["P1966","P1967","P1968","P1969"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 心包經木穴；中衝勞宮大陵包，間使曲澤心包道。；心包經木穴 = 中衝（補）"},{"name":"陰谷","method":"瀉","src":["P1970","P1971","P1972","P1973"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（瀉）"},{"name":"曲澤","method":"瀉","src":["P1974","P1975","P1976","P1977"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經水穴 = 心包經水穴；中衝勞宮大陵包，間使曲澤心包道。；心包經水穴 = 曲澤（瀉）"}]},{"layer":"divergent","name":"足少陰腎經","state":"實","points":[{"name":"太白","method":"補","src":["P1986","P1987","P1988","P1989"],"basis":"A 官經官穴（補）；官經官穴 = 官經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（補）"},{"name":"太溪","method":"補","src":["P1990","P1991","P1992","P1993"],"basis":"B 本經官穴（補）；本經官穴 = 本經土穴 = 腎經土穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經土穴 = 太溪（補）"},{"name":"大敦","method":"瀉","src":["P1994","P1995","P1996","P1997"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經木穴 = 肝經木穴；大敦行間太衝中，曲泉肝經屬木行。；肝經木穴 = 大敦（瀉）"},{"name":"湧泉","method":"瀉","src":["P1998","P1999","P2000","P1594","P1595","P1596","P1597"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經木穴 = 腎經木穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；D 本經子穴（瀉）；本經子穴 = 本經木穴 = 腎經木穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經木穴 = 湧泉（瀉）"}]}]},{"id":"gallbladder-deficiency","title":"膽虛","meridian":"gallbladder","state":"虛","range":"P2002–P2087","roles":[{"layer":"main","name":"足少陽膽經","state":"虛","points":[{"name":"足通谷","method":"補","src":["P2006","P2007","P2008","P2009"],"basis":"A 母經母穴（補）；母經母穴 = 母經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（補）"},{"name":"俠溪","method":"補","src":["P2010","P2011","P2012","P2013"],"basis":"B 本經母穴（補）；本經母穴 = 本經水穴 = 膽經水穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經水穴 = 俠溪（補）"},{"name":"商陽","method":"瀉","src":["P2014","P2015","P2016","P2017"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經金穴 = 大腸經金穴；商陽二三間合谷，陽溪曲池大腸經。；大腸經金穴 = 商陽（瀉）"},{"name":"足竅陰","method":"瀉","src":["P2018","P2019","P2020","P2021"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經金穴 = 膽經金穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經金穴 = 足竅陰（瀉）"}]},{"layer":"same","name":"手厥陰心包經","state":"實","points":[{"name":"陰谷","method":"補","src":["P2026","P2027","P2028","P2029"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（補）"},{"name":"曲澤","method":"補","src":["P2030","P2031","P2032","P2033"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 心包經水穴；中衝勞宮大陵包，間使曲澤心包道。；心包經水穴 = 曲澤（補）"},{"name":"太白","method":"瀉","src":["P2034","P2035","P2036","P2037"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（瀉）"},{"name":"大陵","method":"瀉","src":["P2038","P2039","P2040","P2041"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經土穴 = 心包經土穴；中衝勞宮大陵包，間使曲澤心包道。；心包經土穴 = 大陵（瀉）"}]},{"layer":"paired","name":"足厥陰肝經","state":"實","points":[{"name":"經渠","method":"補","src":["P2047","P2048","P2049","P2050"],"basis":"A 官經官穴（補）；官經官穴 = 官經金穴 = 肺經金穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經金穴 = 經渠（補）"},{"name":"中封","method":"補","src":["P2051","P2052","P2053","P2054"],"basis":"B 本經官穴（補）；本經官穴 = 本經金穴 = 肝經金穴；大敦行間太衝中，曲泉肝經屬木行。；肝經金穴 = 中封（補）"},{"name":"勞宮","method":"瀉","src":["P2055","P2056","P2057","P2058","P2059"],"basis":"C 子經子穴（瀉）；子經子穴原應 = 子經火穴 = 心經火穴；；因所瀉經絡為心經，替換為心包經。；中衝勞宮大陵包，間使曲澤心包道。；心包經火穴 = 勞宮（瀉）"},{"name":"行間","method":"瀉","src":["P2060","P2061","P2062","P2063"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經火穴 = 肝經火穴；大敦行間太衝中，曲泉肝經屬木行。；肝經火穴 = 行間（瀉）"}]},{"layer":"divergent","name":"手少陰心經","state":"虛","points":[{"name":"大敦","method":"補","src":["P2071","P2072","P2073","P2074"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 肝經木穴；大敦行間太衝中，曲泉肝經屬木行。；肝經木穴 = 大敦（補）"},{"name":"少衝","method":"補","src":["P2075","P2076","P2077","P2078"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 心經木穴；少衝少府神門心，靈道少海心經尋。；心經木穴 = 少衝（補）"},{"name":"陰谷","method":"瀉","src":["P2079","P2080","P2081","P2082"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（瀉）"},{"name":"曲澤","method":"瀉","src":["P2083","P2084","P2085","P2086","P2087"],"basis":"D 本經官穴（瀉）；本經官穴原應 = 本經水穴 = 心經水穴；；因所瀉經絡為心經，替換為心包經。；中衝勞宮大陵包，間使曲澤心包道。；心包經水穴 = 曲澤（瀉）"}]}]},{"id":"gallbladder-excess","title":"膽實","meridian":"gallbladder","state":"實","range":"P2089–P2172","roles":[{"layer":"main","name":"足少陽膽經","state":"實","points":[{"name":"商陽","method":"補","src":["P2093","P2094","P2095","P2096"],"basis":"A 官經官穴（補）；官經官穴 = 官經金穴 = 大腸經金穴；商陽二三間合谷，陽溪曲池大腸經。；大腸經金穴 = 商陽（補）"},{"name":"足竅陰","method":"補","src":["P2097","P2098","P2099","P2100"],"basis":"B 本經官穴（補）；本經官穴 = 本經金穴 = 膽經金穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經金穴 = 足竅陰（補）"},{"name":"陽谷","method":"瀉","src":["P2101","P2102","P2103","P2104"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經火穴 = 小腸經火穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經火穴 = 陽谷（瀉）"},{"name":"陽輔","method":"瀉","src":["P2105","P2106","P2107","P2108"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經火穴 = 膽經火穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經火穴 = 陽輔（瀉）"}]},{"layer":"same","name":"手厥陰心包經","state":"虛","points":[{"name":"大敦","method":"補","src":["P2113","P2114","P2115","P2116"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 肝經木穴；大敦行間太衝中，曲泉肝經屬木行。；肝經木穴 = 大敦（補）"},{"name":"中衝","method":"補","src":["P2117","P2118","P2119","P2120"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 心包經木穴；中衝勞宮大陵包，間使曲澤心包道。；心包經木穴 = 中衝（補）"},{"name":"陰谷","method":"瀉","src":["P2121","P2122","P2123","P2124"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（瀉）"},{"name":"曲澤","method":"瀉","src":["P2125","P2126","P2127","P2128"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經水穴 = 心包經水穴；中衝勞宮大陵包，間使曲澤心包道。；心包經水穴 = 曲澤（瀉）"}]},{"layer":"paired","name":"足厥陰肝經","state":"虛","points":[{"name":"陰谷","method":"補","src":["P2133","P2134","P2135","P2136"],"basis":"A 母經母穴（補）；母經母穴 = 母經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（補）"},{"name":"曲泉","method":"補","src":["P2137","P2138","P2139","P2140"],"basis":"B 本經母穴（補）；本經母穴 = 本經水穴 = 肝經水穴；大敦行間太衝中，曲泉肝經屬木行。；肝經水穴 = 曲泉（補）"},{"name":"經渠","method":"瀉","src":["P2141","P2142","P2143","P2144"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經金穴 = 肺經金穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經金穴 = 經渠（瀉）"},{"name":"中封","method":"瀉","src":["P2145","P2146","P2147","P2148"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經金穴 = 肝經金穴；大敦行間太衝中，曲泉肝經屬木行。；肝經金穴 = 中封（瀉）"}]},{"layer":"divergent","name":"手少陰心經","state":"實","points":[{"name":"陰谷","method":"補","src":["P2156","P2157","P2158","P2159"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（補）"},{"name":"少海","method":"補","src":["P2160","P2161","P2162","P2163"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 心經水穴；少衝少府神門心，靈道少海心經尋。；心經水穴 = 少海（補）"},{"name":"太白","method":"瀉","src":["P2164","P2165","P2166","P2167"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 脾經土穴；隱白大都太白脾，商丘陰陵泉要知。；脾經土穴 = 太白（瀉）"},{"name":"大陵","method":"瀉","src":["P2168","P2169","P2170","P2171","P2172"],"basis":"D 本經子穴（瀉）；本經子穴原應 = 本經土穴 = 心經土穴；；因所瀉經絡為心經，替換為心包經。；中衝勞宮大陵包，間使曲澤心包道。；心包經土穴 = 大陵（瀉）"}]}]},{"id":"liver-deficiency","title":"肝虛","meridian":"liver","state":"虛","range":"P2174–P2258","roles":[{"layer":"main","name":"足厥陰肝經","state":"虛","points":[{"name":"陰谷","method":"補","src":["P2178","P2179","P2180","P2181"],"basis":"A 母經母穴（補）；母經母穴 = 母經水穴 = 腎經水穴；湧泉然谷太溪腎，復溜陰谷腎經尋。；腎經水穴 = 陰谷（補）"},{"name":"曲泉","method":"補","src":["P2182","P2183","P2184","P2185"],"basis":"B 本經母穴（補）；本經母穴 = 本經水穴 = 肝經水穴；大敦行間太衝中，曲泉肝經屬木行。；肝經水穴 = 曲泉（補）"},{"name":"經渠","method":"瀉","src":["P2186","P2187","P2188","P2189"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經金穴 = 肺經金穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經金穴 = 經渠（瀉）"},{"name":"中封","method":"瀉","src":["P2190","P2191","P2192","P2193"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經金穴 = 肝經金穴；大敦行間太衝中，曲泉肝經屬木行。；肝經金穴 = 中封（瀉）"}]},{"layer":"same","name":"手少陽三焦經","state":"實","points":[{"name":"足通谷","method":"補","src":["P2198","P2199","P2200","P2201"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（補）"},{"name":"液門","method":"補","src":["P2202","P2203","P2204","P2205"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井高。；三焦經水穴 = 液門（補）"},{"name":"足三里","method":"瀉","src":["P2206","P2207","P2208","P2209"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（瀉）"},{"name":"天井","method":"瀉","src":["P2210","P2211","P2212","P2213"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經土穴 = 三焦經土穴；關衝液門中渚焦，陽池支溝天井高。；三焦經土穴 = 天井（瀉）"}]},{"layer":"paired","name":"足少陽膽經","state":"實","points":[{"name":"商陽","method":"補","src":["P2219","P2220","P2221","P2222"],"basis":"A 官經官穴（補）；官經官穴 = 官經金穴 = 大腸經金穴；商陽二三間合谷，陽溪曲池大腸經。；大腸經金穴 = 商陽（補）"},{"name":"足竅陰","method":"補","src":["P2223","P2224","P2225","P2226"],"basis":"B 本經官穴（補）；本經官穴 = 本經金穴 = 膽經金穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經金穴 = 足竅陰（補）"},{"name":"陽谷","method":"瀉","src":["P2227","P2228","P2229","P2230"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經火穴 = 小腸經火穴；少澤前谷後溪腕，陽谷小海小腸經。；小腸經火穴 = 陽谷（瀉）"},{"name":"陽輔","method":"瀉","src":["P2231","P2232","P2233","P2234"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經火穴 = 膽經火穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經火穴 = 陽輔（瀉）"}]},{"layer":"divergent","name":"手少陽三焦經","state":"虛","points":[{"name":"足臨泣","method":"補","src":["P2243","P2244","P2245","P2246"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（補）"},{"name":"中渚","method":"補","src":["P2247","P2248","P2249","P2250"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 三焦經木穴；關衝液門中渚焦，陽池支溝天井高。；三焦經木穴 = 中渚（補）"},{"name":"足通谷","method":"瀉","src":["P2251","P2252","P2253","P2254"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（瀉）"},{"name":"液門","method":"瀉","src":["P2255","P2256","P2257","P2258"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井高。；三焦經水穴 = 液門（瀉）"}]}]},{"id":"liver-excess","title":"肝實","meridian":"liver","state":"實","range":"P2259–P2344","roles":[{"layer":"main","name":"足厥陰肝經","state":"實","points":[{"name":"經渠","method":"補","src":["P2263","P2264","P2265","P2266"],"basis":"A 官經官穴（補）；官經官穴 = 官經金穴 = 肺經金穴；少商魚際太淵肺，經渠尺澤肺相隨。；肺經金穴 = 經渠（補）"},{"name":"中封","method":"補","src":["P2267","P2268","P2269","P2270"],"basis":"B 本經官穴（補）；本經官穴 = 本經金穴 = 肝經金穴；大敦行間太衝中，曲泉肝經屬木行。；肝經金穴 = 中封（補）"},{"name":"勞宮","method":"瀉","src":["P2271","P2272","P2273","P2274","P2275"],"basis":"C 子經子穴（瀉）；子經子穴原應 = 子經火穴 = 心經火穴；；因所瀉經絡為心經，替換為心包經。；中衝勞宮大陵包，間使曲澤心包道。；心包經火穴 = 勞宮（瀉）"},{"name":"行間","method":"瀉","src":["P2276","P2277","P2278","P2279"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經火穴 = 肝經火穴；大敦行間太衝中，曲泉肝經屬木行。；肝經火穴 = 行間（瀉）"}]},{"layer":"same","name":"手少陽三焦經","state":"虛","points":[{"name":"足臨泣","method":"補","src":["P2284","P2285","P2286","P2287"],"basis":"A 母經母穴（補）；母經母穴 = 母經木穴 = 膽經木穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經木穴 = 足臨泣（補）"},{"name":"中渚","method":"補","src":["P2288","P2289","P2290","P2291"],"basis":"B 本經母穴（補）；本經母穴 = 本經木穴 = 三焦經木穴；關衝液門中渚焦，陽池支溝天井高。；三焦經木穴 = 中渚（補）"},{"name":"足通谷","method":"瀉","src":["P2292","P2293","P2294","P2295"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（瀉）"},{"name":"液門","method":"瀉","src":["P2296","P2297","P2298","P2299"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井高。；三焦經水穴 = 液門（瀉）"}]},{"layer":"paired","name":"足少陽膽經","state":"虛","points":[{"name":"足通谷","method":"補","src":["P2305","P2306","P2307","P2308"],"basis":"A 母經母穴（補）；母經母穴 = 母經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（補）"},{"name":"俠溪","method":"補","src":["P2309","P2310","P2311","P2312"],"basis":"B 本經母穴（補）；本經母穴 = 本經水穴 = 膽經水穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經水穴 = 俠溪（補）"},{"name":"商陽","method":"瀉","src":["P2313","P2314","P2315","P2316"],"basis":"C 官經官穴（瀉）；官經官穴 = 官經金穴 = 大腸經金穴；商陽二三間合谷，陽溪曲池大腸經。；大腸經金穴 = 商陽（瀉）"},{"name":"足竅陰","method":"瀉","src":["P2317","P2318","P2319","P2320"],"basis":"D 本經官穴（瀉）；本經官穴 = 本經金穴 = 膽經金穴；竅陰俠溪臨泣膽，丘墟陽輔陽陵泉。；膽經金穴 = 足竅陰（瀉）"}]},{"layer":"divergent","name":"手少陽三焦經","state":"實","points":[{"name":"足通谷","method":"補","src":["P2329","P2330","P2331","P2332"],"basis":"A 官經官穴（補）；官經官穴 = 官經水穴 = 膀胱經水穴；至陰通谷束京骨，崑崙委中膀胱經。；膀胱經水穴 = 足通谷（補）"},{"name":"液門","method":"補","src":["P2333","P2334","P2335","P2336"],"basis":"B 本經官穴（補）；本經官穴 = 本經水穴 = 三焦經水穴；關衝液門中渚焦，陽池支溝天井高。；三焦經水穴 = 液門（補）"},{"name":"足三里","method":"瀉","src":["P2337","P2338","P2339","P2340"],"basis":"C 子經子穴（瀉）；子經子穴 = 子經土穴 = 胃經土穴；厲兌內庭陷谷胃，衝陽解溪三里隨。；胃經土穴 = 足三里（瀉）"},{"name":"天井","method":"瀉","src":["P2341","P2342","P2343","P2344"],"basis":"D 本經子穴（瀉）；本經子穴 = 本經土穴 = 三焦經土穴；關衝液門中渚焦，陽池支溝天井高。；三焦經土穴 = 天井（瀉）"}]}]}]};
+const FANG = {"meta":{"name":"未收錄","version":""},"fang":[]};
+const LAYER = [["main", "本經"], ["same", "表裡同名經"], ["paired", "表裡經"], ["divergent", "別通經"]];
+const SITE = 'https://bengdex.github.io/acu-cards/?q=';
+const LNAME = Object.fromEntries(LAYER);
+const MNAME = Object.fromEntries(DATA.meridians.map(m=>[m.id,m.name]));
+const casesById = Object.fromEntries(DATA.cases.map(c=>[c.id,c]));
+document.getElementById('ver').textContent = DATA.meta.version;
+document.getElementById('ver2').textContent = DATA.meta.version;
+document.getElementById('src').textContent = DATA.meta.source;
+
+const main = document.getElementById('main');
+let view = 'm';
+
+function tidy(t){
+  return String(t||'').replace(/；{2,}/g,'；').replace(/^[；。\s]+|[；。\s]+$/g,'').replace(/。$/,'');
+}
+const S2T = {"临": "臨", "侠": "俠", "兑": "兌", "冲": "衝", "别": "別", "劳": "勞", "厉": "厲", "后": "後", "复": "復", "实": "實", "宫": "宮", "泻": "瀉", "泽": "澤", "涌": "湧", "渊": "淵", "窍": "竅", "经": "經", "肠": "腸", "肾": "腎", "胆": "膽", "虚": "虛", "补": "補", "辅": "輔", "门": "門", "间": "間", "阳": "陽", "阴": "陰", "际": "際", "隐": "隱", "鱼": "魚"};
+function norm(s){return Array.from(String(s||'')).map(c=>S2T[c]||c).join('').replace(/裡|裏/g,'里');}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function mth(m){return '<span class="mth '+(m==='補'?'bu':'xie')+'">'+m+'</span>';}
+function ptNames(c){const r=c.roles.find(r=>r.layer==='main');return r?r.points.map(p=>p.name+p.method).join('、'):'';}
+
+/* ---- 首頁：十二經 ---- */
+function renderMeridians(){
+  view='m'; setTab('tabM');
+  let h='<details class="rulebox" open><summary>共通邏輯：十二經都一樣，只有三層的「對應哪一經」不同</summary>'
+    + '<div class="rulebody">'
+    + '<p><b>本經四穴（每案固定 4 個角色）</b><br>'
+    + 'A 母經母穴（補）　B 本經母穴（補）　C 官經官穴（瀉）　D 本經官穴（瀉）<br>'
+    + '虛證重在 A、B 的補，實證重在 C、D 的瀉；同一案四個角色都會列出，方便對照。</p>'
+    + '<p><b>另三層（每經不同，這才是各經的差別）</b><br>'
+    + '表裡同名經：同名的另一條手／足經（如肺 ↔ 大腸）<br>'
+    + '表裡經：相表裡的那條經<br>'
+    + '別通經：該經別行相通之經<br>'
+    + '這三層的穴，照「母經母穴／本經母穴／官經官穴／本經官穴」同一套規則去落，所以換經只是換對應的經與穴。</p>'
+    + '<p>找穴時只要記住：<b>先定這條經的五行與母／官</b>，再看三層各自指向哪一條經，穴就出來了。</p>'
+    + '</div></details>'
+    + '<h2 class="sec">十二經 · 虛實兩案</h2><div class="grid">';
+  DATA.meridians.forEach(m=>{
+    const cs = DATA.cases.filter(c=>c.meridian===m.id);
+    h += '<div class="mcard"><h3>'+esc(m.name)+'<small>'+m.id+'</small></h3><div class="staterow">';
+    cs.forEach(c=>{
+      h += '<button class="stbtn" onclick="openCase(\''+c.id+'\')"><b>'+esc(c.title)+'</b>（'+c.state+'）'
+        + '<span class="mini">'+esc(ptNames(c))+'</span></button>';
+    });
+    h += '</div></div>';
+  });
+  h += '</div>';
+  main.innerHTML = h;
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ---- 單案 ---- */
+function openCase(id){
+  const c = casesById[id]; if(!c) return;
+  view='c';
+  const mi = DATA.meridians.findIndex(x=>x.id===c.meridian);
+  const prev = DATA.cases[(DATA.cases.indexOf(c)+DATA.cases.length-1)%DATA.cases.length];
+  const next = DATA.cases[(DATA.cases.indexOf(c)+1)%DATA.cases.length];
+  let h = '<div class="casehead"><h2>'+esc(c.title)+'　<span style="font-size:13px;color:#6b645b">'+c.state+'證</span></h2>'
+    + '<div class="meta">'+esc(MNAME[c.meridian])+'　｜　原稿 <code>'+c.range+'</code>　｜　四層共 '
+    + c.roles.reduce((n,r)=>n+r.points.length,0) + ' 穴</div>'
+    + '<div style="margin-top:8px;font-size:12.5px"><a class="top-link" href="#" onclick="renderMeridians();return false;">← 回十二經</a>'
+    + '　<a class="top-link" href="#" onclick="openCase(\''+prev.id+'\');return false;">上一案 '+esc(prev.title)+'</a>'
+    + '　<a class="top-link" href="#" onclick="openCase(\''+next.id+'\');return false;">下一案 '+esc(next.title)+' →</a></div></div>';
+
+  LAYER.forEach(([key,label])=>{
+    const r = c.roles.find(x=>x.layer===key); if(!r) return;
+    h += '<section class="layer"><div class="lh"><span class="tag">'+label+'</span>'
+      + '<span class="nm">'+esc(r.name)+'</span><span class="st">'+r.points.length+' 穴</span></div>';
+    r.points.forEach(p=>{
+      h += '<div class="pt"><button class="pn" onclick="openPoint(\''+p.name+'\')">'+esc(p.name)+'</button>'
+        + mth(p.method)
+        + '<a class="loc" href="'+SITE+encodeURIComponent(p.name)+'" target="_blank" rel="noopener">定位</a>'
+        + '<div class="body"><div class="basis">'+esc(tidy(p.basis))+'</div>'
+        + '<div class="src">'+p.src.join('・')+'</div></div></div>';
+    });
+    h += '</section>';
+  });
+  main.innerHTML = h;
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ---- 止痛針方 ---- */
+
+/* ---- 穴位索引 ---- */
+function pointIndex(){
+  const map = {};
+  DATA.cases.forEach(c=>c.roles.forEach(r=>r.points.forEach(p=>{
+    const o = map[p.name] || (map[p.name]={name:p.name,bu:0,xie:0,n:0});
+    o.n++; p.method==='補'?o.bu++:o.xie++;
+  })));
+  const list = Object.values(map).sort((a,b)=>a.n-b.n || a.name.localeCompare(b.name,'zh-Hant'));
+  let h = '<h2 class="sec">穴位索引 · 共 '+list.length+' 穴</h2><div class="pgrid">';
+  list.forEach(o=>{
+    h += '<button class="pchip" onclick="openPoint(\''+o.name+'\')"><b>'+esc(o.name)+'</b>'
+      + '<span>'+o.n+' 處　'+ (o.bu? '補'+o.bu:'' ) + (o.bu&&o.xie?'・':'') + (o.xie?'瀉'+o.xie:'') +'</span></button>';
+  });
+  h += '</div><div class="note">排序由出現次數少到多：出現越少的穴，越可能只在特定辨證層級才會用到。</div>';
+  main.innerHTML = h;
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ---- 穴位反查抽屜 ---- */
+function openPoint(name){
+  const rows=[];
+  DATA.cases.forEach(c=>c.roles.forEach(r=>r.points.forEach(p=>{
+    if(p.name===name) rows.push({c:c,r:r,p:p});
+  })));
+  document.getElementById('dTitle').textContent = name;
+  document.getElementById('dCnt').textContent = rows.length? rows.length+' 處　補'+rows.filter(x=>x.p.method==='補').length
+    +'・瀉'+rows.filter(x=>x.p.method==='瀉').length : '查無';
+  let h='';
+  if(!rows.length){ h='<div class="empty">資料中沒有這個穴。</div>'; }
+  else{
+    rows.sort((a,b)=>a.c.title.localeCompare(b.c.title,'zh-Hant'));
+    rows.forEach(x=>{
+      h += '<div class="occ">'+mth(x.p.method)
+        + '<a href="#" onclick="openCase(\''+x.c.id+'\');closeDrawer();return false;">'+esc(x.c.title)+'</a>'
+        + '<span class="ly">'+LNAME[x.r.layer]+'</span>'
+        + '<span style="color:#6b645b;font-size:12px">'+esc(tidy((x.p.basis||'').split('；')[0]))+'</span></div>';
+    });
+  }
+  document.getElementById('dBody').innerHTML = h;
+  document.getElementById('mask').classList.add('on');
+  document.getElementById('drawer').classList.add('on');
+}
+function closeDrawer(){
+  document.getElementById('mask').classList.remove('on');
+  document.getElementById('drawer').classList.remove('on');
+}
+document.getElementById('mask').onclick = closeDrawer;
+document.getElementById('dClose').onclick = closeDrawer;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();});
+
+/* ---- 搜尋 ---- */
+function search(q){
+  q = norm(q).trim();
+  if(!q){ renderMeridians(); return; }
+  const short = id=>{const m=(MNAME[id]||'').match(/[陰陽]([^陰陽]+)經$/);return m?m[1]:'';};
+  const C = x=>norm(x);
+  let cs = DATA.cases.filter(c=>C(c.title).includes(q) || c.state===q || C(MNAME[c.meridian]).includes(q)
+    || c.roles.some(r=>C(r.name).includes(q) || C(LNAME[r.layer]).includes(q) || r.points.some(p=>C(p.name).includes(q))));
+  // 口語長句（例：肝實瀉哪些穴）→ 反向比對：把案名／經名當關鍵字在問題裡找
+  if(!cs.length){
+    cs = DATA.cases.filter(c=>q.includes(C(c.title)) || (short(c.meridian) && q.includes(C(short(c.meridian)))));
+  }
+  const rank = c => q.includes(C(c.title))?5 : (C(c.title).includes(q)?4
+    : (short(c.meridian)&&q.includes(C(short(c.meridian)))?2 : (C(MNAME[c.meridian]).includes(q)?1:0)));
+  cs.sort((a,b)=>rank(b)-rank(a));
+  let h = '<h2 class="sec">搜尋「'+esc(q)+'」· '+cs.length+' 案</h2>';
+  if(!cs.length){
+    h += '<div class="empty">沒找到。試試穴名（太白）、經名（肺、膽）、或病證（肺虛）。</div>';
+  }else{
+    h += '<div class="grid">';
+    cs.forEach(c=>{
+      const hit = [];
+      c.roles.forEach(r=>r.points.forEach(p=>{ if(p.name.includes(q)) hit.push(p.name+p.method); }));
+      h += '<div class="mcard"><h3>'+esc(c.title)+'<small>'+esc(MNAME[c.meridian])+'</small></h3>'
+        + '<div style="font-size:12.5px;color:#6b645b">本經：'+esc(ptNames(c))+'</div>'
+        + (hit.length?'<div style="font-size:12px;color:#a9853f;margin-top:4px">命中：'+esc([...new Set(hit)].join('、'))+'</div>':'')
+        + '<div class="staterow"><button class="stbtn" onclick="openCase(\''+c.id+'\')"><b>看四層取穴</b>'
+        + '<span class="mini">'+c.range+'</span></button></div></div>';
+    });
+    h += '</div>';
+  }
+  main.innerHTML = h;
+}
+function setTab(on){
+  document.getElementById('tabM').classList.toggle('on', on==='tabM');
+  document.getElementById('tabP').classList.toggle('on', on==='tabP');
+  const _t=document.getElementById('tabF'); if(_t){_t.classList.toggle('on', on==='tabF');}
+}
+document.getElementById('tabM').onclick = ()=>{document.getElementById('q').value='';renderMeridians();};
+document.getElementById('tabP').onclick = ()=>{document.getElementById('q').value='';view='p';setTab('tabP');pointIndex();};
+document.getElementById('btnAll').onclick = ()=>{document.getElementById('tabP').click();};
+const _tf=document.getElementById('tabF'); if(_tf){_tf.onclick=()=>{document.getElementById('q').value='';renderFang();};}
+let t=null;
+document.getElementById('q').addEventListener('input',e=>{
+  clearTimeout(t); const v=e.target.value;
+  t=setTimeout(()=>{ if(v.trim()){setTab('');search(v);} else renderMeridians(); },160);
+});
+
+renderMeridians();
+</script>
+</body>
+</html>
