@@ -2,7 +2,7 @@
  "version": "1.0",
  "pointDataVersion": "1.0.1",
  "acuBase": "https://bengdex.github.io/acu-nexus/",
- "count": 1105,
+ "count": 1119,
  "cards": [
   {
    "id": "acu-cards:LU11-L1",
@@ -18,7 +18,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU11-L2",
@@ -34,7 +36,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU10-L1",
@@ -50,7 +54,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU10",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU10-L2",
@@ -66,7 +72,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU10",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU9-L1",
@@ -82,7 +90,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU9-L2",
@@ -98,7 +108,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU8-L1",
@@ -114,7 +126,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU8-L2",
@@ -130,7 +144,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU5-L1",
@@ -146,7 +162,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU5-L2",
@@ -162,7 +180,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站 data v1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI1-L1",
@@ -178,7 +198,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI1-L2",
@@ -194,7 +216,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI2-L1",
@@ -210,7 +234,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI2-L2",
@@ -226,7 +252,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI3-L1",
@@ -242,7 +270,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI3-L2",
@@ -258,7 +288,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI5-L1",
@@ -274,7 +306,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI5-L2",
@@ -290,7 +324,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI11-L1",
@@ -306,7 +342,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI11-L2",
@@ -322,7 +360,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT9-L1",
@@ -338,7 +378,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT9-L2",
@@ -354,7 +396,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT8-L1",
@@ -370,7 +414,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT8-L2",
@@ -386,7 +432,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT7-L1",
@@ -402,7 +450,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT7-L2",
@@ -418,7 +468,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT4-L1",
@@ -434,7 +486,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT4-L2",
@@ -450,7 +504,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT3-L1",
@@ -466,7 +522,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT3-L2",
@@ -482,7 +540,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC9-L1",
@@ -498,7 +558,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC9-L2",
@@ -514,7 +576,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC8-L1",
@@ -530,7 +594,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC8-L2",
@@ -546,7 +612,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC7-L1",
@@ -562,7 +630,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC7-L2",
@@ -578,7 +648,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC5-L1",
@@ -594,7 +666,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC5-L2",
@@ -610,7 +684,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC3-L1",
@@ -626,7 +702,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC3-L2",
@@ -642,7 +720,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP1-L1",
@@ -658,7 +738,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP1-L2",
@@ -674,7 +756,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP2-L1",
@@ -690,7 +774,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP2-L2",
@@ -706,7 +792,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP3-L1",
@@ -722,7 +810,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP3-L2",
@@ -738,7 +828,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP5-L1",
@@ -754,7 +846,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP5-L2",
@@ -770,7 +864,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP9-L1",
@@ -786,7 +882,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP9-L2",
@@ -802,7 +900,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI1-L1",
@@ -818,7 +918,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI1-L2",
@@ -834,7 +936,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI2-L1",
@@ -850,7 +954,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI2-L2",
@@ -866,7 +972,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI3-L1",
@@ -882,7 +990,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI3-L2",
@@ -898,7 +1008,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI7-L1",
@@ -914,7 +1026,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI7-L2",
@@ -930,7 +1044,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI10-L1",
@@ -946,7 +1062,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI10",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI10-L2",
@@ -962,7 +1080,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI10",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR1-L1",
@@ -978,7 +1098,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR1-L2",
@@ -994,7 +1116,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR2-L1",
@@ -1010,7 +1134,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR2-L2",
@@ -1026,7 +1152,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR3-L1",
@@ -1042,7 +1170,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR3-L2",
@@ -1058,7 +1188,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR4-L1",
@@ -1074,7 +1206,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR4-L2",
@@ -1090,7 +1224,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR8-L1",
@@ -1106,7 +1242,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR8-L2",
@@ -1122,7 +1260,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI1-L1",
@@ -1138,7 +1278,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI1-L2",
@@ -1154,7 +1296,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI2-L1",
@@ -1170,7 +1314,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI2-L2",
@@ -1186,7 +1332,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI3-L1",
@@ -1202,7 +1350,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI3-L2",
@@ -1218,7 +1368,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI5-L1",
@@ -1234,7 +1386,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI5-L2",
@@ -1250,7 +1404,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI8-L1",
@@ -1266,7 +1422,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI8-L2",
@@ -1282,7 +1440,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE1-L1",
@@ -1298,7 +1458,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE1-L2",
@@ -1314,7 +1476,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE2-L1",
@@ -1330,7 +1494,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE2-L2",
@@ -1346,7 +1512,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE2",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE3-L1",
@@ -1362,7 +1530,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE3-L2",
@@ -1378,7 +1548,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE6-L1",
@@ -1394,7 +1566,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE6-L2",
@@ -1410,7 +1584,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE10-L1",
@@ -1426,7 +1602,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE10",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE10-L2",
@@ -1442,7 +1620,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE10",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB44-L1",
@@ -1458,7 +1638,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB44",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB44-L2",
@@ -1474,7 +1656,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB44",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB43-L1",
@@ -1490,7 +1674,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB43",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB43-L2",
@@ -1506,7 +1692,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB43",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB41-L1",
@@ -1522,7 +1710,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB41",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB41-L2",
@@ -1538,7 +1728,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB41",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB38-L1",
@@ -1554,7 +1746,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB38",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB38-L2",
@@ -1570,7 +1764,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB38",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB34-L1",
@@ -1586,7 +1782,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB34-L2",
@@ -1602,7 +1800,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST45-L1",
@@ -1618,7 +1818,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST45",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST45-L2",
@@ -1634,7 +1836,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST45",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST44-L1",
@@ -1650,7 +1854,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST44",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST44-L2",
@@ -1666,7 +1872,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST44",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST43-L1",
@@ -1682,7 +1890,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST43",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST43-L2",
@@ -1698,7 +1908,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST43",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST41-L1",
@@ -1714,7 +1926,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST41",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST41-L2",
@@ -1730,7 +1944,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST41",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST36-L1",
@@ -1746,7 +1962,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST36",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST36-L2",
@@ -1762,7 +1980,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST36",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL67-L1",
@@ -1778,7 +1998,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL67",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL67-L2",
@@ -1794,7 +2016,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL67",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL66-L1",
@@ -1810,7 +2034,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL66",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL66-L2",
@@ -1826,7 +2052,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL66",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL65-L1",
@@ -1842,7 +2070,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL65",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL65-L2",
@@ -1858,7 +2088,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL65",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL60-L1",
@@ -1874,7 +2106,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL60",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL60-L2",
@@ -1890,7 +2124,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL60",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL40-L1",
@@ -1906,7 +2142,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL40-L2",
@@ -1922,7 +2160,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU1-S1",
@@ -1938,7 +2178,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU1-S2",
@@ -1954,7 +2196,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU1-deck-shou-LOC",
@@ -1970,7 +2214,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST1-S1",
@@ -1986,7 +2232,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST1-S2",
@@ -2002,7 +2250,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST1-deck-shou-LOC",
@@ -2018,7 +2268,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT1-S1",
@@ -2034,7 +2286,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT1-S2",
@@ -2050,7 +2304,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT1-deck-shou-LOC",
@@ -2066,7 +2322,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL1-S1",
@@ -2082,7 +2340,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL1-S2",
@@ -2098,7 +2358,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL1-deck-shou-LOC",
@@ -2114,7 +2376,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC1-S1",
@@ -2130,7 +2394,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC1-S2",
@@ -2146,7 +2412,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC1-deck-shou-LOC",
@@ -2162,7 +2430,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB1-S1",
@@ -2178,7 +2448,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB1-S2",
@@ -2194,7 +2466,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB1-deck-shou-LOC",
@@ -2210,7 +2484,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI1-S1",
@@ -2226,7 +2502,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI1-S2",
@@ -2242,7 +2520,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI1-deck-shou-LOC",
@@ -2258,7 +2538,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP1-S1",
@@ -2274,7 +2556,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP1-S2",
@@ -2290,7 +2574,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP1-deck-shou-LOC",
@@ -2306,7 +2592,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI1-S1",
@@ -2322,7 +2610,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI1-S2",
@@ -2338,7 +2628,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI1-deck-shou-LOC",
@@ -2354,7 +2646,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI1-S1",
@@ -2370,7 +2664,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI1-S2",
@@ -2386,7 +2682,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI1-deck-shou-LOC",
@@ -2402,7 +2700,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE1-S1",
@@ -2418,7 +2718,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE1-S2",
@@ -2434,7 +2736,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE1-deck-shou-LOC",
@@ -2450,7 +2754,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR1-S1",
@@ -2466,7 +2772,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR1-S2",
@@ -2482,7 +2790,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR1-deck-shou-LOC",
@@ -2498,7 +2808,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI20-W1",
@@ -2514,7 +2826,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI20",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI20-W2",
@@ -2530,7 +2844,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI20",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI20-deck-wei-LOC",
@@ -2546,7 +2862,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI20",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP21-W1",
@@ -2562,7 +2880,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP21-W2",
@@ -2578,7 +2898,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP21-deck-wei-LOC",
@@ -2594,7 +2916,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI19-W1",
@@ -2610,7 +2934,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI19",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI19-W2",
@@ -2626,7 +2952,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI19",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI19-deck-wei-LOC",
@@ -2642,7 +2970,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI19",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI27-W1",
@@ -2658,7 +2988,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI27",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI27-W2",
@@ -2674,7 +3006,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI27",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI27-deck-wei-LOC",
@@ -2690,7 +3024,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI27",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE23-W1",
@@ -2706,7 +3042,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE23",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE23-W2",
@@ -2722,7 +3060,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE23",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE23-deck-wei-LOC",
@@ -2738,7 +3078,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE23",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR14-W1",
@@ -2754,7 +3096,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR14",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR14-W2",
@@ -2770,7 +3114,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR14",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR14-deck-wei-LOC",
@@ -2786,7 +3132,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR14",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU11-W1",
@@ -2802,7 +3150,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU11-W2",
@@ -2818,7 +3168,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU11-deck-wei-LOC",
@@ -2834,7 +3186,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST45-W1",
@@ -2850,7 +3204,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST45",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST45-W2",
@@ -2866,7 +3222,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST45",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST45-deck-wei-LOC",
@@ -2882,7 +3240,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST45",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT9-W1",
@@ -2898,7 +3258,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT9-W2",
@@ -2914,7 +3276,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT9-deck-wei-LOC",
@@ -2930,7 +3294,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL67-W1",
@@ -2946,7 +3312,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL67",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL67-W2",
@@ -2962,7 +3330,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL67",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL67-deck-wei-LOC",
@@ -2978,7 +3348,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL67",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC9-W1",
@@ -2994,7 +3366,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC9-W2",
@@ -3010,7 +3384,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC9-deck-wei-LOC",
@@ -3026,7 +3402,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB44-W1",
@@ -3042,7 +3420,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB44",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB44-W2",
@@ -3058,7 +3438,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB44",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB44-deck-wei-LOC",
@@ -3074,7 +3456,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB44",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI4-Y1",
@@ -3090,7 +3474,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI4-Y2",
@@ -3106,7 +3492,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI4-deck-yuan-LOC",
@@ -3122,7 +3510,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST42-Y1",
@@ -3138,7 +3528,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST42",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST42-Y2",
@@ -3154,7 +3546,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST42",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST42-deck-yuan-LOC",
@@ -3170,7 +3564,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST42",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI4-Y1",
@@ -3186,7 +3582,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI4-Y2",
@@ -3202,7 +3600,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI4-deck-yuan-LOC",
@@ -3218,7 +3618,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL64-Y1",
@@ -3234,7 +3636,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL64",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL64-Y2",
@@ -3250,7 +3654,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL64",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL64-deck-yuan-LOC",
@@ -3266,7 +3672,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL64",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE4-Y1",
@@ -3282,7 +3690,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE4-Y2",
@@ -3298,7 +3708,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE4-deck-yuan-LOC",
@@ -3314,7 +3726,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB40-Y1",
@@ -3330,7 +3744,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB40-Y2",
@@ -3346,7 +3762,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB40-deck-yuan-LOC",
@@ -3362,7 +3780,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU9-Y1",
@@ -3378,7 +3798,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU9-Y2",
@@ -3394,7 +3816,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU9-deck-yuan-LOC",
@@ -3410,7 +3834,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP3-Y1",
@@ -3426,7 +3852,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP3-Y2",
@@ -3442,7 +3870,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP3-deck-yuan-LOC",
@@ -3458,7 +3888,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT7-Y1",
@@ -3474,7 +3906,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT7-Y2",
@@ -3490,7 +3924,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT7-deck-yuan-LOC",
@@ -3506,7 +3942,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC7-Y1",
@@ -3522,7 +3960,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC7-Y2",
@@ -3538,7 +3978,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC7-deck-yuan-LOC",
@@ -3554,7 +3996,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI3-Y1",
@@ -3570,7 +4014,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI3-Y2",
@@ -3586,7 +4032,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI3-deck-yuan-LOC",
@@ -3602,7 +4050,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR3-Y1",
@@ -3618,7 +4068,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR3-Y2",
@@ -3634,7 +4086,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR3-deck-yuan-LOC",
@@ -3650,7 +4104,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU7-L1",
@@ -3666,7 +4122,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU7-L2",
@@ -3682,7 +4140,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU7-deck-luo-LOC",
@@ -3698,7 +4158,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI6-L1",
@@ -3714,7 +4176,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI6-L2",
@@ -3730,7 +4194,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI6-deck-luo-LOC",
@@ -3746,7 +4212,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST40-L1",
@@ -3762,7 +4230,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST40-L2",
@@ -3778,7 +4248,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST40-deck-luo-LOC",
@@ -3794,7 +4266,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP4-L1",
@@ -3810,7 +4284,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP4-L2",
@@ -3826,7 +4302,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP4-deck-luo-LOC",
@@ -3842,7 +4320,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT5-L1",
@@ -3858,7 +4338,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT5-L2",
@@ -3874,7 +4356,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT5-deck-luo-LOC",
@@ -3890,7 +4374,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI7-L1",
@@ -3906,7 +4392,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI7-L2",
@@ -3922,7 +4410,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI7-deck-luo-LOC",
@@ -3938,7 +4428,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL58-L1",
@@ -3954,7 +4446,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL58",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL58-L2",
@@ -3970,7 +4464,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL58",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL58-deck-luo-LOC",
@@ -3986,7 +4482,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL58",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI4-L1",
@@ -4002,7 +4500,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI4-L2",
@@ -4018,7 +4518,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI4-deck-luo-LOC",
@@ -4034,7 +4536,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC6-L1",
@@ -4050,7 +4554,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC6-L2",
@@ -4066,7 +4572,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC6-deck-luo-LOC",
@@ -4082,7 +4590,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE5-L1",
@@ -4098,7 +4608,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE5-L2",
@@ -4114,7 +4626,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE5-deck-luo-LOC",
@@ -4130,7 +4644,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB37-L1",
@@ -4146,7 +4662,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB37",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB37-L2",
@@ -4162,7 +4680,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB37",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB37-deck-luo-LOC",
@@ -4178,7 +4698,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB37",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR5-L1",
@@ -4194,7 +4716,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR5-L2",
@@ -4210,7 +4734,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR5-deck-luo-LOC",
@@ -4226,7 +4752,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV15-L1",
@@ -4242,7 +4770,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV15",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV15-L2",
@@ -4258,7 +4788,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV15",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV15-deck-luo-LOC",
@@ -4274,7 +4806,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV15",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GV1-L1",
@@ -4290,7 +4824,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GV1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GV1-L2",
@@ -4306,7 +4842,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GV1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GV1-deck-luo-LOC",
@@ -4322,7 +4860,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GV1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP21-L1",
@@ -4338,7 +4878,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP21-L2",
@@ -4354,7 +4896,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP21-deck-luo-LOC",
@@ -4370,7 +4914,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP21",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL13-V1",
@@ -4386,7 +4932,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL13",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL13-V2",
@@ -4402,7 +4950,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL13",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL14-V1",
@@ -4418,7 +4968,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL14",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL14-V2",
@@ -4434,7 +4986,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL14",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL15-V1",
@@ -4450,7 +5004,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL15",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL15-V2",
@@ -4466,7 +5022,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL15",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL18-V1",
@@ -4482,7 +5040,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL18",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL18-V2",
@@ -4498,7 +5058,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL18",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL19-V1",
@@ -4514,7 +5076,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL19",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL19-V2",
@@ -4530,7 +5094,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL19",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL20-V1",
@@ -4546,7 +5112,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL20",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL20-V2",
@@ -4562,7 +5130,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL20",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL21-V1",
@@ -4578,7 +5148,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL21",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL21-V2",
@@ -4594,7 +5166,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL21",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL22-V1",
@@ -4610,7 +5184,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL22",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL22-V2",
@@ -4626,7 +5202,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL22",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL23-V1",
@@ -4642,7 +5220,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL23",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL23-V2",
@@ -4658,7 +5238,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL23",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL25-V1",
@@ -4674,7 +5256,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL25",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL25-V2",
@@ -4690,7 +5274,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL25",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL27-V1",
@@ -4706,7 +5292,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL27",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL27-V2",
@@ -4722,7 +5310,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL27",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL28-V1",
@@ -4738,7 +5328,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL28",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL28-V2",
@@ -4754,7 +5346,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL28",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU1-M1",
@@ -4770,7 +5364,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU1-M2",
@@ -4786,7 +5382,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU1",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST25-M1",
@@ -4802,7 +5400,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST25",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST25-M2",
@@ -4818,7 +5418,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST25",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV12-M1",
@@ -4834,7 +5436,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV12",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV12-M2",
@@ -4850,7 +5454,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV12",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR13-M1",
@@ -4866,7 +5472,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR13",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR13-M2",
@@ -4882,7 +5490,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR13",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV14-M1",
@@ -4898,7 +5508,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV14",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV14-M2",
@@ -4914,7 +5526,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV14",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV4-M1",
@@ -4930,7 +5544,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV4-M2",
@@ -4946,7 +5562,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV3-M1",
@@ -4962,7 +5580,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV3-M2",
@@ -4978,7 +5598,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB25-M1",
@@ -4994,7 +5616,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB25",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB25-M2",
@@ -5010,7 +5634,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB25",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB24-M1",
@@ -5026,7 +5652,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB24",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB24-M2",
@@ -5042,7 +5670,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB24",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV5-M1",
@@ -5058,7 +5688,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV5-M2",
@@ -5074,7 +5706,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV17-M1",
@@ -5090,7 +5724,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV17",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV17-M2",
@@ -5106,7 +5742,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV17",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR14-M1",
@@ -5122,7 +5760,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR14",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR14-M2",
@@ -5138,7 +5778,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR14",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU6-X1",
@@ -5154,7 +5796,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU6-X2",
@@ -5170,7 +5814,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU6-deck-xi-LOC",
@@ -5186,7 +5832,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI7-X1",
@@ -5202,7 +5850,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI7-X2",
@@ -5218,7 +5868,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LI7-deck-xi-LOC",
@@ -5234,7 +5886,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LI7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST34-X1",
@@ -5250,7 +5904,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST34-X2",
@@ -5266,7 +5922,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST34-deck-xi-LOC",
@@ -5282,7 +5940,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP8-X1",
@@ -5298,7 +5958,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP8-X2",
@@ -5314,7 +5976,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP8-deck-xi-LOC",
@@ -5330,7 +5994,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT6-X1",
@@ -5346,7 +6012,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT6-X2",
@@ -5362,7 +6030,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:HT6-deck-xi-LOC",
@@ -5378,7 +6048,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#HT6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI6-X1",
@@ -5394,7 +6066,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI6-X2",
@@ -5410,7 +6084,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI6-deck-xi-LOC",
@@ -5426,7 +6102,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL63-X1",
@@ -5442,7 +6120,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL63",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL63-X2",
@@ -5458,7 +6138,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL63",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL63-deck-xi-LOC",
@@ -5474,7 +6156,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL63",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI5-X1",
@@ -5490,7 +6174,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI5-X2",
@@ -5506,7 +6192,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI5-deck-xi-LOC",
@@ -5522,7 +6210,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC4-X1",
@@ -5538,7 +6228,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC4-X2",
@@ -5554,7 +6246,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC4-deck-xi-LOC",
@@ -5570,7 +6264,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE7-X1",
@@ -5586,7 +6282,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE7-X2",
@@ -5602,7 +6300,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE7-deck-xi-LOC",
@@ -5618,7 +6318,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB36-X1",
@@ -5634,7 +6336,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB36",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB36-X2",
@@ -5650,7 +6354,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB36",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB36-deck-xi-LOC",
@@ -5666,7 +6372,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB36",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR6-X1",
@@ -5682,7 +6390,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR6-X2",
@@ -5698,7 +6408,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR6-deck-xi-LOC",
@@ -5714,7 +6426,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI9-X1",
@@ -5730,7 +6444,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI9-X2",
@@ -5746,7 +6462,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI9-deck-xi-LOC",
@@ -5762,7 +6480,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB35-X1",
@@ -5778,7 +6498,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB35",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB35-X2",
@@ -5794,7 +6516,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB35",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB35-deck-xi-LOC",
@@ -5810,7 +6534,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB35",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI8-X1",
@@ -5826,7 +6552,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI8-X2",
@@ -5842,7 +6570,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI8-deck-xi-LOC",
@@ -5858,7 +6588,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI8",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL59-X1",
@@ -5874,7 +6606,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL59",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL59-X2",
@@ -5890,7 +6624,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL59",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL59-deck-xi-LOC",
@@ -5906,7 +6642,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL59",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP4-Q1",
@@ -5922,7 +6660,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP4-Q2",
@@ -5938,7 +6678,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SP4-deck-bamai-LOC",
@@ -5954,7 +6696,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP4",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC6-Q1",
@@ -5970,7 +6714,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC6-Q2",
@@ -5986,7 +6732,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:PC6-deck-bamai-LOC",
@@ -6002,7 +6750,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#PC6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI3-Q1",
@@ -6018,7 +6768,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI3-Q2",
@@ -6034,7 +6786,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:SI3-deck-bamai-LOC",
@@ -6050,7 +6804,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SI3",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL62-Q1",
@@ -6066,7 +6822,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL62",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL62-Q2",
@@ -6082,7 +6840,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL62",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL62-deck-bamai-LOC",
@@ -6098,7 +6858,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL62",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB41-Q1",
@@ -6114,7 +6876,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB41",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB41-Q2",
@@ -6130,7 +6894,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB41",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB41-deck-bamai-LOC",
@@ -6146,7 +6912,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB41",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE5-Q1",
@@ -6162,7 +6930,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE5-Q2",
@@ -6178,7 +6948,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:TE5-deck-bamai-LOC",
@@ -6194,7 +6966,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#TE5",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU7-Q1",
@@ -6210,7 +6984,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU7-Q2",
@@ -6226,7 +7002,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU7-deck-bamai-LOC",
@@ -6242,7 +7020,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU7",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI6-Q1",
@@ -6258,7 +7038,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI6-Q2",
@@ -6274,7 +7056,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:KI6-deck-bamai-LOC",
@@ -6290,7 +7074,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#KI6",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR13-H1",
@@ -6306,7 +7092,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR13",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR13-H2",
@@ -6322,7 +7110,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR13",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LR13-deck-hui-LOC",
@@ -6338,7 +7128,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LR13",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV12-H1",
@@ -6354,7 +7146,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV12",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV12-H2",
@@ -6370,7 +7164,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV12",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV12-deck-hui-LOC",
@@ -6386,7 +7182,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV12",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV17-H1",
@@ -6402,7 +7200,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV17",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV17-H2",
@@ -6418,7 +7218,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV17",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:CV17-deck-hui-LOC",
@@ -6434,7 +7236,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV17",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL17-H1",
@@ -6450,7 +7254,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL17",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL17-H2",
@@ -6466,7 +7272,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL17",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL17-deck-hui-LOC",
@@ -6482,7 +7290,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL17",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB34-H1",
@@ -6498,7 +7308,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB34-H2",
@@ -6514,7 +7326,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB34-deck-hui-LOC",
@@ -6530,7 +7344,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU9-H1",
@@ -6546,7 +7362,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU9-H2",
@@ -6562,7 +7380,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:LU9-deck-hui-LOC",
@@ -6578,7 +7398,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#LU9",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL11-H1",
@@ -6594,7 +7416,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL11-H2",
@@ -6610,7 +7434,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL11-deck-hui-LOC",
@@ -6626,7 +7452,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL11",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB39-H1",
@@ -6642,7 +7470,11 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB39",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": [
+    "絕骨"
+   ]
   },
   {
    "id": "acu-cards:GB39-H2",
@@ -6658,7 +7490,11 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB39",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": [
+    "絕骨"
+   ]
   },
   {
    "id": "acu-cards:GB39-deck-hui-LOC",
@@ -6674,7 +7510,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB39",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST36-U1",
@@ -6690,7 +7528,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST36",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST36-U2",
@@ -6706,7 +7546,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST36",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST36-deck-xiahe-LOC",
@@ -6722,7 +7564,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST36",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST37-U1",
@@ -6738,7 +7582,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST37",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST37-U2",
@@ -6754,7 +7600,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST37",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST37-deck-xiahe-LOC",
@@ -6770,7 +7618,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST37",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST39-U1",
@@ -6786,7 +7636,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST39",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST39-U2",
@@ -6802,7 +7654,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST39",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:ST39-deck-xiahe-LOC",
@@ -6818,7 +7672,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST39",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL40-U1",
@@ -6834,7 +7690,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL40-U2",
@@ -6850,7 +7708,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL40-deck-xiahe-LOC",
@@ -6866,7 +7726,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL40",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB34-U1",
@@ -6882,7 +7744,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB34-U2",
@@ -6898,7 +7762,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:GB34-deck-xiahe-LOC",
@@ -6914,7 +7780,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#GB34",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL39-U1",
@@ -6930,7 +7798,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL39",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL39-U2",
@@ -6946,7 +7816,9 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL39",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
   },
   {
    "id": "acu-cards:BL39-deck-xiahe-LOC",
@@ -6962,7 +7834,293 @@
    "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#BL39",
    "linkLabel": "在 3D 站看位置",
    "source": "【S 級・國家標準與教材】標準針灸穴定位（中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本 1.0.1；定位卡由本卡 back_extra 的「定位：」句拆出",
-   "status": "已審"
+   "status": "已審",
+   "groups": [],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:CV13-qf-LOC",
+   "deck": "deck-qf",
+   "code": "CV13",
+   "name": "上脘",
+   "meridian": "任脈",
+   "angle": "穴名→定位",
+   "front": "上脘穴在哪裡？請說標準定位。",
+   "back": "上腹部，前正中線上，臍上 5 寸（中醫寸）",
+   "extra": "穴性：和胃降逆、化痰寧神。針法：直刺 1–1.5 寸（中醫寸）。快速找穴：以肚臍為基準量寸。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV13",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:CV13-qf-ZHI",
+   "deck": "deck-qf",
+   "code": "CV13",
+   "name": "上脘",
+   "meridian": "任脈",
+   "angle": "穴名→主治與針法",
+   "front": "上脘穴主治什麼？怎麼下針？",
+   "back": "上脘穴：胃痛、腹脹、嘔吐、吞酸、癲癇。",
+   "extra": "穴性：和胃降逆、化痰寧神。針法：直刺 1–1.5 寸（中醫寸）。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV13",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:CV10-qf-LOC",
+   "deck": "deck-qf",
+   "code": "CV10",
+   "name": "下脘",
+   "meridian": "任脈",
+   "angle": "穴名→定位",
+   "front": "下脘穴在哪裡？請說標準定位。",
+   "back": "上腹部，前正中線上，臍上 2 寸（中醫寸）",
+   "extra": "穴性：健脾和胃、降逆止嘔。針法：直刺 1–1.5 寸（中醫寸）。快速找穴：以肚臍為基準量寸。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV10",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:CV10-qf-ZHI",
+   "deck": "deck-qf",
+   "code": "CV10",
+   "name": "下脘",
+   "meridian": "任脈",
+   "angle": "穴名→主治與針法",
+   "front": "下脘穴主治什麼？怎麼下針？",
+   "back": "下脘穴：脘腹脹痛、食谷不化、嘔吐、泄瀉、小兒疳積。",
+   "extra": "穴性：健脾和胃、降逆止嘔。針法：直刺 1–1.5 寸（中醫寸）。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV10",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:CV6-qf-LOC",
+   "deck": "deck-qf",
+   "code": "CV6",
+   "name": "氣海",
+   "meridian": "任脈",
+   "angle": "穴名→定位",
+   "front": "氣海穴在哪裡？請說標準定位。",
+   "back": "下腹部，前正中線上，臍下 1.5 寸（中醫寸）",
+   "extra": "穴性：培補元氣、溫陽固脫。針法：直刺 1–1.5 寸（中醫寸）；虛脫多用灸。快速找穴：以肚臍為基準量寸。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:CV6-qf-ZHI",
+   "deck": "deck-qf",
+   "code": "CV6",
+   "name": "氣海",
+   "meridian": "任脈",
+   "angle": "穴名→主治與針法",
+   "front": "氣海穴主治什麼？怎麼下針？",
+   "back": "氣海穴：腹痛、泄瀉、便秘、遺尿、遺精、陽痿、月經不調、虛脫。",
+   "extra": "穴性：培補元氣、溫陽固脫。針法：直刺 1–1.5 寸（中醫寸）；虛脫多用灸。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#CV6",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:SP15-qf-LOC",
+   "deck": "deck-qf",
+   "code": "SP15",
+   "name": "大橫",
+   "meridian": "足太陰脾經",
+   "angle": "穴名→定位",
+   "front": "大橫穴在哪裡？請說標準定位。",
+   "back": "腹部，臍中旁開 4 寸（中醫寸），與天樞同一水平",
+   "extra": "穴性：調理腸腑。針法：直刺 1–1.5 寸（中醫寸）。快速找穴：以肚臍為基準量寸。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP15",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:SP15-qf-ZHI",
+   "deck": "deck-qf",
+   "code": "SP15",
+   "name": "大橫",
+   "meridian": "足太陰脾經",
+   "angle": "穴名→主治與針法",
+   "front": "大橫穴主治什麼？怎麼下針？",
+   "back": "大橫穴：腹痛、泄瀉、便秘。",
+   "extra": "穴性：調理腸腑。針法：直刺 1–1.5 寸（中醫寸）。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#SP15",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:ST24-qf-LOC",
+   "deck": "deck-qf",
+   "code": "ST24",
+   "name": "滑肉門",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "滑肉門穴在哪裡？請說標準定位。",
+   "back": "上腹部，臍中上 1 寸，前正中線旁開 2 寸（中醫寸）",
+   "extra": "穴性：和胃降逆、化痰寧神。針法：直刺 1–1.5 寸（中醫寸）。快速找穴：以肚臍為基準量寸。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST24",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:ST24-qf-ZHI",
+   "deck": "deck-qf",
+   "code": "ST24",
+   "name": "滑肉門",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→主治與針法",
+   "front": "滑肉門穴主治什麼？怎麼下針？",
+   "back": "滑肉門穴：胃痛、嘔吐、腹脹、癲狂。",
+   "extra": "穴性：和胃降逆、化痰寧神。針法：直刺 1–1.5 寸（中醫寸）。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST24",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:ST26-qf-LOC",
+   "deck": "deck-qf",
+   "code": "ST26",
+   "name": "外陵",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "外陵穴在哪裡？請說標準定位。",
+   "back": "下腹部，臍中下 1 寸，前正中線旁開 2 寸（中醫寸）",
+   "extra": "穴性：理氣止痛。針法：直刺 1–1.5 寸（中醫寸）。快速找穴：以肚臍為基準量寸。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST26",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:ST26-qf-ZHI",
+   "deck": "deck-qf",
+   "code": "ST26",
+   "name": "外陵",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→主治與針法",
+   "front": "外陵穴主治什麼？怎麼下針？",
+   "back": "外陵穴：腹痛、疝氣、痛經。",
+   "extra": "穴性：理氣止痛。針法：直刺 1–1.5 寸（中醫寸）。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST26",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": []
+  },
+  {
+   "id": "acu-cards:ST28-qf-LOC",
+   "deck": "deck-qf",
+   "code": "ST28",
+   "name": "水道",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→定位",
+   "front": "水道穴在哪裡？請說標準定位。",
+   "back": "下腹部，臍中下 3 寸，前正中線旁開 2 寸（中醫寸）",
+   "extra": "穴性：利水通淋、調經。針法：直刺 1–1.5 寸（中醫寸）。快速找穴：以肚臍為基準量寸。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST28",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": [
+    "強腎穴"
+   ]
+  },
+  {
+   "id": "acu-cards:ST28-qf-ZHI",
+   "deck": "deck-qf",
+   "code": "ST28",
+   "name": "水道",
+   "meridian": "足陽明胃經",
+   "angle": "穴名→主治與針法",
+   "front": "水道（又名強腎穴）穴主治什麼？怎麼下針？",
+   "back": "水道穴：水腫、小便不利、小腹脹滿、痛經、不孕。",
+   "extra": "穴性：利水通淋、調經。針法：直刺 1–1.5 寸（中醫寸）。",
+   "caution": "腹部穴深刺須注意方向與深度，勿傷及腹腔臟器；飽食後不宜深刺；孕婦下腹部穴（氣海、大橫、水道）慎用。",
+   "link": "https://bengdex.github.io/acu-nexus/?lang=zh-Hant#ST28",
+   "linkLabel": "在 3D 站看位置",
+   "source": "【S 級・國家標準與教材】標準針灸穴定位（國家標準穴名穴碼與中醫藥教材通稱）；穴碼與名稱對照 3D 站資料版本；主治取教材主治條目，上限 5 項",
+   "status": "已審",
+   "groups": [
+    "腹部七穴"
+   ],
+   "alias": [
+    "強腎穴"
+   ]
   },
   {
    "id": "acu-cards:DS10-01-LOC",
@@ -7741,7 +8899,9 @@
    "groups": [
     "六快"
    ],
-   "alias": []
+   "alias": [
+    "六快穴"
+   ]
   },
   {
    "id": "acu-cards:DS10-18-ZHI",
@@ -7762,7 +8922,9 @@
    "groups": [
     "六快"
    ],
-   "alias": []
+   "alias": [
+    "六快穴"
+   ]
   },
   {
    "id": "acu-cards:DS10-19-LOC",
@@ -7952,7 +9114,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 T/GDACM 0118-2023《董氏奇穴名稱與定位》 第 5.1.1 條（S 級）｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "三間"
+   ],
    "alias": []
   },
   {
@@ -7971,7 +9135,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 T/GDACM 0118-2023《董氏奇穴名稱與定位》 第 5.1.1 條（S 級）｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "三間"
+   ],
    "alias": []
   },
   {
@@ -7990,7 +9156,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 T/GDACM 0118-2023《董氏奇穴名稱與定位》 第 5.1.2 條（S 級）",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "三間"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -8013,7 +9181,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 T/GDACM 0118-2023《董氏奇穴名稱與定位》 第 5.1.2 條（S 級）",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "三間"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -8128,7 +9298,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 T/GDACM 0118-2023《董氏奇穴名稱與定位》 第 5.1.5 條（S 級）｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "三間"
+   ],
    "alias": []
   },
   {
@@ -8147,7 +9319,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 T/GDACM 0118-2023《董氏奇穴名稱與定位》 第 5.1.5 條（S 級）｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "三間"
+   ],
    "alias": []
   },
   {
@@ -8670,7 +9844,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 T/GDACM 0118-2023《董氏奇穴名稱與定位》 第 5.1.18 條（S 級）",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "二角明"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -8693,7 +9869,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 T/GDACM 0118-2023《董氏奇穴名稱與定位》 第 5.1.18 條（S 級）",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "二角明"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -9708,7 +10886,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：虎口下約一寸，大指掌骨與食指掌骨之間",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "重子重仙"
+   ],
    "alias": []
   },
   {
@@ -9727,7 +10907,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：虎口下約一寸，大指掌骨與食指掌骨之間",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "重子重仙"
+   ],
    "alias": []
   },
   {
@@ -9746,7 +10928,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：大指骨與食指骨夾縫間，離虎口二寸，與手背靈骨穴正對相通",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "重子重仙"
+   ],
    "alias": []
   },
   {
@@ -9765,7 +10949,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：大指骨與食指骨夾縫間，離虎口二寸，與手背靈骨穴正對相通",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "重子重仙"
+   ],
    "alias": []
   },
   {
@@ -9785,7 +10971,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "手六白"
+    "手六白",
+    "三白"
    ],
    "alias": []
   },
@@ -9806,7 +10993,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "手六白"
+    "手六白",
+    "三白"
    ],
    "alias": []
   },
@@ -9927,9 +11115,12 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "手六白"
+    "手六白",
+    "三白"
    ],
-   "alias": [],
+   "alias": [
+    "鬼門穴"
+   ],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
     "loc": "在手背小指掌骨與無名指掌骨之間，距指骨與掌骨，拳手取穴，在小指掌骨與無名指掌骨之間，距指骨"
@@ -9952,9 +11143,12 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "手六白"
+    "手六白",
+    "三白"
    ],
-   "alias": [],
+   "alias": [
+    "鬼門穴"
+   ],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
     "loc": "在手背小指掌骨與無名指掌骨之間，距指骨與掌骨，拳手取穴，在小指掌骨與無名指掌骨之間，距指骨"
@@ -9977,7 +11171,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "手六白"
+    "手六白",
+    "三白"
    ],
    "alias": [],
    "alt": {
@@ -10002,7 +11197,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "手六白"
+    "手六白",
+    "三白"
    ],
    "alias": [],
    "alt": {
@@ -10026,7 +11222,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：小指掌骨外側，距手橫紋二寸五分｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "腕順"
+   ],
    "alias": []
   },
   {
@@ -10045,7 +11243,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：小指掌骨外側，距手橫紋二寸五分｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "腕順"
+   ],
    "alias": []
   },
   {
@@ -10064,7 +11264,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：小指掌骨外側，距手橫紋一寸五分（腕順一穴下一寸）｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "腕順"
+   ],
    "alias": []
   },
   {
@@ -10083,7 +11285,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：小指掌骨外側，距手橫紋一寸五分（腕順一穴下一寸）｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "腕順"
+   ],
    "alias": []
   },
   {
@@ -10366,7 +11570,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "三叉三穴"
+   ],
    "alias": []
   },
   {
@@ -10385,7 +11591,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "三叉三穴"
+   ],
    "alias": []
   },
   {
@@ -10561,7 +11769,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "三叉"
+    "三叉",
+    "三叉三穴"
    ],
    "alias": []
   },
@@ -10582,7 +11791,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "三叉"
+    "三叉",
+    "三叉三穴"
    ],
    "alias": []
   },
@@ -10603,7 +11813,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "三叉"
+    "三叉",
+    "三叉三穴"
    ],
    "alias": []
   },
@@ -10624,7 +11835,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "三叉"
+    "三叉",
+    "三叉三穴"
    ],
    "alias": []
   },
@@ -10842,7 +12054,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：前臂橈骨之後部內側，去地士穴三寸（去腕橫紋十寸）",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "天地人三士"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -10865,7 +12079,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：前臂橈骨之後部內側，去地士穴三寸（去腕橫紋十寸）",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "天地人三士"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -10888,7 +12104,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：前臂橈骨中部內緣，去人士穴三寸（去腕橫紋七寸）｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "天地人三士"
+   ],
    "alias": []
   },
   {
@@ -10907,7 +12125,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：前臂橈骨中部內緣，去人士穴三寸（去腕橫紋七寸）｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "天地人三士"
+   ],
    "alias": []
   },
   {
@@ -10926,7 +12146,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：前臂橈骨裡側，去腕橫紋四寸｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "天地人三士"
+   ],
    "alias": []
   },
   {
@@ -10945,7 +12167,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：前臂橈骨裡側，去腕橫紋四寸｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "天地人三士"
+   ],
    "alias": []
   },
   {
@@ -11040,7 +12264,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：手橫紋後二寸，橈骨之外側，手腕橫紋正中央上二寸靠內側一寸",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "其門其角其正"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -11063,7 +12289,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：手橫紋後二寸，橈骨之外側，手腕橫紋正中央上二寸靠內側一寸",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "其門其角其正"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -11086,7 +12314,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "其門其角其正"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -11109,7 +12339,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "其門其角其正"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -11132,7 +12364,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "其門其角其正"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -11155,7 +12389,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "其門其角其正"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -11178,7 +12414,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：手背腕橫紋後三寸，兩筋骨間陷中",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "火串火陵火山"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -11201,7 +12439,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位依 董景昌《董氏針灸正經奇穴學》原稿（S 級）：手背腕橫紋後三寸，兩筋骨間陷中",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "火串火陵火山"
+   ],
    "alias": [],
    "alt": {
     "src": "楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）",
@@ -11224,7 +12464,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "火串火陵火山"
+   ],
    "alias": []
   },
   {
@@ -11243,7 +12485,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "火串火陵火山"
+   ],
    "alias": []
   },
   {
@@ -11262,7 +12506,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "火串火陵火山"
+   ],
    "alias": []
   },
   {
@@ -11281,7 +12527,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差｜定位與楊維杰《董氏奇穴針灸學》（中醫古籍出版社 1994，A 級）互證",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "火串火陵火山"
+   ],
    "alias": []
   },
   {
@@ -13209,7 +14457,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "門金上下"
+    "門金上下",
+    "門金"
    ],
    "alias": []
   },
@@ -13230,7 +14479,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "門金上下"
+    "門金上下",
+    "門金"
    ],
    "alias": []
   },
@@ -13388,7 +14638,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "婦科五穴"
+   ],
    "alias": []
   },
   {
@@ -13407,7 +14659,9 @@
    "source": "【A 級・官網單源】董氏心氣神針傳承網（tungs-acupuncture.com，李國政傳人站）穴位條文與《董氏針灸正經奇穴學》互校；董氏取穴重區域，同區內容許數分差",
    "status": "已審",
    "tung": true,
-   "groups": [],
+   "groups": [
+    "婦科五穴"
+   ],
    "alias": []
   },
   {
@@ -14115,7 +15369,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "側三里組"
+    "側三里組",
+    "側三里側下三里"
    ],
    "alias": []
   },
@@ -14136,7 +15391,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "側三里組"
+    "側三里組",
+    "側三里側下三里"
    ],
    "alias": []
   },
@@ -14157,11 +15413,10 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "側三里組"
+    "側三里組",
+    "側三里側下三里"
    ],
-   "alias": [
-    "側下三"
-   ]
+   "alias": []
   },
   {
    "id": "acu-cards:DS77-06-ZHI",
@@ -14180,11 +15435,10 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "側三里組"
+    "側三里組",
+    "側三里側下三里"
    ],
-   "alias": [
-    "側下三"
-   ]
+   "alias": []
   },
   {
    "id": "acu-cards:DS77-07-LOC",
@@ -14203,7 +15457,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "足千金五金"
+    "足千金五金",
+    "足千金足五金"
    ],
    "alias": []
   },
@@ -14224,7 +15479,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "足千金五金"
+    "足千金五金",
+    "足千金足五金"
    ],
    "alias": []
   },
@@ -14245,7 +15501,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "足千金五金"
+    "足千金五金",
+    "足千金足五金"
    ],
    "alias": [],
    "alt": {
@@ -14270,7 +15527,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "足千金五金"
+    "足千金五金",
+    "足千金足五金"
    ],
    "alias": [],
    "alt": {
@@ -14389,9 +15647,7 @@
    "groups": [
     "三重"
    ],
-   "alias": [
-    "三重"
-   ]
+   "alias": []
   },
   {
    "id": "acu-cards:DS77-11-ZHI",
@@ -14412,9 +15668,7 @@
    "groups": [
     "三重"
    ],
-   "alias": [
-    "三重"
-   ]
+   "alias": []
   },
   {
    "id": "acu-cards:DS77-12-LOC",
@@ -15399,9 +16653,7 @@
    "groups": [
     "內通三穴"
    ],
-   "alias": [
-    "內通關通山通天"
-   ]
+   "alias": []
   },
   {
    "id": "acu-cards:DS88-09-ZHI",
@@ -15422,9 +16674,7 @@
    "groups": [
     "內通三穴"
    ],
-   "alias": [
-    "內通關通山通天"
-   ]
+   "alias": []
   },
   {
    "id": "acu-cards:DS88-10-LOC",
@@ -15795,7 +17045,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "駟馬"
+    "駟馬",
+    "駟馬三穴"
    ],
    "alias": [],
    "alt": {
@@ -15820,7 +17071,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "駟馬"
+    "駟馬",
+    "駟馬三穴"
    ],
    "alias": [],
    "alt": {
@@ -15845,7 +17097,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "駟馬"
+    "駟馬",
+    "駟馬三穴"
    ],
    "alias": [],
    "alt": {
@@ -15870,7 +17123,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "駟馬"
+    "駟馬",
+    "駟馬三穴"
    ],
    "alias": [],
    "alt": {
@@ -15895,7 +17149,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "駟馬"
+    "駟馬",
+    "駟馬三穴"
    ],
    "alias": []
   },
@@ -15916,7 +17171,8 @@
    "status": "已審",
    "tung": true,
    "groups": [
-    "駟馬"
+    "駟馬",
+    "駟馬三穴"
    ],
    "alias": []
   },

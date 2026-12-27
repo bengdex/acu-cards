@@ -381,17 +381,31 @@ function jumpCard(c){
 function search(){
   const k = norm(qEl.value.trim());
   if (!k){ hitsOff(); return; }
-  const gs = [];
-  const addG = g => { if (g && !gs.includes(g)) gs.push(g); };
-  cards.forEach(c => (c.groups || []).forEach(g => { if (norm(g).includes(k)) addG(g); }));
-  const seen = new Set(), names = [];
+  const gs = [], mers = [];
+  const addTo = (arr, v) => { if (v && !arr.includes(v)) arr.push(v); };
+  cards.forEach(c => (c.groups || []).forEach(g => { if (norm(g).includes(k)) addTo(gs, g); }));
+  cards.forEach(c => { if (c.meridian && norm(c.meridian).includes(k)) addTo(mers, c.meridian); });
+  const seen = new Set(), names = [], zhi = [];
   cards.forEach(c => {
     if (seen.has(c.name)) return;
     const hay = norm([c.name, ...(c.alias || [])].join('|'));
-    if (hay.includes(k)){ seen.add(c.name); names.push(c); (c.groups || []).forEach(addG); }
+    if (hay.includes(k)){ seen.add(c.name); names.push(c); (c.groups || []).forEach(g => addTo(gs, g)); }
   });
   names.sort((a, b) => a.name.length - b.name.length);
+  // 主治／針法關鍵字：名稱沒中才補，避免洗版
+  if (names.length < 3 && k.length >= 2){
+    const done = new Set(names.map(c => c.name));
+    cards.forEach(c => {
+      if (done.has(c.name) || zhi.length >= 6) return;
+      const body = norm([c.back || '', c.extra || ''].join('|'));
+      if (body.includes(k)){ done.add(c.name); zhi.push(c); }
+    });
+  }
   let html = '';
+  mers.slice(0, 3).forEach(m => {
+    const n = cards.filter(c => c.meridian === m).length;
+    html += '<div class="hit mer" data-m="' + m + '"><b>' + m + '</b><small>部位・' + n + T().cardUnit + '</small></div>';
+  });
   gs.slice(0, 4).forEach(g => {
     const n = cards.filter(c => (c.groups || []).includes(g)).length;
     html += '<div class="hit grp" data-g="' + g + '"><b>' + g + '</b><small>' + T().grpTag + n + T().cardUnit + '</small></div>';
@@ -400,10 +414,18 @@ function search(){
     html += '<div class="hit" data-i="' + c.id + '"><b>' + c.name + '</b><small>' + c.angle +
             ((c.groups || []).length ? '・' + c.groups[0] : '') + '</small></div>';
   });
+  zhi.forEach(c => {
+    html += '<div class="hit zhi" data-i="' + c.id + '"><b>' + c.name + '</b><small>主治命中・' + c.angle + '</small></div>';
+  });
   if (!html) html = '<div class="hit">' + T().none + '</div>';
   hits.innerHTML = html; hits.classList.add('on');
   [...hits.querySelectorAll('.hit')].forEach(el => {
     el.onclick = () => {
+      if (el.dataset.m){
+        const c0 = cards.find(x => x.meridian === el.dataset.m);
+        if (c0) return jumpCard(c0);
+        return;
+      }
       if (el.dataset.g) return openGroup(el.dataset.g);
       if (el.dataset.i) jumpCard(cards.find(c => c.id === el.dataset.i));
     };

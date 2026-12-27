@@ -31,6 +31,7 @@ SOURCES = [
     (os.path.join('/home/user/Doubao/chats/38457113584228098/記憶卡/八脈交會/cards_bamai.json'), 'deck-bamai'),
     (os.path.join('/home/user/Doubao/chats/38457113584228098/記憶卡/會穴/cards_hui.json'), 'deck-hui'),
     (os.path.join('/home/user/Doubao/chats/38457113584228098/記憶卡/下合穴/cards_xiahe.json'), 'deck-xiahe'),
+    (os.path.join('/home/user/Doubao/chats/38457113584228098/記憶卡/針方常用穴/cards_qf.json'), 'deck-qf'),
 ]
 
 # 董氏奇穴：沒有十四經穴碼、也沒有 3D 資料，單獨處理（跳過穴碼檢查、不給 3D 連結）
@@ -140,6 +141,8 @@ def main():
                 'linkLabel': '在 3D 站看位置',
                 'source': c['source'],
                 'status': c['status'],
+                'groups': c.get('groups', []),
+                'alias': c.get('alias', []),
             })
     for path, deck_id in TUNG_SOURCES:
         raw = json.load(open(path, encoding='utf-8'))
