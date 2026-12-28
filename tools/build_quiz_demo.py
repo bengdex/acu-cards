@@ -71,18 +71,35 @@ function renderProgress(){
   box.appendChild(t);
 }
 
-const TYPE_NAME = {name2loc:'名稱→定位', loc2name:'定位→名稱', meridian:'歸經', wushu:'五輸角色', quickfind:'口訣'};
+const TYPE_ORDER = ['name2loc','loc2name','meridian','wushu','quickfind','part2name','groupmember','alias2name','plan'];
+const TYPE_NAME = {name2loc:'名稱→定位', loc2name:'定位→名稱', meridian:'歸經', wushu:'五輸角色', quickfind:'口訣', part2name:'部位→穴名', groupmember:'穴組成員', alias2name:'別名→穴名', plan:'針方主穴'};
+let WF = 'all';   // 錯題本題型篩選
 function renderWrong(){
   const box = document.getElementById('wrongbox'); if(!box) return;
-  const rows = wrongBook(db).filter(r => CARDS.some(c => c.code === r.code));
+  const allRows = wrongBook(db).filter(r => CARDS.some(c => c.code === r.code));
   const deckName = {}; DECKS.forEach(d => deckName[d.id] = d.name);
   const deckOf = {}; CARDS.forEach(c => { if(!deckOf[c.code]) deckOf[c.code] = deckName[c.deck] || ''; });
   box.innerHTML = '';
-  if(!rows.length){
+  if(!allRows.length){
     box.innerHTML = '<div class="sub">目前沒有錯題。答錯的穴會自動收進這裡，之後可以只練這批。</div>';
     return;
   }
-  box.innerHTML = `<div class="sub">累計 ${rows.length} 穴答錯過，依錯次排序；練熟可按右側 × 移出。</div>`;
+  // 題型篩選列
+  const tset = {};
+  allRows.forEach(r => r.types.forEach(([t,n]) => { tset[t] = (tset[t]||0) + n; }));
+  const tl = Object.keys(tset).sort((a,b)=>tset[b]-tset[a]);
+  if (WF !== 'all' && !tset[WF]) WF = 'all';
+  const rows = WF === 'all' ? allRows : allRows.filter(r => r.types.some(([t]) => t === WF));
+  const sel = el('div','chips');
+  const mk = (id, label, n) => {
+    const c = el('button','btn' + (WF===id?'':' ghostb'), label + (n!=null?` ${n}`:''));
+    c.onclick = ()=>{ WF = id; renderWrong(); };
+    return c;
+  };
+  sel.appendChild(mk('all','全部', allRows.length));
+  tl.forEach(t => sel.appendChild(mk(t, TYPE_NAME[t]||t, rows.length)));
+  box.appendChild(sel);
+  box.appendChild(el('div','sub', `符合條件 ${rows.length} 穴（共 ${allRows.length} 穴有錯題）；練熟可按右側 × 移出。`));
   const list = el('div','chips');
   rows.slice(0,40).forEach(r=>{
     const tp = r.types.map(([t,n])=>`${TYPE_NAME[t]||t}×${n}`).join('、');
@@ -107,9 +124,6 @@ function renderWrong(){
   row.appendChild(b1); row.appendChild(b2);
   box.appendChild(row);
 }
-
-/* ── 題型專練 ── */
-const TYPE_ORDER = ['name2loc','loc2name','meridian','wushu','quickfind'];
 function renderTypes(){
   const box = document.getElementById('typebar'); if(!box) return;
   if(!db.settings.quizTypes) db.settings.quizTypes = [];
@@ -381,7 +395,7 @@ function renderGroup(){
   document.getElementById('quiztitle').textContent=`第 ${gi+1} / ${queue.length} 組・${g.length} 題`;
   g.forEach((q,i)=>{
     const box=el('div','q');
-    box.innerHTML=`<div class="qhead">第 ${i+1} 題・${{name2loc:'名稱→定位',loc2name:'定位→名稱',meridian:'歸經',wushu:'五輸角色',quickfind:'口訣'}[q.type]}</div><div class="stem">${q.stem}</div><div class="opts"></div><div class="exp"><button>AI 解析</button><div class="body"></div></div>`;
+    box.innerHTML=`<div class="qhead">第 ${i+1} 題・${TYPE_NAME[q.type]||'題目'}</div><div class="stem">${q.stem}</div><div class="opts"></div><div class="exp"><button>AI 解析</button><div class="body"></div></div>`;
     const opts=box.querySelector('.opts');
     q.options.forEach((o,j)=>{
       const o2=el('div','opt',`<span class="k">${'ABCD'[j]}</span><span>${o}</span>`);
