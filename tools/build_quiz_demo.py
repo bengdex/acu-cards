@@ -74,6 +74,33 @@ function renderProgress(){
 const TYPE_ORDER = ['name2loc','loc2name','meridian','wushu','quickfind','part2name','groupmember','alias2name','plan'];
 const TYPE_NAME = {name2loc:'名稱→定位', loc2name:'定位→名稱', meridian:'歸經', wushu:'五輸角色', quickfind:'口訣', part2name:'部位→穴名', groupmember:'穴組成員', alias2name:'別名→穴名', plan:'針方主穴'};
 let WF = 'all';   // 錯題本題型篩選
+/* 錯題分析：題型排行、部位排行、錯誤新鮮度、連錯清單 */
+function wrongStats(rows, deckOf){
+  const box = el('div','card');
+  if(!rows.length) return box;
+  box.style.margin = '8px 0';
+  const byType = {}, byDeck = {}, age = {'今天':0,'1–3 天':0,'4–7 天':0,'8 天以上':0};
+  let lapsesAll = 0;
+  rows.forEach(r=>{
+    lapsesAll += r.lapses;
+    r.types.forEach(([t,n])=>{ byType[t] = (byType[t]||0) + n; });
+    const dk = deckOf[r.code] || '未分組';
+    byDeck[dk] = (byDeck[dk]||0) + r.lapses;
+    const g = r.lastWrong ? diffDays(r.lastWrong, DATE) : 99;
+    if(g <= 0) age['今天']++;
+    else if(g <= 3) age['1–3 天']++;
+    else if(g <= 7) age['4–7 天']++;
+    else age['8 天以上']++;
+  });
+  const top = (o,k=4,conv=(x=>x)) => Object.entries(o).sort((a,b)=>b[1]-a[1]).slice(0,k).map(([n,v])=>`${conv(n)} ${v}`).join('｜') || '—';
+  const rep = rows.filter(r=>r.lapses>=2).sort((a,b)=>b.lapses-a.lapses);
+  box.appendChild(el('div','', `<b>錯題分析</b>　共 ${rows.length} 穴・累計答錯 ${lapsesAll} 次`));
+  box.appendChild(el('div','', `<b>最常錯的題型</b>：${top(byType,4,t=>TYPE_NAME[t]||t)}`));
+  box.appendChild(el('div','', `<b>最常錯的部位</b>：${top(byDeck)}`));
+  box.appendChild(el('div','', `<b>上次答錯距今</b>：${Object.entries(age).map(([k,v])=>`${k} ${v}`).join('｜')}`));
+  box.appendChild(el('div','', `<b>累計錯 2 次以上</b>：${rep.length ? rep.slice(0,10).map(r=>`${NAME[r.code]||r.code}（${r.lapses}）`).join('、') + (rep.length>10?' 等':'') : '無'}`));
+  return box;
+}
 function renderWrong(){
   const box = document.getElementById('wrongbox'); if(!box) return;
   const allRows = wrongBook(db).filter(r => CARDS.some(c => c.code === r.code));
@@ -97,9 +124,10 @@ function renderWrong(){
     return c;
   };
   sel.appendChild(mk('all','全部', allRows.length));
-  tl.forEach(t => sel.appendChild(mk(t, TYPE_NAME[t]||t, rows.length)));
+  tl.forEach(t => sel.appendChild(mk(t, TYPE_NAME[t]||t, tset[t])));
   box.appendChild(sel);
   box.appendChild(el('div','sub', `符合條件 ${rows.length} 穴（共 ${allRows.length} 穴有錯題）；練熟可按右側 × 移出。`));
+  box.appendChild(wrongStats(rows, deckOf));
   const list = el('div','chips');
   rows.slice(0,40).forEach(r=>{
     const tp = r.types.map(([t,n])=>`${TYPE_NAME[t]||t}×${n}`).join('、');
