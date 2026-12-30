@@ -121,6 +121,7 @@ table.dt tr.ok td{color:#3f7a4f}table.dt tr.bad td{color:#b8543f}
     <button class="btn ghostb" id="expprog">匯出進度 JSON</button>
     <label class="btn ghostb" for="impprog">匯入進度 JSON</label>
     <input type="file" id="impprog" accept=".json,application/json" style="display:none">
+    <input type="file" id="impwrong" accept=".json,application/json" style="display:none">
     <button class="btn ghostb" id="expsrs" style="display:none"></button>
     <button class="btn ghostb" id="exanki">匯出 Anki（所選牌組）</button>
     <button class="btn ghostb" id="exankiAll">匯出 Anki（全部）</button>
@@ -721,6 +722,10 @@ function renderWrong(){
   const row = el('div','brow');
   const b1 = el('button','btn','只練這批錯題（前 10 穴）');
   b1.onclick = ()=> startQuiz(rows.slice(0,10).map(r=>r.code), 'wrong');
+  const b3 = el('label','btn ghostb','匯入錯題 JSON');
+  b3.setAttribute('for','impwrong');
+  const b4 = el('button','btn ghostb','備份錯題 JSON');
+  b4.onclick = () => exportWrong();
   const b2 = el('button','btn ghostb','匯出錯題清單 CSV');
   b2.onclick = ()=>{
     const head = ['穴名','穴碼','牌組','錯次','最近答錯','題型分布','目前狀態'];
@@ -728,7 +733,7 @@ function renderWrong(){
       r.types.map(([t,n])=>`${TYPE_NAME[t]||t}×${n}`).join(' '), r.state].map(v=>`"${String(v).replace(/"/g,'""')}"`).join(','));
     download('acu-wrong-'+DATE+'.csv', '\ufeff'+[head.join(',')].concat(lines).join('\n'), 'text/csv;charset=utf-8');
   };
-  row.appendChild(b1); row.appendChild(b2);
+  row.appendChild(b1); row.appendChild(b2); row.appendChild(b4); row.appendChild(b3);
   box.appendChild(row);
 }
 function renderTypes(){
@@ -967,13 +972,17 @@ function renderBrowse(){
 }
 function goBrowse(step){ browse.i = (browse.i + step + browse.cards.length) % browse.cards.length; browse.flipped=false; renderBrowse(); }
 
-document.addEventListener('change', e=>{ if(e.target.id==='impprog' && e.target.files[0]) importProgress(e.target.files[0]); });
+document.addEventListener('change', e=>{
+  if(e.target.id==='impprog' && e.target.files[0]) importProgress(e.target.files[0]);
+  if(e.target.id==='impwrong' && e.target.files[0]) importWrong(e.target.files[0]);
+});
 
 document.addEventListener('click', e=>{
   if(e.target.id==='mocksubmit') submitMock();
   if(e.target.id==='examtop'){ const codes=examTop(selectedCodes(), 20); if(!codes.length){ alert('所選牌組沒有穴可挑'); } else startMock(codes.length, codes); }
   if(e.target.id==='mockback'){ mock=null; clearInterval(mockTimerId); document.getElementById('mocksec').scrollIntoView(); }
   if(e.target.id==='expprog') exportProgress();
+  if(e.target.id==='expwrong') exportWrong();
   if(e.target.id==='exanki') exportAnki();
   if(e.target.id==='exankiAll') exportAnki(true);
   if(e.target.closest('#bcard')){ browse.flipped = !browse.flipped; renderBrowse(); }
@@ -1068,6 +1077,39 @@ function importProgress(file){
       saveAll(); renderAll();
       alert('已匯入 '+Object.keys(next.cards).length+' 穴的進度');
     }catch(err){ alert('匯入失敗：'+err.message); }
+  };
+  fr.readAsText(file);
+}
+/* 錯題備份：只帶錯題欄位（lapses／lastWrong／wrong），跨裝置合併取較重者 */
+function exportWrong(){
+  const rows = wrongBook(db).map(r=>({code:r.code, lapses:r.lapses, lastWrong:r.lastWrong,
+    wrong:Object.fromEntries(r.types)}));
+  download('acu-wrong-'+DATE+'.json', JSON.stringify({v:1, kind:'acu-wrong', exportedAt:new Date().toISOString(), rows}, null, 1), 'application/json');
+}
+function mergeWrong(payload){
+  if(!payload || payload.kind!=='acu-wrong' || !Array.isArray(payload.rows)) throw new Error('不是錯題備份檔');
+  let n = 0;
+  payload.rows.forEach(r=>{
+    if(!r || !r.code) return;
+    const c = cardOf(db, r.code);
+    const before = c.lapses||0;
+    c.lapses = Math.max(c.lapses||0, r.lapses||0);
+    if(r.lastWrong && (!c.lastWrong || r.lastWrong > c.lastWrong)) c.lastWrong = r.lastWrong;
+    const w = Object.assign({}, c.wrong||{});
+    Object.entries(r.wrong||{}).forEach(([t,k])=>{ w[t] = (w[t]||0) + (k||0); });
+    c.wrong = w;
+    if(c.lapses > before) n++;
+  });
+  return n;
+}
+function importWrong(file){
+  const fr = new FileReader();
+  fr.onload = ()=>{
+    try{
+      const n = mergeWrong(JSON.parse(String(fr.result)));
+      saveAll(); renderWrong(); renderProgress();
+      alert('已合併錯題：'+n+' 穴有新增錯次');
+    }catch(err){ alert('錯題匯入失敗：'+err.message); }
   };
   fr.readAsText(file);
 }
