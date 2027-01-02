@@ -5,7 +5,7 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CODE = re.compile(r'\b[A-Z]{1,2}\d{1,2}\b')
-LINK = re.compile(r'^https://bengdex\.github\.io/acu-nexus/\?lang=zh-Hant#[A-Z]{1,2}\d{1,2}$')
+LINK = re.compile(r'^https://bengdex\.github\.io/acu-nexus/\?lang=zh-Hant#[A-Z]{1,2}\d{1,2}_[LM]$')
 
 def main():
     cards = json.load(open(os.path.join(ROOT, 'site/data/cards.json'), encoding='utf-8'))

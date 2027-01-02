@@ -105,10 +105,24 @@ def with_locations(raw, deck_id):
 
 def load_points():
     d = json.load(open(POINTS))
-    return {p['code']: p for p in d['points']}, d['version']
+    pts = {}
+    sides = {}
+    for p in d['points']:
+        pts.setdefault(p['code'], p)
+        sides.setdefault(p['code'], set()).add(p.get('side') or p['id'].split('_')[-1])
+    return pts, d['version'], sides
+
+def side_of(code, sides):
+    """深連結要用 nexus 點位 id：`<code>_<side>`。
+       十四經左右任一側都行，取 L；任督二脈在正中線，id 是 `_M`。"""
+    ss = sides.get(code) or set()
+    for s_ in ('L', 'M', 'R'):
+        if s_ in ss:
+            return s_
+    return 'M' if code[:2] in ('CV', 'GV') else 'L'
 
 def main():
-    pts, ver = load_points()
+    pts, ver, sides = load_points()
     cards, decks = [], []
     seen = set()
     for path, deck_id in SOURCES:
@@ -137,7 +151,7 @@ def main():
                 'back': c['back_loc'],
                 'extra': c['back_extra'],
                 'caution': c['caution'],
-                'link': ACU_BASE + c['code'],
+                'link': ACU_BASE + c['code'] + '_' + side_of(c['code'], sides),
                 'linkLabel': '在 3D 站看位置',
                 'source': c['source'],
                 'status': c['status'],
